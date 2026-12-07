@@ -1,0 +1,2001 @@
+farm_id,province,season,farm_area_ha,rice_variety,irrigation,rainfall_mm,avg_temp_c,fertilizer_kg_per_ha,soil_ph,pest_damage_index,typhoons_in_season,farmer_experience_yrs,mechanized,yield_tons_per_ha
+F00001,Negros Occidental,Wet,2.28,Hybrid,Irrigated,1350.0,28.6,106.0,6.19,0.14,0,40,0,5.06
+F00002,Negros Occidental,Dry,0.38,Traditional,Irrigated,419.0,29.8,122.0,5.5,0.16,0,18,1,2.53
+F00003,Negros Occidental,Wet,0.54,Hybrid,Irrigated,2038.0,27.4,158.0,5.3,0.51,0,5,1,4.63
+F00004,Antique,Wet,0.74,Traditional,Rainfed,1482.0,27.9,76.0,6.41,0.37,0,32,0,2.01
+F00005,Antique,Wet,0.55,Inbred,Irrigated,1374.0,26.6,136.0,5.31,0.43,1,26,0,2.95
+F00006,Guimaras,Dry,1.69,Hybrid,Irrigated,562.0,28.6,133.0,5.48,0.12,0,40,0,5.66
+F00007,Iloilo,Dry,0.5,Hybrid,Rainfed,80.0,28.6,111.0,,0.21,0,30,1,3.83
+F00008,Iloilo,Wet,0.56,Traditional,Irrigated,1429.0,28.8,90.0,5.85,0.39,2,34,0,2.44
+F00009,Iloilo,Wet,0.45,Hybrid,Irrigated,1968.0,27.0,137.0,5.69,0.36,2,18,0,4.14
+F00010,Antique,Wet,1.82,Inbred,Rainfed,910.0,27.9,83.0,6.81,0.11,0,4,0,3.56
+F00011,Antique,Dry,3.93,Inbred,Rainfed,552.0,28.8,60.0,6.09,0.43,0,4,0,2.25
+F00012,Antique,Dry,1.03,Traditional,Irrigated,449.0,29.3,64.0,5.66,0.07,0,15,1,3.89
+F00013,Capiz,Wet,1.29,Inbred,Irrigated,1408.0,26.9,59.0,5.52,0.07,2,24,1,4.06
+F00014,Iloilo,Dry,0.86,Inbred,Irrigated,566.0,29.4,137.0,5.61,0.22,0,39,0,4.4
+F00015,Capiz,Wet,1.58,Hybrid,Irrigated,952.0,28.0,151.0,7.5,0.07,2,16,1,4.1
+F00016,Guimaras,Wet,0.87,Inbred,Irrigated,1090.0,28.2,89.0,7.04,0.25,3,36,0,3.3
+F00017,Negros Occidental,Dry,2.67,Inbred,Rainfed,440.0,30.2,122.0,5.2,0.18,1,34,1,1.82
+F00018,Capiz,Dry,0.64,Hybrid,Rainfed,608.0,28.6,78.0,5.88,0.08,0,17,1,4.01
+F00019,Negros Occidental,Wet,0.51,Inbred,Irrigated,1105.0,26.9,120.0,6.19,0.2,0,7,1,5.79
+F00020,Iloilo,Dry,3.2,Inbred,Irrigated,592.0,30.0,80.0,6.51,0.08,0,5,1,4.16
+F00021,Iloilo,Wet,2.0,Hybrid,Irrigated,866.0,26.2,158.0,4.89,0.18,1,2,1,4.14
+F00022,Capiz,Dry,2.39,Inbred,Rainfed,442.0,28.7,13.0,6.76,0.12,0,40,1,2.53
+F00023,Negros Occidental,Wet,1.8,Inbred,Rainfed,1460.0,27.4,92.0,5.7,0.44,3,42,1,2.85
+F00024,Iloilo,Dry,4.9,Hybrid,Irrigated,636.0,30.4,111.0,5.26,0.22,0,5,1,4.44
+F00025,Capiz,Wet,1.35,Inbred,Irrigated,1429.0,27.0,54.0,6.21,0.33,0,20,1,5.04
+F00026,Negros Occidental,Wet,0.49,Inbred,Rainfed,1469.0,27.3,97.0,5.66,0.42,2,16,1,2.21
+F00027,Negros Occidental,Dry,1.27,Inbred,Rainfed,430.0,27.6,75.0,5.73,0.23,0,23,1,3.73
+F00028,Iloilo,Wet,0.32,Inbred,Irrigated,2199.0,29.3,90.0,7.17,0.04,3,17,0,2.58
+F00029,Negros Occidental,Wet,6.44,Inbred,Rainfed,1745.0,27.2,93.0,4.5,0.44,3,37,0,0.8
+F00030,Capiz,Wet,1.38,Traditional,Irrigated,1548.0,28.7,60.0,6.69,0.45,2,40,1,1.91
+F00031,Negros Occidental,Wet,1.07,Inbred,Rainfed,1074.0,27.4,104.0,5.78,0.02,1,21,0,4.15
+F00032,Capiz,Wet,0.53,Inbred,Rainfed,1395.0,27.5,92.0,6.3,0.18,0,2,1,4.28
+F00033,Iloilo,Dry,1.28,Hybrid,Rainfed,426.0,29.1,42.0,6.54,0.29,0,36,0,2.62
+F00034,Capiz,Wet,2.81,Hybrid,Irrigated,970.0,26.7,81.0,6.45,0.16,0,11,0,5.03
+F00035,Negros Occidental,Wet,2.63,Traditional,Irrigated,1673.0,28.2,39.0,,0.26,2,13,0,2.76
+F00036,Iloilo,Dry,1.64,Inbred,Irrigated,447.0,28.3,107.0,6.48,0.38,0,30,0,4.12
+F00037,Iloilo,Dry,1.63,Inbred,Rainfed,650.0,27.8,58.0,5.97,0.32,1,16,1,2.96
+F00038,Negros Occidental,Wet,0.32,Hybrid,Irrigated,1615.0,27.2,,5.92,0.21,0,36,1,6.04
+F00039,Capiz,Wet,4.28,Hybrid,Rainfed,1460.0,27.7,36.0,6.22,0.09,0,39,0,4.7
+F00040,Negros Occidental,Dry,1.87,Inbred,Irrigated,601.0,29.7,77.0,6.49,0.19,0,16,0,3.8
+F00041,Antique,Wet,0.54,Inbred,Rainfed,1796.0,27.6,91.0,6.04,0.39,2,15,0,2.08
+F00042,Negros Occidental,Dry,0.84,Inbred,Rainfed,687.0,29.2,,5.67,0.07,2,38,0,2.22
+F00043,Capiz,Wet,1.07,Inbred,Rainfed,1587.0,27.0,95.0,6.6,0.09,0,4,0,3.32
+F00044,Iloilo,Wet,0.88,Inbred,Rainfed,1558.0,28.8,71.0,5.86,0.04,0,24,1,4.26
+F00045,Aklan,Dry,0.77,Hybrid,Irrigated,370.0,30.4,67.0,5.86,0.08,0,29,1,5.47
+F00046,Antique,Wet,3.09,Traditional,Irrigated,2018.0,26.6,106.0,5.27,0.02,0,3,0,4.07
+F00047,Capiz,Dry,2.21,Inbred,Rainfed,275.0,27.3,69.0,5.88,0.12,0,30,1,4.07
+F00048,Capiz,Dry,0.5,Traditional,Irrigated,137.0,28.4,68.0,5.98,0.32,0,16,1,3.79
+F00049,Iloilo,Wet,0.53,Inbred,Irrigated,1460.0,29.0,60.0,,0.15,0,10,0,4.03
+F00050,Antique,Dry,1.37,Inbred,Irrigated,306.0,27.4,30.0,6.0,0.06,0,37,1,4.44
+F00051,Negros Occidental,Dry,0.94,Hybrid,Irrigated,710.0,29.8,82.0,6.56,0.04,1,30,0,4.79
+F00052,Iloilo,Wet,2.23,Hybrid,Irrigated,1748.0,27.8,183.0,5.75,0.2,1,20,0,4.85
+F00053,Negros Occidental,Dry,0.74,Hybrid,Rainfed,262.0,29.0,137.0,6.29,0.18,1,9,1,3.66
+F00054,Antique,Dry,0.42,Inbred,Irrigated,388.0,28.1,105.0,5.04,0.53,1,38,0,2.41
+F00055,Negros Occidental,Dry,0.74,Inbred,Irrigated,310.0,28.3,90.0,5.87,0.01,0,20,0,4.64
+F00056,Capiz,Dry,0.68,Inbred,Rainfed,636.0,29.2,67.0,6.41,0.21,0,36,1,2.98
+F00057,Antique,Wet,1.99,Traditional,Rainfed,1188.0,26.9,70.0,5.65,0.2,2,23,0,1.62
+F00058,Aklan,Dry,1.9,Inbred,Irrigated,577.0,27.4,144.0,,0.19,0,24,1,5.67
+F00059,Guimaras,Dry,0.42,Inbred,Rainfed,710.0,28.8,122.0,5.74,0.07,1,44,1,4.01
+F00060,Capiz,Dry,2.37,Traditional,Rainfed,284.0,29.5,164.0,6.25,0.06,0,31,0,2.89
+F00061,Antique,Wet,2.19,Inbred,Rainfed,1794.0,29.5,78.0,4.74,0.41,0,8,1,1.71
+F00062,Negros Occidental,Dry,0.2,Traditional,Rainfed,410.0,27.7,94.0,7.16,0.07,0,6,0,1.61
+F00063,Iloilo,Wet,0.68,Inbred,Irrigated,1817.0,28.1,113.0,5.96,0.39,1,11,0,4.31
+F00064,Antique,Dry,0.49,Hybrid,Irrigated,272.0,29.8,59.0,6.38,0.35,0,35,0,4.92
+F00065,Negros Occidental,Dry,0.94,Hybrid,Rainfed,729.0,27.7,93.0,6.51,0.2,0,36,1,4.58
+F00066,Iloilo,Dry,0.95,Hybrid,Irrigated,403.0,27.5,93.0,5.09,0.05,0,34,0,5.61
+F00067,Aklan,Wet,0.66,Inbred,Irrigated,2024.0,28.0,118.0,6.75,0.34,1,11,0,3.63
+F00068,Negros Occidental,Dry,2.43,Hybrid,Irrigated,478.0,29.6,71.0,5.72,0.19,0,14,0,5.08
+F00069,Aklan,Wet,0.45,Hybrid,Irrigated,1433.0,27.9,100.0,6.46,0.02,1,10,0,5.17
+F00070,Iloilo,Dry,2.01,Inbred,Rainfed,234.0,28.3,67.0,6.07,0.18,1,8,0,2.4
+F00071,Iloilo,Wet,1.81,Traditional,Rainfed,1425.0,28.1,53.0,5.61,0.08,0,21,0,2.08
+F00072,Iloilo,Wet,0.93,Inbred,Irrigated,1732.0,26.6,30.0,5.99,0.16,3,35,0,2.33
+F00073,Capiz,Dry,0.38,Traditional,Irrigated,436.0,28.8,74.0,6.93,0.05,1,38,1,3.35
+F00074,Guimaras,Wet,2.98,Inbred,Irrigated,1158.0,27.4,124.0,6.78,0.33,0,1,0,4.39
+F00075,Iloilo,Dry,1.93,Inbred,Rainfed,383.0,30.1,78.0,6.02,0.13,1,19,0,2.5
+F00076,Iloilo,Dry,0.95,Traditional,Rainfed,263.0,28.2,99.0,5.91,0.15,0,8,1,2.28
+F00077,Guimaras,Dry,0.71,Inbred,Rainfed,613.0,30.2,91.0,6.62,0.23,0,6,0,2.21
+F00078,Aklan,Dry,1.0,Inbred,Rainfed,745.0,29.5,81.0,6.71,0.42,0,10,0,2.63
+F00079,Iloilo,Dry,0.2,Inbred,Irrigated,495.0,28.6,80.0,5.29,0.6,1,43,0,2.23
+F00080,Negros Occidental,Wet,0.42,Inbred,Rainfed,2029.0,27.7,153.0,5.12,0.38,1,41,0,2.93
+F00081,Iloilo,Dry,4.28,Inbred,Rainfed,672.0,28.3,90.0,4.95,0.22,0,20,1,2.79
+F00082,Capiz,Wet,0.73,Hybrid,Irrigated,1450.0,26.7,135.0,6.89,0.29,2,38,0,4.52
+F00083,Capiz,Wet,0.72,Inbred,Irrigated,1623.0,26.0,115.0,6.4,0.17,1,10,1,4.27
+F00084,Capiz,Dry,1.58,Inbred,Rainfed,480.0,28.2,118.0,5.18,0.1,0,15,0,2.95
+F00085,Iloilo,Dry,1.09,Inbred,Rainfed,486.0,27.5,79.0,4.5,0.47,0,8,0,0.88
+F00086,Iloilo,Dry,0.46,Inbred,Irrigated,661.0,27.9,51.0,5.99,0.16,0,29,1,4.88
+F00087,Iloilo,Wet,0.67,Inbred,Rainfed,1296.0,27.8,93.0,6.44,0.23,1,29,0,4.44
+F00088,Antique,Dry,1.07,Inbred,Rainfed,761.0,28.5,129.0,6.57,0.15,0,25,0,3.24
+F00089,Iloilo,Wet,2.42,Inbred,Irrigated,1381.0,27.8,126.0,5.93,0.26,2,9,1,4.5
+F00090,Iloilo,Dry,1.28,Inbred,Irrigated,775.0,29.3,57.0,5.79,0.33,0,16,1,3.72
+F00091,Guimaras,Dry,2.08,Inbred,Rainfed,332.0,30.0,116.0,6.23,0.05,0,39,0,3.25
+F00092,Iloilo,Wet,0.82,Traditional,Irrigated,1642.0,27.7,112.0,6.18,0.35,1,36,0,3.58
+F00093,Negros Occidental,Wet,0.33,Hybrid,Irrigated,1450.0,27.1,82.0,,0.26,2,22,1,3.83
+F00094,Iloilo,Dry,1.37,Inbred,Rainfed,268.0,28.2,36.0,6.27,0.02,0,24,0,2.65
+F00095,Antique,Wet,1.68,Hybrid,Rainfed,1260.0,27.4,106.0,,0.15,0,37,0,5.23
+F00096,Capiz,Dry,1.84,Inbred,Irrigated,689.0,29.8,151.0,5.97,0.55,0,38,0,4.73
+F00097,Capiz,Wet,1.6,Inbred,Rainfed,1181.0,26.7,100.0,5.42,0.26,3,28,1,1.74
+F00098,Antique,Wet,1.36,Inbred,Irrigated,1250.0,26.7,87.0,5.41,0.17,0,36,0,3.47
+F00099,Iloilo,Wet,1.64,Inbred,Rainfed,1314.0,27.5,90.0,6.93,0.33,1,24,0,2.72
+F00100,Iloilo,Dry,0.8,Traditional,Irrigated,636.0,29.9,64.0,5.58,0.65,0,20,0,2.27
+F00101,Capiz,Wet,1.69,Inbred,Irrigated,1617.0,28.0,62.0,6.52,0.28,0,39,0,4.98
+F00102,Antique,Dry,2.21,Inbred,Irrigated,383.0,30.0,69.0,6.62,0.04,1,36,0,4.59
+F00103,Aklan,Dry,3.04,Inbred,Irrigated,322.0,31.0,124.0,6.41,0.18,0,6,0,3.77
+F00104,Iloilo,Dry,3.96,Traditional,Irrigated,716.0,27.7,97.0,5.54,0.37,0,18,0,3.45
+F00105,Capiz,Wet,0.24,Inbred,Irrigated,1858.0,27.1,148.0,6.47,0.21,1,18,1,4.99
+F00106,Negros Occidental,Wet,0.37,Traditional,Irrigated,1457.0,26.7,92.0,5.43,0.07,0,16,1,3.88
+F00107,Negros Occidental,Wet,2.97,Hybrid,Irrigated,1265.0,29.4,67.0,5.48,0.13,0,9,1,5.3
+F00108,Negros Occidental,Dry,2.78,Inbred,Rainfed,278.0,29.6,121.0,5.52,0.08,0,29,1,2.21
+F00109,Iloilo,Dry,2.15,Inbred,Irrigated,561.0,29.3,56.0,5.61,0.06,0,7,1,4.55
+F00110,Negros Occidental,Dry,2.59,Hybrid,Irrigated,588.0,27.8,83.0,6.34,0.13,0,13,0,5.42
+F00111,Guimaras,Wet,0.6,Hybrid,Irrigated,1341.0,27.6,79.0,5.38,0.11,2,11,0,5.13
+F00112,Aklan,Dry,0.81,Hybrid,Rainfed,525.0,27.5,74.0,6.45,0.31,0,18,0,3.52
+F00113,Iloilo,Wet,1.08,Hybrid,Irrigated,1345.0,26.4,97.0,6.58,0.2,0,20,1,6.03
+F00114,Iloilo,Wet,1.75,Inbred,Rainfed,1351.0,27.6,57.0,5.4,0.27,1,26,1,2.55
+F00115,Iloilo,Wet,1.33,Hybrid,Irrigated,1422.0,27.4,120.0,5.46,0.35,1,15,0,4.88
+F00116,Iloilo,Wet,1.56,Hybrid,Rainfed,1487.0,26.4,123.0,6.31,0.37,1,27,1,4.11
+F00117,Antique,Wet,1.33,Inbred,Irrigated,1916.0,27.3,92.0,6.89,0.29,3,13,1,3.23
+F00118,Antique,Wet,3.95,Hybrid,Rainfed,1458.0,26.0,86.0,6.24,0.38,1,44,0,3.7
+F00119,Iloilo,Wet,1.57,Hybrid,Rainfed,1494.0,27.4,51.0,5.07,0.15,0,4,1,3.97
+F00120,Iloilo,Dry,1.56,Inbred,Irrigated,424.0,26.9,47.0,6.41,0.24,0,16,0,4.4
+F00121,Capiz,Wet,1.26,Hybrid,Rainfed,1087.0,27.7,85.0,6.26,0.43,0,33,0,3.92
+F00122,Iloilo,Dry,1.98,Traditional,Rainfed,322.0,28.7,71.0,6.51,0.29,0,34,1,2.41
+F00123,Iloilo,Dry,2.31,Inbred,Rainfed,382.0,27.9,116.0,5.88,0.16,0,23,1,3.8
+F00124,Antique,Wet,5.06,Inbred,Irrigated,1471.0,27.3,66.0,5.29,0.51,2,36,1,2.99
+F00125,Negros Occidental,Dry,1.59,Hybrid,Rainfed,560.0,29.1,40.0,5.62,0.36,0,19,0,3.25
+F00126,Guimaras,Dry,0.41,Hybrid,Rainfed,523.0,31.4,111.0,5.82,0.29,0,28,0,3.48
+F00127,Capiz,Wet,1.2,Inbred,Irrigated,1212.0,27.4,49.0,6.41,0.12,0,13,1,4.91
+F00128,Iloilo,Dry,1.47,Inbred,Irrigated,696.0,29.9,129.0,5.74,0.08,1,30,0,4.2
+F00129,Negros Occidental,Dry,1.28,Traditional,Irrigated,563.0,28.5,53.0,5.99,0.37,0,35,1,2.92
+F00130,Negros Occidental,Dry,2.39,Traditional,Rainfed,525.0,30.3,122.0,5.53,0.2,0,23,0,1.7
+F00131,Capiz,Dry,1.07,Hybrid,Irrigated,668.0,28.2,29.0,,0.42,0,19,1,3.84
+F00132,Antique,Dry,1.53,Traditional,Irrigated,380.0,28.6,107.0,5.86,0.33,0,20,0,4.03
+F00133,Capiz,Wet,1.78,Hybrid,Irrigated,1172.0,26.6,134.0,6.29,0.17,2,42,1,6.02
+F00134,Iloilo,Wet,1.92,Inbred,Irrigated,1895.0,28.5,99.0,6.04,0.22,2,30,0,3.81
+F00135,Antique,Wet,2.59,Traditional,Rainfed,1858.0,26.8,87.0,5.88,0.27,2,3,0,2.14
+F00136,Aklan,Dry,1.52,Hybrid,Irrigated,364.0,29.2,101.0,5.47,0.11,1,38,1,5.57
+F00137,Aklan,Wet,1.24,Inbred,Rainfed,1797.0,28.1,98.0,6.6,0.5,1,9,1,2.82
+F00138,Antique,Wet,2.84,Inbred,Irrigated,1620.0,28.0,99.0,5.51,0.31,0,11,0,4.89
+F00139,Iloilo,Wet,1.82,Traditional,Irrigated,2316.0,27.8,69.0,5.84,0.35,0,3,1,3.59
+F00140,Iloilo,Wet,2.95,Hybrid,Irrigated,997.0,28.8,72.0,5.88,0.38,1,30,1,5.23
+F00141,Iloilo,Wet,0.74,Hybrid,Rainfed,1485.0,27.0,94.0,5.97,0.14,1,25,0,4.83
+F00142,Negros Occidental,Wet,1.16,Inbred,Irrigated,1381.0,26.9,118.0,6.08,0.15,3,22,0,3.8
+F00143,Capiz,Dry,0.79,Hybrid,Rainfed,326.0,28.0,56.0,6.43,0.44,0,8,1,4.36
+F00144,Iloilo,Dry,1.48,Traditional,Irrigated,636.0,29.0,91.0,5.71,0.09,1,36,0,3.42
+F00145,Aklan,Dry,0.67,Inbred,Irrigated,775.0,29.0,59.0,6.11,0.44,1,11,1,3.81
+F00146,Aklan,Dry,0.2,Traditional,Rainfed,393.0,27.9,85.0,5.72,0.08,0,44,1,3.29
+F00147,Capiz,Wet,0.74,Traditional,Rainfed,1760.0,27.7,83.0,5.22,0.27,0,9,1,1.54
+F00148,Aklan,Dry,2.48,Inbred,Rainfed,289.0,30.7,90.0,5.81,0.26,0,19,1,3.01
+F00149,Capiz,Wet,0.2,Hybrid,Rainfed,1185.0,27.3,48.0,4.87,0.13,2,41,0,2.66
+F00150,Negros Occidental,Dry,3.04,Inbred,Irrigated,558.0,29.0,97.0,4.5,0.07,0,4,0,3.25
+F00151,Negros Occidental,Wet,5.15,Inbred,Irrigated,1733.0,28.6,90.0,7.1,0.08,2,43,0,3.58
+F00152,Aklan,Dry,0.2,Hybrid,Irrigated,426.0,27.6,92.0,6.32,0.1,1,8,1,6.12
+F00153,Capiz,Wet,0.35,Inbred,Rainfed,1533.0,25.7,161.0,6.12,0.22,1,31,0,2.68
+F00154,Iloilo,Dry,1.39,Hybrid,Rainfed,285.0,29.8,92.0,6.75,0.28,0,18,0,2.59
+F00155,Iloilo,Dry,1.48,Traditional,Irrigated,709.0,30.2,8.0,5.75,0.43,0,39,0,2.19
+F00156,Negros Occidental,Dry,0.45,Inbred,Irrigated,519.0,26.2,51.0,6.34,0.07,0,26,0,3.86
+F00157,Iloilo,Dry,0.24,Hybrid,Irrigated,523.0,29.4,102.0,5.44,0.64,1,39,1,4.52
+F00158,Negros Occidental,Wet,1.48,Hybrid,Irrigated,1518.0,27.5,97.0,6.44,0.31,1,4,1,5.25
+F00159,Antique,Dry,1.53,Hybrid,Rainfed,351.0,26.5,54.0,6.1,0.32,0,40,0,3.07
+F00160,Iloilo,Wet,1.28,Inbred,Irrigated,1771.0,27.7,95.0,5.58,0.1,4,22,1,3.95
+F00161,Capiz,Dry,0.31,Traditional,Irrigated,395.0,29.0,93.0,6.17,0.11,0,3,0,3.68
+F00162,Iloilo,Wet,1.05,Hybrid,Irrigated,1433.0,27.2,32.0,5.39,0.5,0,20,0,4.36
+F00163,Aklan,Wet,1.55,Inbred,Irrigated,1558.0,28.4,68.0,6.9,0.36,0,43,1,4.21
+F00164,Iloilo,Wet,0.98,Hybrid,Irrigated,1696.0,29.0,84.0,6.32,0.19,0,12,1,6.18
+F00165,Iloilo,Dry,0.31,Inbred,Rainfed,452.0,27.7,15.0,6.8,0.11,0,41,0,2.87
+F00166,Negros Occidental,Wet,0.62,Hybrid,Rainfed,1617.0,28.1,62.0,7.29,0.39,2,11,0,2.11
+F00167,Negros Occidental,Dry,1.16,Traditional,Rainfed,497.0,29.2,110.0,5.6,0.3,0,20,0,2.68
+F00168,Antique,Wet,1.22,Hybrid,Rainfed,1325.0,28.5,89.0,6.68,0.13,3,32,1,3.59
+F00169,Negros Occidental,Wet,0.7,Inbred,Irrigated,1265.0,27.7,100.0,4.77,0.21,3,39,0,2.09
+F00170,Antique,Wet,0.6,Inbred,Rainfed,1709.0,27.7,75.0,5.67,0.31,0,36,0,3.4
+F00171,Guimaras,Wet,2.47,Hybrid,Irrigated,1283.0,28.2,90.0,5.24,0.1,0,26,0,4.96
+F00172,Antique,Dry,1.46,Inbred,Irrigated,108.0,28.7,69.0,6.4,0.04,0,22,0,3.9
+F00173,Capiz,Wet,1.74,Inbred,Irrigated,2334.0,26.4,99.0,6.12,0.2,2,15,0,4.25
+F00174,Guimaras,Wet,0.98,Inbred,Rainfed,1143.0,27.6,101.0,5.22,0.27,1,1,0,2.84
+F00175,Iloilo,Dry,1.9,Hybrid,Rainfed,480.0,27.8,113.0,5.99,0.29,0,20,1,4.03
+F00176,Guimaras,Wet,1.33,Inbred,Irrigated,1632.0,27.5,,5.04,0.36,2,10,1,3.28
+F00177,Iloilo,Dry,0.7,Hybrid,Irrigated,551.0,28.4,,5.58,0.21,0,35,1,5.92
+F00178,Negros Occidental,Wet,1.32,Inbred,Irrigated,1708.0,26.3,89.0,6.82,0.23,1,5,1,3.28
+F00179,Negros Occidental,Wet,1.91,Traditional,Irrigated,1100.0,27.9,83.0,4.59,0.46,1,28,1,1.87
+F00180,Iloilo,Wet,0.91,Inbred,Irrigated,1402.0,27.0,116.0,5.34,0.27,1,33,1,3.22
+F00181,Capiz,Dry,2.39,Inbred,Irrigated,732.0,28.5,103.0,6.33,0.27,0,11,0,4.67
+F00182,Iloilo,Wet,1.11,Inbred,Irrigated,1434.0,27.3,96.0,6.26,0.26,1,8,0,4.06
+F00183,Iloilo,Wet,0.6,Inbred,Rainfed,1018.0,27.0,115.0,,0.2,1,20,0,3.78
+F00184,Negros Occidental,Wet,0.47,Inbred,Rainfed,1842.0,26.7,55.0,5.08,0.16,1,44,1,1.87
+F00185,Negros Occidental,Dry,2.91,Traditional,Rainfed,482.0,27.4,101.0,5.82,0.21,0,16,0,2.6
+F00186,Capiz,Dry,1.15,Hybrid,Irrigated,242.0,28.4,112.0,5.11,0.16,0,19,1,4.99
+F00187,Negros Occidental,Dry,0.61,Inbred,Irrigated,691.0,29.2,66.0,5.83,0.2,0,19,1,3.84
+F00188,Guimaras,Dry,2.5,Traditional,Rainfed,329.0,29.5,86.0,6.63,0.56,0,8,1,1.94
+F00189,Iloilo,Wet,0.45,Hybrid,Irrigated,1805.0,28.4,132.0,4.96,0.34,1,26,0,4.12
+F00190,Antique,Wet,1.18,Inbred,Irrigated,1980.0,26.3,95.0,,0.11,2,41,1,3.66
+F00191,Iloilo,Wet,0.2,Inbred,Irrigated,1794.0,27.1,80.0,5.74,0.06,1,10,1,4.83
+F00192,Capiz,Wet,0.91,Hybrid,Rainfed,1367.0,26.8,149.0,7.03,0.24,2,4,1,3.43
+F00193,Aklan,Wet,1.22,Hybrid,Irrigated,1448.0,28.1,24.0,6.57,0.29,1,22,0,4.05
+F00194,Antique,Wet,2.02,Inbred,Rainfed,965.0,27.7,,6.23,0.56,1,2,1,2.78
+F00195,Aklan,Wet,1.51,Inbred,Irrigated,1383.0,27.6,132.0,6.02,0.23,1,12,0,4.66
+F00196,Negros Occidental,Dry,2.43,Inbred,Rainfed,427.0,28.4,86.0,5.68,0.05,0,33,1,3.69
+F00197,Negros Occidental,Dry,1.36,Hybrid,Rainfed,425.0,27.8,76.0,6.02,0.15,0,17,1,4.45
+F00198,Guimaras,Dry,0.37,Traditional,Irrigated,494.0,30.1,101.0,5.57,0.12,0,4,1,4.0
+F00199,Negros Occidental,Wet,1.25,Hybrid,Irrigated,1454.0,26.7,89.0,5.88,0.11,0,19,0,5.55
+F00200,Iloilo,Wet,0.55,Hybrid,Irrigated,1487.0,26.8,148.0,5.79,0.38,0,35,0,5.03
+F00201,Iloilo,Wet,0.43,Inbred,Irrigated,1480.0,28.3,70.0,5.98,0.11,3,8,0,3.61
+F00202,Negros Occidental,Dry,1.42,Inbred,Rainfed,475.0,28.5,106.0,6.89,0.33,0,7,1,2.34
+F00203,Negros Occidental,Dry,0.43,Inbred,Rainfed,442.0,30.1,65.0,6.5,0.46,0,7,1,2.08
+F00204,Capiz,Wet,0.9,Hybrid,Irrigated,1506.0,26.8,124.0,5.93,0.43,2,3,1,4.56
+F00205,Iloilo,Wet,0.8,Inbred,Irrigated,1678.0,27.4,96.0,6.01,0.34,1,28,1,4.17
+F00206,Iloilo,Wet,1.72,Hybrid,Rainfed,1763.0,28.9,94.0,5.72,0.32,1,24,0,3.05
+F00207,Negros Occidental,Wet,4.65,Traditional,Rainfed,1109.0,28.7,111.0,4.7,0.07,1,32,0,2.27
+F00208,Iloilo,Dry,0.62,Inbred,Irrigated,578.0,27.9,96.0,5.81,0.23,0,44,0,4.73
+F00209,Negros Occidental,Wet,2.08,Inbred,Irrigated,2002.0,28.6,108.0,5.89,0.66,2,37,1,3.86
+F00210,Antique,Wet,0.45,Inbred,Rainfed,1733.0,27.3,178.0,5.99,0.44,1,11,0,2.67
+F00211,Negros Occidental,Wet,2.04,Hybrid,Irrigated,1665.0,27.2,83.0,6.51,0.2,2,38,0,3.67
+F00212,Capiz,Dry,1.62,Inbred,Irrigated,595.0,28.7,149.0,7.38,0.15,0,8,0,3.77
+F00213,Iloilo,Dry,5.15,Inbred,Rainfed,421.0,28.8,73.0,5.8,0.13,0,5,0,2.61
+F00214,Iloilo,Wet,0.58,Hybrid,Irrigated,1630.0,26.9,41.0,6.42,0.19,0,7,1,5.58
+F00215,Capiz,Dry,1.02,Hybrid,Rainfed,80.0,30.8,84.0,5.82,0.25,0,10,0,3.45
+F00216,Guimaras,Dry,0.2,Hybrid,Rainfed,731.0,27.2,90.0,6.9,0.03,1,32,0,4.24
+F00217,Negros Occidental,Dry,1.85,Inbred,Irrigated,622.0,29.5,71.0,5.42,0.24,0,12,1,3.44
+F00218,Negros Occidental,Dry,1.6,Hybrid,Irrigated,563.0,28.7,112.0,6.6,0.19,0,43,0,5.95
+F00219,Antique,Wet,1.58,Inbred,Irrigated,1427.0,30.3,124.0,,0.53,0,14,1,2.43
+F00220,Antique,Wet,0.2,Inbred,Rainfed,1773.0,28.3,129.0,5.95,0.29,0,13,0,3.58
+F00221,Iloilo,Dry,2.35,Inbred,Irrigated,436.0,28.6,57.0,6.17,0.34,1,4,0,3.58
+F00222,Iloilo,Dry,1.7,Hybrid,Irrigated,172.0,28.1,118.0,6.09,0.39,0,38,1,5.42
+F00223,Capiz,Dry,1.18,Inbred,Rainfed,419.0,29.8,78.0,5.42,0.33,0,9,0,1.5
+F00224,Iloilo,Wet,2.67,Traditional,Irrigated,1541.0,27.6,116.0,6.68,0.07,0,16,0,3.96
+F00225,Negros Occidental,Wet,1.39,Hybrid,Irrigated,1424.0,26.1,82.0,5.62,0.22,1,5,0,4.55
+F00226,Antique,Dry,1.02,Hybrid,Rainfed,365.0,29.3,108.0,5.51,0.25,0,20,1,4.87
+F00227,Iloilo,Wet,2.28,Hybrid,Rainfed,1682.0,28.4,96.0,6.54,0.12,1,38,0,5.37
+F00228,Negros Occidental,Dry,1.42,Hybrid,Rainfed,318.0,29.0,50.0,6.22,0.5,0,14,1,3.74
+F00229,Negros Occidental,Wet,1.12,Inbred,Rainfed,397.0,28.6,86.0,6.89,0.21,0,1,1,2.53
+F00230,Iloilo,Dry,0.47,Inbred,Irrigated,774.0,29.8,,5.81,0.11,0,13,0,4.03
+F00231,Iloilo,Wet,0.98,Inbred,Rainfed,1509.0,26.5,112.0,6.32,0.45,2,6,0,2.05
+F00232,Aklan,Dry,0.87,Hybrid,Irrigated,723.0,31.1,122.0,5.98,0.02,0,40,1,5.51
+F00233,Iloilo,Wet,0.2,Hybrid,Irrigated,2068.0,27.0,86.0,6.52,0.15,0,29,1,6.42
+F00234,Iloilo,Dry,1.26,Traditional,Rainfed,504.0,29.4,94.0,5.34,0.11,0,3,0,1.6
+F00235,Iloilo,Wet,2.21,Hybrid,Irrigated,1027.0,27.7,79.0,6.76,0.06,1,17,1,5.9
+F00236,Capiz,Wet,0.64,Traditional,Irrigated,1785.0,27.0,90.0,6.79,0.26,0,42,0,3.49
+F00237,Negros Occidental,Dry,1.85,Inbred,Irrigated,622.0,27.3,133.0,5.52,0.24,0,14,1,4.49
+F00238,Antique,Wet,2.19,Hybrid,Irrigated,1782.0,26.8,110.0,5.93,0.13,0,23,1,5.55
+F00239,Iloilo,Dry,2.11,Hybrid,Irrigated,649.0,27.6,83.0,5.15,0.21,0,33,0,4.82
+F00240,Aklan,Dry,3.52,Traditional,Irrigated,670.0,27.2,134.0,6.26,0.45,0,29,0,4.64
+F00241,Capiz,Dry,2.11,Inbred,Irrigated,452.0,29.0,73.0,5.19,0.38,1,31,0,2.99
+F00242,Capiz,Dry,1.74,Hybrid,Irrigated,500.0,27.5,129.0,6.48,0.02,0,13,1,5.97
+F00243,Negros Occidental,Dry,4.0,Hybrid,Irrigated,348.0,27.4,48.0,5.48,0.2,1,13,0,4.89
+F00244,Negros Occidental,Dry,1.06,Inbred,Irrigated,470.0,29.2,109.0,5.96,0.19,0,2,0,3.55
+F00245,Capiz,Dry,4.18,Hybrid,Rainfed,110.0,28.6,74.0,6.86,0.21,2,2,0,2.44
+F00246,Capiz,Dry,0.64,Hybrid,Irrigated,629.0,29.7,98.0,6.6,0.11,0,21,0,5.41
+F00247,Aklan,Dry,0.54,Inbred,Rainfed,344.0,29.8,158.0,6.66,0.32,1,23,0,2.54
+F00248,Iloilo,Dry,2.54,Hybrid,Irrigated,556.0,29.9,125.0,5.48,0.17,1,4,1,4.23
+F00249,Negros Occidental,Wet,0.43,Inbred,Rainfed,1173.0,27.4,46.0,5.04,0.17,0,39,1,3.17
+F00250,Iloilo,Dry,0.7,Hybrid,Rainfed,662.0,29.6,4.0,6.88,0.4,1,30,0,2.14
+F00251,Negros Occidental,Wet,0.92,Inbred,Irrigated,1143.0,27.0,86.0,5.92,0.29,2,42,0,2.48
+F00252,Negros Occidental,Wet,1.91,Hybrid,Rainfed,1717.0,27.7,80.0,5.84,0.2,1,12,0,4.17
+F00253,Antique,Dry,0.43,Inbred,Rainfed,137.0,29.9,80.0,6.46,0.16,0,1,1,2.47
+F00254,Iloilo,Wet,1.3,Inbred,Irrigated,1363.0,26.8,88.0,5.53,0.28,0,39,0,4.38
+F00255,Negros Occidental,Dry,2.01,Hybrid,Irrigated,561.0,28.8,126.0,6.12,0.23,0,30,0,6.38
+F00256,Iloilo,Wet,0.41,Traditional,Rainfed,1282.0,27.8,,6.05,0.38,0,17,0,2.46
+F00257,Iloilo,Dry,0.2,Hybrid,Rainfed,611.0,28.9,121.0,6.14,0.25,0,37,0,3.78
+F00258,Capiz,Dry,1.38,Inbred,Irrigated,646.0,29.1,111.0,5.62,0.18,0,16,0,4.02
+F00259,Antique,Wet,0.99,Traditional,Irrigated,1425.0,27.5,99.0,6.54,0.22,1,40,1,4.47
+F00260,Antique,Wet,0.57,Hybrid,Irrigated,1272.0,25.7,97.0,6.41,0.44,3,43,1,3.26
+F00261,Aklan,Wet,3.93,Hybrid,Rainfed,1968.0,28.3,37.0,6.71,0.46,2,11,1,2.79
+F00262,Iloilo,Wet,0.32,Hybrid,Irrigated,1361.0,28.3,142.0,5.77,0.13,3,20,0,4.86
+F00263,Negros Occidental,Dry,2.81,Hybrid,Rainfed,579.0,28.9,33.0,5.74,0.45,0,6,1,3.58
+F00264,Negros Occidental,Wet,3.89,Traditional,Irrigated,1333.0,26.0,57.0,5.8,0.37,1,39,0,2.4
+F00265,Guimaras,Wet,1.64,Hybrid,Irrigated,2099.0,27.7,65.0,5.8,0.28,0,23,1,5.39
+F00266,Negros Occidental,Wet,0.87,Traditional,Irrigated,1722.0,27.4,85.0,5.84,0.04,0,21,0,4.77
+F00267,Iloilo,Wet,0.47,Traditional,Rainfed,2073.0,26.8,105.0,6.65,0.51,0,27,0,2.16
+F00268,Negros Occidental,Dry,0.25,Inbred,Rainfed,523.0,29.1,97.0,6.24,0.15,0,15,0,2.21
+F00269,Iloilo,Dry,1.59,Hybrid,Irrigated,668.0,27.5,84.0,5.33,0.39,1,37,0,4.05
+F00270,Capiz,Dry,2.93,Inbred,Rainfed,590.0,27.9,137.0,5.74,0.24,0,42,0,3.68
+F00271,Negros Occidental,Wet,1.45,Inbred,Irrigated,1682.0,26.4,111.0,5.76,0.21,1,22,0,4.46
+F00272,Guimaras,Wet,1.89,Inbred,Rainfed,1446.0,27.2,111.0,6.21,0.15,2,37,0,3.56
+F00273,Negros Occidental,Dry,0.71,Inbred,Irrigated,663.0,29.4,38.0,6.47,0.11,2,36,1,3.5
+F00274,Antique,Wet,0.88,Inbred,Rainfed,1171.0,28.0,75.0,6.08,0.11,1,34,0,3.64
+F00275,Negros Occidental,Wet,1.43,Hybrid,Irrigated,1625.0,28.5,104.0,5.99,0.25,1,12,1,4.49
+F00276,Negros Occidental,Wet,0.66,Inbred,Irrigated,1454.0,27.3,74.0,,0.24,2,27,0,3.98
+F00277,Aklan,Wet,1.41,Traditional,Irrigated,1100.0,27.6,89.0,6.64,0.11,2,11,1,3.28
+F00278,Negros Occidental,Dry,0.35,Hybrid,Rainfed,748.0,29.0,111.0,7.63,0.42,0,10,0,2.43
+F00279,Iloilo,Wet,0.43,Inbred,Irrigated,1382.0,26.9,100.0,6.61,0.14,2,37,0,3.81
+F00280,Guimaras,Wet,0.94,Inbred,Irrigated,1561.0,27.9,74.0,5.79,0.34,0,20,0,4.25
+F00281,Negros Occidental,Wet,1.35,Inbred,Rainfed,1623.0,27.4,54.0,6.08,0.26,0,33,0,3.47
+F00282,Capiz,Wet,0.84,Inbred,Rainfed,1257.0,27.9,112.0,4.83,0.24,2,5,0,1.9
+F00283,Negros Occidental,Dry,1.39,Hybrid,Rainfed,829.0,28.2,92.0,5.64,0.3,0,41,1,3.99
+F00284,Aklan,Wet,1.88,Inbred,Irrigated,1380.0,28.5,99.0,6.71,0.15,1,30,1,3.71
+F00285,Guimaras,Wet,1.23,Hybrid,Irrigated,1534.0,27.5,102.0,6.37,0.12,1,5,0,5.27
+F00286,Capiz,Dry,0.49,Hybrid,Irrigated,715.0,27.1,90.0,6.26,0.57,0,10,0,4.81
+F00287,Negros Occidental,Dry,2.78,Inbred,Irrigated,666.0,27.3,64.0,6.02,0.02,0,30,0,4.4
+F00288,Negros Occidental,Dry,0.72,Traditional,Rainfed,478.0,29.7,45.0,6.59,0.4,1,39,1,1.36
+F00289,Negros Occidental,Dry,2.12,Traditional,Rainfed,414.0,29.1,95.0,5.98,0.19,0,14,0,2.25
+F00290,Iloilo,Dry,0.98,Inbred,Irrigated,673.0,28.0,,6.3,0.38,0,39,0,3.87
+F00291,Negros Occidental,Wet,0.29,Traditional,Rainfed,1682.0,26.5,104.0,6.04,0.36,1,38,0,1.76
+F00292,Antique,Wet,0.37,Inbred,Rainfed,1504.0,27.9,103.0,5.82,0.36,0,2,1,4.16
+F00293,Aklan,Wet,1.83,Inbred,Rainfed,1408.0,28.0,95.0,5.68,0.34,3,4,1,2.29
+F00294,Capiz,Wet,2.88,Hybrid,Irrigated,1169.0,27.1,97.0,5.26,0.11,1,39,0,4.64
+F00295,Capiz,Wet,1.37,Hybrid,Irrigated,1960.0,27.1,57.0,6.42,0.22,1,41,0,4.66
+F00296,Capiz,Wet,0.42,Inbred,Irrigated,865.0,27.2,96.0,5.85,0.1,0,24,1,5.18
+F00297,Capiz,Wet,1.29,Traditional,Irrigated,1055.0,27.5,104.0,5.83,0.14,0,16,0,4.38
+F00298,Negros Occidental,Dry,1.81,Inbred,Irrigated,602.0,28.1,101.0,7.8,0.31,0,33,0,2.6
+F00299,Iloilo,Dry,0.45,Inbred,Irrigated,797.0,29.6,105.0,6.83,0.27,0,12,0,3.24
+F00300,Negros Occidental,Wet,0.37,Hybrid,Rainfed,1205.0,29.3,151.0,7.14,0.19,0,29,0,4.01
+F00301,Iloilo,Wet,3.24,Inbred,Irrigated,782.0,27.8,57.0,5.9,0.17,2,4,0,3.12
+F00302,Antique,Wet,2.32,Inbred,Irrigated,1416.0,26.2,82.0,5.16,0.23,0,23,0,3.81
+F00303,Guimaras,Dry,2.37,Hybrid,Irrigated,841.0,29.3,92.0,7.31,0.22,0,8,0,4.1
+F00304,Negros Occidental,Wet,0.37,Hybrid,Irrigated,1627.0,28.0,166.0,5.31,0.04,2,25,0,4.63
+F00305,Aklan,Dry,1.17,Inbred,Irrigated,591.0,29.3,80.0,,0.55,0,27,1,3.53
+F00306,Negros Occidental,Dry,1.14,Traditional,Rainfed,426.0,28.2,112.0,5.42,0.06,0,42,0,3.01
+F00307,Iloilo,Wet,0.73,Inbred,Irrigated,713.0,27.5,54.0,5.85,0.19,2,10,1,3.65
+F00308,Capiz,Wet,0.97,Traditional,Rainfed,1880.0,25.8,46.0,6.24,0.34,0,7,0,1.86
+F00309,Negros Occidental,Dry,2.06,Hybrid,Irrigated,756.0,27.9,139.0,5.44,0.32,0,31,1,5.23
+F00310,Capiz,Wet,1.76,Inbred,Rainfed,1692.0,28.3,73.0,7.61,0.2,2,37,1,2.36
+F00311,Negros Occidental,Wet,1.08,Inbred,Rainfed,1136.0,27.8,77.0,6.28,0.53,1,19,0,3.03
+F00312,Iloilo,Dry,2.9,Hybrid,Irrigated,542.0,28.7,90.0,6.15,0.3,0,2,1,4.94
+F00313,Capiz,Dry,2.17,Hybrid,Irrigated,283.0,28.9,49.0,5.45,0.09,0,10,1,5.43
+F00314,Iloilo,Wet,4.13,Inbred,Irrigated,1463.0,27.9,79.0,5.97,0.49,1,17,0,4.29
+F00315,Iloilo,Dry,3.13,Inbred,Rainfed,592.0,30.1,61.0,5.38,0.29,0,23,0,1.55
+F00316,Capiz,Dry,1.36,Inbred,Rainfed,438.0,28.1,75.0,6.1,0.17,0,25,0,2.96
+F00317,Capiz,Wet,0.35,Hybrid,Rainfed,1738.0,26.9,74.0,5.79,0.45,1,6,0,3.06
+F00318,Negros Occidental,Dry,1.42,Inbred,Irrigated,652.0,29.0,138.0,5.42,0.5,1,4,0,3.5
+F00319,Aklan,Dry,0.99,Hybrid,Irrigated,434.0,28.3,92.0,5.81,0.33,0,17,0,4.64
+F00320,Negros Occidental,Wet,1.18,Inbred,Rainfed,1902.0,28.4,101.0,6.53,0.1,0,18,1,3.34
+F00321,Aklan,Dry,0.75,Inbred,Irrigated,329.0,27.5,159.0,6.03,0.07,0,14,0,5.87
+F00322,Iloilo,Dry,0.96,Hybrid,Rainfed,676.0,29.5,102.0,5.7,0.04,0,18,1,4.95
+F00323,Capiz,Dry,0.81,Inbred,Irrigated,429.0,29.4,69.0,6.22,0.17,0,22,0,3.97
+F00324,Guimaras,Wet,3.88,Inbred,Irrigated,1421.0,27.5,131.0,5.6,0.36,1,9,0,4.36
+F00325,Capiz,Dry,3.61,Inbred,Irrigated,268.0,27.8,129.0,5.5,0.12,0,37,1,4.78
+F00326,Antique,Dry,2.85,Inbred,Irrigated,610.0,29.3,76.0,5.57,0.05,2,34,1,3.5
+F00327,Negros Occidental,Dry,4.77,Inbred,Irrigated,507.0,30.4,87.0,5.23,0.17,0,36,1,4.14
+F00328,Guimaras,Wet,3.57,Hybrid,Rainfed,836.0,26.8,106.0,6.23,0.12,1,44,0,5.04
+F00329,Negros Occidental,Dry,1.36,Inbred,Irrigated,893.0,28.7,97.0,6.6,0.16,0,15,1,4.94
+F00330,Iloilo,Wet,3.11,Hybrid,Rainfed,1698.0,27.1,,5.58,0.15,1,1,0,3.84
+F00331,Iloilo,Wet,2.15,Hybrid,Irrigated,1572.0,28.0,94.0,6.26,0.09,0,34,1,5.59
+F00332,Negros Occidental,Dry,0.85,Inbred,Rainfed,561.0,29.1,123.0,6.93,0.13,0,29,1,2.73
+F00333,Iloilo,Wet,1.1,Inbred,Irrigated,1716.0,27.0,104.0,6.34,0.06,2,4,0,5.06
+F00334,Iloilo,Wet,1.94,Hybrid,Irrigated,1523.0,28.4,,5.99,0.07,2,44,1,5.7
+F00335,Negros Occidental,Wet,2.6,Inbred,Irrigated,1121.0,28.1,21.0,5.5,0.08,1,6,0,3.55
+F00336,Negros Occidental,Wet,1.84,Inbred,Irrigated,1420.0,28.0,37.0,6.13,0.11,0,25,0,4.53
+F00337,Capiz,Wet,0.24,Hybrid,Rainfed,838.0,27.4,130.0,5.55,0.13,0,2,1,5.15
+F00338,Negros Occidental,Wet,1.23,Inbred,Rainfed,1399.0,27.9,112.0,5.8,0.3,2,33,0,3.25
+F00339,Antique,Dry,5.32,Traditional,Irrigated,533.0,28.5,88.0,5.86,0.27,0,22,1,4.24
+F00340,Iloilo,Dry,0.74,Inbred,Irrigated,213.0,27.0,62.0,6.45,0.05,0,12,0,4.56
+F00341,Guimaras,Wet,3.26,Inbred,Irrigated,1939.0,26.7,93.0,6.48,0.24,1,5,0,3.37
+F00342,Aklan,Wet,0.74,Traditional,Rainfed,1702.0,27.1,125.0,5.44,0.32,0,12,0,2.14
+F00343,Iloilo,Dry,2.02,Inbred,Irrigated,626.0,28.8,129.0,5.63,0.19,0,42,0,4.08
+F00344,Antique,Wet,1.91,Inbred,Irrigated,1464.0,28.7,79.0,6.44,0.16,1,19,0,4.27
+F00345,Iloilo,Wet,1.35,Inbred,Rainfed,2290.0,28.3,88.0,5.3,0.23,2,13,0,2.14
+F00346,Iloilo,Wet,3.22,Traditional,Irrigated,1380.0,27.1,69.0,6.67,0.2,1,19,1,4.21
+F00347,Negros Occidental,Dry,0.67,Inbred,Irrigated,1039.0,27.4,91.0,5.73,0.16,0,23,1,3.8
+F00348,Capiz,Dry,0.9,Hybrid,Rainfed,382.0,28.1,74.0,5.78,0.28,0,40,0,3.89
+F00349,Iloilo,Wet,1.46,Hybrid,Irrigated,2086.0,28.2,94.0,6.27,0.45,2,15,0,4.27
+F00350,Aklan,Dry,0.2,Inbred,Irrigated,483.0,28.7,61.0,6.62,0.43,0,12,1,3.69
+F00351,Negros Occidental,Dry,1.08,Inbred,Rainfed,642.0,26.3,72.0,5.43,0.15,0,39,0,2.76
+F00352,Iloilo,Dry,0.8,Hybrid,Rainfed,585.0,30.3,151.0,5.33,0.07,1,3,1,4.14
+F00353,Negros Occidental,Wet,0.26,Inbred,Irrigated,1402.0,27.3,66.0,5.99,0.6,0,36,1,4.31
+F00354,Antique,Wet,0.68,Traditional,Irrigated,1787.0,27.1,129.0,6.61,0.22,4,3,0,2.8
+F00355,Capiz,Dry,2.19,Inbred,Rainfed,657.0,28.7,84.0,4.76,0.29,0,29,0,2.04
+F00356,Aklan,Dry,1.38,Hybrid,Irrigated,80.0,27.8,56.0,5.73,0.06,0,19,0,5.52
+F00357,Capiz,Dry,4.02,Traditional,Irrigated,179.0,28.9,69.0,6.7,0.1,0,5,0,3.27
+F00358,Negros Occidental,Dry,3.0,Inbred,Rainfed,539.0,29.0,87.0,5.59,0.16,0,33,0,2.94
+F00359,Capiz,Dry,0.21,Hybrid,Rainfed,563.0,29.5,90.0,5.93,0.19,0,16,0,4.24
+F00360,Iloilo,Wet,1.05,Traditional,Irrigated,1174.0,27.7,105.0,5.13,0.09,2,16,0,2.81
+F00361,Capiz,Dry,1.47,Inbred,Irrigated,342.0,28.2,53.0,5.85,0.5,0,10,1,4.45
+F00362,Antique,Dry,0.2,Inbred,Irrigated,456.0,27.4,27.0,5.45,0.06,0,25,1,4.23
+F00363,Capiz,Dry,2.76,Inbred,Irrigated,452.0,27.3,73.0,5.09,0.29,0,9,1,3.37
+F00364,Capiz,Dry,1.17,Hybrid,Rainfed,178.0,28.8,140.0,6.05,0.1,2,17,0,3.58
+F00365,Capiz,Wet,0.87,Inbred,Irrigated,1146.0,27.0,81.0,6.65,0.42,1,30,0,4.4
+F00366,Iloilo,Wet,0.51,Hybrid,Irrigated,1289.0,26.7,34.0,5.83,0.36,0,11,0,4.17
+F00367,Negros Occidental,Wet,0.48,Inbred,Rainfed,1964.0,27.6,114.0,6.36,0.17,3,37,1,3.01
+F00368,Capiz,Wet,1.15,Hybrid,Rainfed,2037.0,27.8,118.0,6.63,0.54,0,10,1,4.15
+F00369,Capiz,Dry,2.65,Inbred,Irrigated,197.0,28.7,75.0,6.35,0.4,0,28,0,3.82
+F00370,Iloilo,Dry,1.32,Inbred,Rainfed,651.0,30.3,63.0,6.67,0.27,0,30,0,2.37
+F00371,Iloilo,Wet,0.59,Inbred,Rainfed,1202.0,26.2,114.0,6.16,0.23,1,5,1,3.86
+F00372,Iloilo,Wet,0.36,Hybrid,Rainfed,1534.0,26.2,94.0,6.31,0.43,0,11,1,4.09
+F00373,Capiz,Dry,2.54,Inbred,Irrigated,506.0,29.0,63.0,7.32,0.36,0,44,0,3.64
+F00374,Negros Occidental,Dry,1.0,Hybrid,Irrigated,531.0,28.0,98.0,4.92,0.13,0,3,0,4.09
+F00375,Iloilo,Wet,0.73,Inbred,Irrigated,1305.0,27.6,92.0,6.06,0.27,1,42,0,3.84
+F00376,Iloilo,Dry,2.28,Inbred,Irrigated,486.0,29.3,90.0,5.49,0.13,0,22,1,4.44
+F00377,Negros Occidental,Wet,1.11,Inbred,Irrigated,1643.0,26.9,89.0,5.88,0.08,3,8,0,3.96
+F00378,Negros Occidental,Dry,3.85,Inbred,Rainfed,457.0,28.3,106.0,4.8,0.2,0,28,0,1.73
+F00379,Iloilo,Wet,2.36,Hybrid,Irrigated,1388.0,27.8,94.0,6.18,0.24,1,32,0,5.96
+F00380,Iloilo,Wet,0.64,Inbred,Irrigated,1138.0,27.9,,6.08,0.3,1,36,0,4.01
+F00381,Aklan,Wet,3.16,Traditional,Irrigated,1800.0,26.4,116.0,5.59,0.05,0,15,0,3.8
+F00382,Antique,Dry,2.05,Hybrid,Rainfed,556.0,28.2,92.0,5.47,0.1,0,44,0,3.64
+F00383,Antique,Dry,0.59,Hybrid,Irrigated,537.0,28.6,110.0,6.17,0.25,0,33,0,5.32
+F00384,Negros Occidental,Wet,1.4,Inbred,Irrigated,1862.0,28.6,41.0,5.61,0.21,6,3,1,1.86
+F00385,Iloilo,Dry,1.15,Inbred,Rainfed,942.0,29.5,22.0,7.14,0.13,0,15,1,2.6
+F00386,Guimaras,Wet,2.03,Inbred,Irrigated,1778.0,27.6,102.0,5.81,0.21,0,27,0,4.7
+F00387,Negros Occidental,Wet,1.4,Inbred,Irrigated,1478.0,27.8,128.0,5.19,0.14,3,43,0,3.44
+F00388,Antique,Dry,0.52,Hybrid,Irrigated,294.0,29.5,42.0,5.86,0.17,1,1,0,4.53
+F00389,Aklan,Dry,0.51,Inbred,Irrigated,773.0,30.7,108.0,6.57,0.41,1,10,1,3.26
+F00390,Antique,Wet,0.92,Inbred,Rainfed,1484.0,28.5,65.0,7.27,0.2,2,39,0,2.12
+F00391,Capiz,Dry,2.19,Hybrid,Irrigated,267.0,27.9,57.0,6.39,0.3,0,18,1,5.73
+F00392,Antique,Dry,1.55,Inbred,Rainfed,776.0,29.3,112.0,6.2,0.48,0,23,0,2.88
+F00393,Iloilo,Dry,3.14,Hybrid,Irrigated,716.0,29.0,89.0,5.34,0.51,0,14,1,4.02
+F00394,Antique,Dry,3.85,Hybrid,Rainfed,315.0,30.0,115.0,5.61,0.11,0,25,0,3.84
+F00395,Iloilo,Wet,0.57,Hybrid,Irrigated,1042.0,28.0,98.0,7.13,0.24,3,35,0,3.87
+F00396,Negros Occidental,Dry,1.37,Inbred,Irrigated,427.0,29.0,123.0,5.95,0.21,0,9,1,4.38
+F00397,Negros Occidental,Dry,0.97,Traditional,Rainfed,517.0,28.8,70.0,7.1,0.39,0,27,0,2.2
+F00398,Antique,Dry,0.57,Inbred,Irrigated,363.0,29.4,174.0,,0.02,0,2,1,4.75
+F00399,Negros Occidental,Dry,1.7,Inbred,Irrigated,562.0,28.7,144.0,5.63,0.49,0,28,1,4.11
+F00400,Iloilo,Dry,1.83,Inbred,Irrigated,638.0,28.6,52.0,,0.28,0,11,0,3.76
+F00401,Negros Occidental,Wet,3.04,Inbred,Rainfed,1516.0,26.9,13.0,,0.07,0,13,0,3.53
+F00402,Negros Occidental,Wet,1.12,Inbred,Irrigated,1024.0,27.5,110.0,5.3,0.11,2,22,1,4.6
+F00403,Aklan,Dry,0.99,Inbred,Irrigated,442.0,29.1,84.0,5.16,0.3,0,15,0,3.47
+F00404,Iloilo,Dry,3.19,Hybrid,Rainfed,370.0,26.8,115.0,6.65,0.26,0,5,0,3.3
+F00405,Iloilo,Wet,0.61,Inbred,Irrigated,1310.0,26.6,103.0,5.62,0.27,1,44,0,3.58
+F00406,Negros Occidental,Wet,1.53,Inbred,Irrigated,1791.0,26.9,88.0,6.2,0.04,1,43,1,4.16
+F00407,Capiz,Dry,2.11,Inbred,Rainfed,149.0,29.9,120.0,6.27,0.09,0,16,0,2.66
+F00408,Negros Occidental,Wet,2.7,Hybrid,Rainfed,1487.0,26.8,103.0,6.62,0.54,0,14,0,3.94
+F00409,Iloilo,Dry,0.93,Inbred,Irrigated,374.0,29.9,36.0,5.7,0.23,0,19,0,3.16
+F00410,Iloilo,Dry,2.78,Traditional,Rainfed,80.0,29.5,83.0,5.71,0.46,0,17,1,1.71
+F00411,Iloilo,Dry,1.07,Inbred,Irrigated,627.0,27.9,100.0,5.36,0.39,1,30,1,3.69
+F00412,Iloilo,Wet,0.46,Hybrid,Irrigated,1718.0,26.9,74.0,6.93,0.07,1,26,0,4.37
+F00413,Iloilo,Wet,2.79,Traditional,Rainfed,1008.0,29.0,101.0,6.18,0.2,2,42,0,2.78
+F00414,Iloilo,Dry,1.47,Hybrid,Irrigated,417.0,29.6,56.0,5.35,0.3,0,25,1,4.77
+F00415,Antique,Dry,2.2,Hybrid,Irrigated,775.0,30.1,92.0,6.13,0.13,0,31,1,6.46
+F00416,Aklan,Wet,0.2,Inbred,Irrigated,1347.0,28.2,107.0,5.85,0.29,0,6,1,4.62
+F00417,Iloilo,Wet,2.45,Inbred,Irrigated,1403.0,28.2,74.0,5.19,0.1,2,16,0,2.78
+F00418,Negros Occidental,Dry,2.5,Inbred,Irrigated,280.0,28.2,43.0,5.32,0.16,0,2,0,3.73
+F00419,Antique,Dry,2.09,Hybrid,Irrigated,652.0,28.4,110.0,4.79,0.67,0,2,1,3.66
+F00420,Negros Occidental,Wet,1.63,Traditional,Irrigated,1413.0,27.5,92.0,5.61,0.22,0,26,0,4.36
+F00421,Guimaras,Dry,1.18,Hybrid,Rainfed,579.0,29.8,62.0,6.18,0.1,0,39,1,3.48
+F00422,Iloilo,Dry,2.12,Inbred,Rainfed,416.0,28.9,65.0,5.93,0.48,0,21,1,2.3
+F00423,Antique,Wet,1.42,Traditional,Irrigated,1420.0,27.8,54.0,5.91,0.51,1,22,1,2.99
+F00424,Aklan,Wet,4.38,Inbred,Irrigated,1364.0,28.4,44.0,5.92,0.16,2,40,1,3.6
+F00425,Aklan,Wet,3.86,Hybrid,Irrigated,1664.0,29.2,107.0,6.26,0.06,1,6,1,5.55
+F00426,Iloilo,Wet,2.25,Traditional,Rainfed,1443.0,27.5,65.0,6.07,0.15,0,12,0,3.25
+F00427,Capiz,Wet,0.8,Inbred,Irrigated,1197.0,27.0,130.0,4.56,0.11,2,44,0,2.62
+F00428,Iloilo,Dry,0.75,Inbred,Irrigated,626.0,28.7,75.0,5.96,0.45,1,37,0,4.0
+F00429,Aklan,Wet,0.76,Inbred,Rainfed,1162.0,28.7,105.0,6.73,0.16,1,11,0,2.75
+F00430,Capiz,Wet,1.29,Hybrid,Rainfed,1444.0,27.9,62.0,5.48,0.25,1,36,0,3.71
+F00431,Capiz,Dry,1.27,Inbred,Rainfed,714.0,28.4,84.0,5.65,0.21,0,17,0,3.2
+F00432,Iloilo,Wet,0.4,Inbred,Rainfed,1232.0,27.7,110.0,4.5,0.68,1,41,0,1.13
+F00433,Guimaras,Dry,1.4,Hybrid,Rainfed,749.0,27.1,103.0,6.21,0.37,1,12,1,4.3
+F00434,Negros Occidental,Wet,1.93,Inbred,Irrigated,1261.0,28.3,82.0,6.47,0.39,1,25,1,3.76
+F00435,Iloilo,Dry,0.94,Inbred,Irrigated,814.0,29.0,89.0,5.93,0.29,0,33,0,4.3
+F00436,Capiz,Dry,3.6,Hybrid,Irrigated,90.0,27.5,27.0,7.07,0.1,0,4,1,5.75
+F00437,Antique,Wet,0.2,Inbred,Rainfed,1743.0,26.4,143.0,6.12,0.57,2,25,0,2.5
+F00438,Negros Occidental,Wet,0.82,Traditional,Irrigated,1680.0,27.1,118.0,5.08,0.26,0,38,1,3.5
+F00439,Aklan,Wet,0.7,Hybrid,Irrigated,1702.0,27.5,71.0,5.63,0.39,1,24,0,3.52
+F00440,Iloilo,Dry,3.15,Inbred,Irrigated,399.0,28.6,156.0,5.51,0.15,0,25,1,4.7
+F00441,Iloilo,Dry,0.36,Inbred,Rainfed,543.0,28.5,67.0,6.03,0.15,0,38,0,3.39
+F00442,Negros Occidental,Wet,0.92,Inbred,Irrigated,1678.0,26.1,95.0,6.32,0.19,1,43,1,4.82
+F00443,Antique,Dry,0.93,Hybrid,Rainfed,603.0,27.8,,6.51,0.07,0,14,0,4.38
+F00444,Antique,Dry,0.7,Inbred,Rainfed,483.0,28.9,151.0,6.01,0.39,0,4,1,3.7
+F00445,Iloilo,Dry,2.31,Inbred,Rainfed,278.0,30.0,97.0,5.56,0.46,0,3,0,1.31
+F00446,Iloilo,Dry,5.08,Inbred,Rainfed,565.0,29.5,112.0,6.22,0.3,0,13,1,3.33
+F00447,Guimaras,Wet,1.53,Hybrid,Irrigated,1771.0,27.5,108.0,5.84,0.31,1,23,1,5.22
+F00448,Capiz,Wet,2.16,Inbred,Irrigated,1672.0,27.4,104.0,6.05,0.02,2,42,0,4.86
+F00449,Iloilo,Wet,0.44,Inbred,Rainfed,1649.0,26.0,123.0,6.57,0.4,1,38,0,2.64
+F00450,Negros Occidental,Wet,2.11,Hybrid,Irrigated,1433.0,26.7,87.0,5.97,0.49,1,36,1,5.08
+F00451,Capiz,Dry,0.39,Inbred,Irrigated,629.0,27.8,42.0,6.86,0.28,0,28,0,4.18
+F00452,Iloilo,Wet,0.48,Inbred,Rainfed,869.0,28.4,120.0,6.39,0.13,2,15,0,2.79
+F00453,Capiz,Wet,0.97,Traditional,Irrigated,1290.0,28.3,185.0,5.88,0.23,1,33,0,4.52
+F00454,Iloilo,Wet,5.47,Inbred,Irrigated,1726.0,27.6,80.0,6.32,0.13,1,36,1,4.67
+F00455,Aklan,Wet,1.07,Inbred,Rainfed,1774.0,27.2,95.0,5.73,0.49,0,25,0,3.16
+F00456,Negros Occidental,Dry,1.97,Inbred,Irrigated,346.0,28.7,76.0,5.51,0.33,0,8,0,3.11
+F00457,Antique,Wet,4.06,Traditional,Irrigated,1710.0,27.0,69.0,5.89,0.41,0,19,1,3.63
+F00458,Iloilo,Dry,0.78,Inbred,Irrigated,675.0,27.5,115.0,5.8,0.17,0,12,0,4.6
+F00459,Iloilo,Dry,2.47,Inbred,Irrigated,322.0,29.4,58.0,5.07,0.27,0,35,0,3.52
+F00460,Capiz,Wet,0.61,Inbred,Irrigated,1815.0,26.8,75.0,6.86,0.32,2,13,1,3.59
+F00461,Negros Occidental,Wet,0.4,Traditional,Irrigated,1729.0,27.2,34.0,6.29,0.33,4,30,1,3.0
+F00462,Negros Occidental,Wet,1.18,Inbred,Irrigated,1266.0,26.9,91.0,6.56,0.17,3,11,0,3.87
+F00463,Iloilo,Wet,1.7,Hybrid,Irrigated,1541.0,27.0,79.0,4.5,0.06,1,43,0,3.32
+F00464,Iloilo,Wet,1.61,Inbred,Irrigated,1127.0,27.2,93.0,6.38,0.43,1,7,1,3.39
+F00465,Capiz,Wet,0.2,Inbred,Rainfed,1038.0,28.1,71.0,5.34,0.24,0,30,0,2.72
+F00466,Negros Occidental,Dry,3.35,Inbred,Irrigated,527.0,30.7,93.0,5.64,0.07,0,19,0,3.11
+F00467,Negros Occidental,Dry,1.83,Hybrid,Rainfed,570.0,29.2,62.0,5.22,0.41,0,30,1,3.25
+F00468,Aklan,Wet,3.38,Hybrid,Rainfed,1657.0,27.7,84.0,6.24,0.26,0,6,1,5.01
+F00469,Iloilo,Dry,0.74,Inbred,Rainfed,460.0,28.3,0.0,5.69,0.42,1,34,1,1.67
+F00470,Iloilo,Dry,3.58,Hybrid,Irrigated,401.0,29.2,95.0,7.22,0.27,0,28,1,5.57
+F00471,Iloilo,Dry,1.76,Inbred,Irrigated,377.0,28.2,31.0,6.07,0.3,0,26,1,3.76
+F00472,Negros Occidental,Wet,0.56,Hybrid,Rainfed,1565.0,28.7,74.0,5.56,0.22,2,5,1,3.83
+F00473,Capiz,Dry,0.55,Hybrid,Rainfed,452.0,30.2,101.0,5.94,0.15,1,35,0,3.35
+F00474,Iloilo,Dry,0.88,Inbred,Rainfed,752.0,30.2,112.0,5.95,0.39,0,10,1,2.67
+F00475,Negros Occidental,Dry,2.31,Hybrid,Rainfed,473.0,28.8,75.0,5.47,0.05,0,30,1,4.25
+F00476,Capiz,Wet,2.12,Inbred,Irrigated,1441.0,27.7,,6.21,0.19,0,8,1,4.69
+F00477,Antique,Wet,0.52,Inbred,Irrigated,1902.0,28.9,60.0,6.05,0.16,0,41,0,3.93
+F00478,Negros Occidental,Wet,2.81,Inbred,Rainfed,1187.0,27.3,111.0,6.29,0.28,0,26,0,3.73
+F00479,Aklan,Wet,0.2,Traditional,Irrigated,2027.0,26.4,142.0,6.18,0.17,1,38,1,5.07
+F00480,Capiz,Wet,1.88,Inbred,Irrigated,1219.0,29.6,,6.68,0.07,1,35,1,3.6
+F00481,Negros Occidental,Wet,0.66,Inbred,Irrigated,1766.0,28.6,111.0,6.72,0.23,1,20,0,3.19
+F00482,Negros Occidental,Dry,0.66,Inbred,Irrigated,948.0,27.4,110.0,5.69,0.4,0,36,0,4.5
+F00483,Capiz,Dry,0.5,Inbred,Rainfed,543.0,28.2,75.0,6.66,0.2,0,2,0,3.34
+F00484,Aklan,Dry,1.11,Hybrid,Irrigated,345.0,30.2,89.0,6.44,0.09,0,27,0,5.68
+F00485,Negros Occidental,Wet,0.96,Hybrid,Rainfed,861.0,26.2,59.0,6.15,0.29,3,36,0,2.78
+F00486,Negros Occidental,Wet,2.61,Inbred,Irrigated,2334.0,27.6,60.0,6.17,0.03,5,14,1,2.96
+F00487,Iloilo,Wet,1.73,Hybrid,Irrigated,1731.0,27.6,70.0,7.07,0.05,0,17,0,5.06
+F00488,Aklan,Wet,3.65,Inbred,Rainfed,1849.0,27.6,123.0,6.38,0.13,2,22,1,3.54
+F00489,Aklan,Dry,1.49,Traditional,Rainfed,456.0,30.4,116.0,6.77,0.19,0,39,0,2.57
+F00490,Iloilo,Wet,1.49,Hybrid,Rainfed,1760.0,27.4,74.0,,0.04,1,25,0,3.27
+F00491,Negros Occidental,Dry,1.35,Hybrid,Irrigated,216.0,28.2,93.0,6.05,0.43,0,35,1,5.77
+F00492,Negros Occidental,Dry,2.83,Inbred,Irrigated,842.0,28.7,81.0,6.26,0.37,0,38,0,4.29
+F00493,Capiz,Dry,2.75,Hybrid,Irrigated,755.0,30.9,121.0,5.93,0.4,1,11,0,4.73
+F00494,Antique,Wet,0.54,Inbred,Irrigated,1489.0,27.1,60.0,6.03,0.19,1,7,0,3.74
+F00495,Iloilo,Dry,3.18,Inbred,Rainfed,188.0,29.4,113.0,5.43,0.21,0,23,0,2.65
+F00496,Iloilo,Dry,1.9,Traditional,Irrigated,505.0,27.0,87.0,5.72,0.33,0,8,0,3.65
+F00497,Iloilo,Dry,2.18,Traditional,Irrigated,577.0,29.1,79.0,5.13,0.05,0,29,0,3.07
+F00498,Iloilo,Wet,1.33,Inbred,Irrigated,2075.0,26.6,99.0,5.62,0.2,1,42,0,4.62
+F00499,Negros Occidental,Dry,3.86,Inbred,Rainfed,102.0,29.9,85.0,6.42,0.11,0,16,1,2.54
+F00500,Capiz,Dry,3.07,Traditional,Rainfed,533.0,28.9,9.0,5.78,0.39,0,28,1,2.21
+F00501,Antique,Wet,0.59,Inbred,Rainfed,1524.0,28.0,91.0,5.43,0.29,1,2,0,3.05
+F00502,Iloilo,Dry,3.48,Inbred,Irrigated,228.0,28.8,113.0,6.36,0.34,0,8,0,3.84
+F00503,Capiz,Wet,0.51,Hybrid,Rainfed,1425.0,28.0,111.0,5.99,0.07,1,3,1,4.9
+F00504,Negros Occidental,Wet,0.2,Hybrid,Irrigated,1137.0,27.7,131.0,6.38,0.17,0,6,0,6.35
+F00505,Capiz,Dry,3.13,Inbred,Rainfed,628.0,28.6,69.0,6.43,0.2,0,32,0,3.97
+F00506,Antique,Dry,0.84,Traditional,Rainfed,913.0,28.3,79.0,6.22,0.12,0,10,0,2.56
+F00507,Aklan,Dry,0.79,Inbred,Rainfed,390.0,27.6,80.0,6.71,0.39,0,18,1,2.73
+F00508,Capiz,Wet,0.94,Traditional,Rainfed,1497.0,27.9,119.0,7.38,0.25,3,13,1,1.14
+F00509,Negros Occidental,Dry,3.88,Hybrid,Irrigated,709.0,29.5,110.0,7.35,0.62,0,8,1,3.09
+F00510,Iloilo,Dry,2.08,Traditional,Irrigated,499.0,29.5,,5.32,0.23,0,42,1,3.18
+F00511,Antique,Wet,0.56,Traditional,Irrigated,1749.0,28.1,57.0,5.94,0.08,3,30,1,4.23
+F00512,Iloilo,Wet,2.53,Traditional,Rainfed,1432.0,28.6,51.0,5.5,0.35,1,18,0,1.95
+F00513,Capiz,Dry,0.68,Inbred,Irrigated,344.0,29.6,92.0,5.79,0.06,0,39,0,4.44
+F00514,Guimaras,Wet,1.46,Inbred,Rainfed,1253.0,25.7,92.0,5.06,0.31,2,1,1,2.22
+F00515,Negros Occidental,Wet,5.63,Hybrid,Rainfed,1633.0,26.9,90.0,6.72,0.22,2,27,1,3.61
+F00516,Iloilo,Dry,2.0,Inbred,Irrigated,80.0,28.0,77.0,7.25,0.06,0,38,1,3.93
+F00517,Antique,Wet,0.73,Hybrid,Irrigated,1719.0,25.3,87.0,5.47,0.52,2,26,0,2.86
+F00518,Negros Occidental,Wet,3.55,Inbred,Rainfed,1487.0,27.5,94.0,5.2,0.15,1,13,1,2.34
+F00519,Antique,Dry,4.55,Hybrid,Irrigated,693.0,29.4,92.0,6.06,0.1,0,42,1,5.66
+F00520,Negros Occidental,Wet,0.66,Traditional,Rainfed,951.0,28.5,74.0,6.75,0.44,0,15,0,1.03
+F00521,Capiz,Dry,4.72,Inbred,Rainfed,472.0,27.2,121.0,5.68,0.27,1,15,0,1.83
+F00522,Aklan,Dry,1.42,Traditional,Irrigated,465.0,27.8,53.0,6.02,0.19,0,44,1,3.44
+F00523,Negros Occidental,Wet,2.76,Hybrid,Irrigated,1411.0,27.5,156.0,6.67,0.3,2,3,0,5.38
+F00524,Capiz,Wet,1.39,Inbred,Rainfed,1460.0,27.4,136.0,6.01,0.42,4,20,0,1.13
+F00525,Guimaras,Wet,1.41,Inbred,Irrigated,1497.0,27.7,,5.56,0.03,0,12,0,5.2
+F00526,Iloilo,Dry,1.98,Hybrid,Rainfed,640.0,29.2,121.0,5.91,0.46,1,18,1,3.08
+F00527,Antique,Wet,1.37,Hybrid,Rainfed,1526.0,26.5,116.0,5.59,0.34,1,18,1,3.5
+F00528,Antique,Wet,0.23,Inbred,Irrigated,1792.0,27.8,96.0,5.22,0.35,1,41,0,3.76
+F00529,Iloilo,Dry,1.35,Traditional,Irrigated,422.0,28.0,115.0,6.47,0.44,1,29,0,3.09
+F00530,Negros Occidental,Wet,3.1,Inbred,Irrigated,2133.0,27.2,114.0,6.51,0.3,0,43,0,4.24
+F00531,Antique,Dry,3.65,Inbred,Irrigated,741.0,27.9,84.0,6.52,0.49,0,24,0,3.81
+F00532,Capiz,Wet,1.8,Hybrid,Irrigated,1503.0,28.0,77.0,,0.03,2,13,1,4.71
+F00533,Iloilo,Wet,1.92,Hybrid,Irrigated,1475.0,27.6,55.0,6.17,0.08,1,36,0,4.89
+F00534,Negros Occidental,Wet,0.95,Traditional,Irrigated,2076.0,27.1,97.0,6.2,0.08,2,32,1,3.52
+F00535,Negros Occidental,Wet,3.01,Inbred,Rainfed,2026.0,28.2,53.0,6.37,0.18,1,21,0,1.84
+F00536,Antique,Dry,1.88,Inbred,Rainfed,456.0,29.6,60.0,5.75,0.25,0,10,1,2.14
+F00537,Iloilo,Wet,3.57,Inbred,Irrigated,1703.0,27.2,102.0,6.87,0.3,2,41,0,3.79
+F00538,Aklan,Wet,2.42,Inbred,Irrigated,1483.0,26.2,105.0,5.25,0.32,1,37,1,3.98
+F00539,Negros Occidental,Dry,1.88,Hybrid,Irrigated,448.0,28.6,60.0,4.89,0.18,1,36,0,4.01
+F00540,Negros Occidental,Dry,1.73,Hybrid,Rainfed,696.0,28.8,82.0,6.25,0.16,0,14,1,4.82
+F00541,Negros Occidental,Wet,2.8,Hybrid,Rainfed,1362.0,28.2,153.0,6.25,0.1,3,17,1,4.79
+F00542,Negros Occidental,Dry,2.7,Inbred,Irrigated,555.0,29.0,125.0,5.51,0.22,0,13,0,3.76
+F00543,Negros Occidental,Dry,1.72,Inbred,Irrigated,610.0,28.7,,6.5,0.05,1,21,0,4.41
+F00544,Capiz,Wet,1.58,Hybrid,Irrigated,1552.0,26.7,116.0,5.65,0.26,1,37,1,4.88
+F00545,Negros Occidental,Dry,0.84,Inbred,Rainfed,327.0,30.3,89.0,5.65,0.29,0,21,1,2.21
+F00546,Negros Occidental,Dry,0.72,Hybrid,Rainfed,582.0,28.8,140.0,5.95,0.17,0,29,1,3.93
+F00547,Iloilo,Dry,2.1,Inbred,Rainfed,630.0,28.9,63.0,5.31,0.18,0,10,1,2.82
+F00548,Iloilo,Wet,1.1,Traditional,Irrigated,1386.0,27.1,88.0,6.05,0.26,1,17,1,2.99
+F00549,Capiz,Wet,2.21,Inbred,Irrigated,2191.0,29.0,151.0,5.51,0.21,1,32,0,3.9
+F00550,Negros Occidental,Dry,1.23,Hybrid,Irrigated,826.0,27.9,75.0,5.96,0.08,1,4,0,5.08
+F00551,Iloilo,Dry,2.55,Hybrid,Irrigated,536.0,28.7,121.0,5.94,0.22,0,32,0,5.68
+F00552,Capiz,Dry,0.49,Traditional,Irrigated,790.0,29.7,63.0,6.36,0.31,0,33,1,3.25
+F00553,Negros Occidental,Dry,1.89,Inbred,Rainfed,606.0,29.5,65.0,5.71,0.36,1,39,1,2.35
+F00554,Negros Occidental,Wet,2.26,Hybrid,Irrigated,1690.0,28.5,50.0,6.65,0.29,0,33,1,4.55
+F00555,Negros Occidental,Dry,4.57,Hybrid,Rainfed,176.0,28.2,46.0,5.58,0.25,0,18,1,5.04
+F00556,Negros Occidental,Wet,3.73,Inbred,Irrigated,1334.0,27.6,112.0,6.06,0.44,1,36,0,4.25
+F00557,Negros Occidental,Dry,2.16,Hybrid,Irrigated,677.0,29.4,110.0,6.13,0.13,0,13,0,6.0
+F00558,Iloilo,Wet,0.66,Inbred,Irrigated,1902.0,28.4,99.0,6.17,0.14,1,3,0,4.2
+F00559,Iloilo,Dry,0.33,Traditional,Rainfed,684.0,28.0,97.0,4.79,0.26,0,34,0,0.8
+F00560,Iloilo,Dry,1.0,Hybrid,Irrigated,683.0,28.1,68.0,4.79,0.4,0,6,0,3.4
+F00561,Antique,Dry,0.42,Hybrid,Irrigated,413.0,29.5,72.0,4.67,0.05,0,3,1,4.16
+F00562,Antique,Wet,0.38,Hybrid,Rainfed,689.0,28.6,143.0,6.1,0.31,1,36,0,3.51
+F00563,Capiz,Dry,3.46,Inbred,Irrigated,924.0,28.9,49.0,6.5,0.33,0,23,1,4.29
+F00564,Negros Occidental,Wet,1.52,Hybrid,Irrigated,1820.0,27.4,94.0,5.95,0.38,4,25,0,3.78
+F00565,Capiz,Dry,3.65,Traditional,Rainfed,418.0,28.3,89.0,5.12,0.3,0,37,0,1.21
+F00566,Antique,Dry,1.8,Inbred,Rainfed,580.0,29.5,88.0,6.26,0.26,0,26,1,2.46
+F00567,Capiz,Wet,0.87,Traditional,Irrigated,2040.0,27.1,89.0,6.41,0.05,1,25,0,4.08
+F00568,Capiz,Dry,1.52,Hybrid,Irrigated,400.0,28.7,70.0,5.98,0.4,0,19,0,4.72
+F00569,Guimaras,Wet,0.7,Traditional,Irrigated,1537.0,27.2,,4.85,0.49,1,35,1,2.13
+F00570,Aklan,Dry,0.82,Inbred,Irrigated,258.0,28.8,46.0,5.36,0.05,0,28,1,3.58
+F00571,Negros Occidental,Wet,2.18,Inbred,Irrigated,1469.0,28.5,109.0,7.03,0.33,2,43,0,3.08
+F00572,Iloilo,Dry,1.81,Hybrid,Irrigated,790.0,30.1,110.0,6.14,0.31,0,12,1,5.53
+F00573,Negros Occidental,Wet,0.72,Inbred,Irrigated,1426.0,26.9,40.0,6.83,0.16,1,28,0,4.44
+F00574,Aklan,Wet,4.52,Traditional,Irrigated,1340.0,28.2,64.0,6.04,0.11,1,37,0,4.12
+F00575,Iloilo,Dry,1.39,Hybrid,Irrigated,523.0,28.2,96.0,5.49,0.26,0,32,0,5.51
+F00576,Capiz,Wet,1.24,Inbred,Rainfed,1525.0,26.8,61.0,6.72,0.13,0,2,0,2.62
+F00577,Iloilo,Dry,0.76,Hybrid,Rainfed,549.0,28.0,91.0,6.63,0.22,0,9,1,4.12
+F00578,Negros Occidental,Dry,1.3,Traditional,Irrigated,560.0,27.7,,5.31,0.22,0,19,0,3.78
+F00579,Negros Occidental,Wet,2.55,Inbred,Irrigated,1368.0,27.8,96.0,6.25,0.14,2,1,0,3.62
+F00580,Capiz,Wet,1.68,Inbred,Rainfed,1238.0,28.7,107.0,5.89,0.21,1,29,0,3.6
+F00581,Capiz,Dry,1.51,Inbred,Rainfed,624.0,26.8,57.0,5.47,0.09,0,43,1,3.23
+F00582,Iloilo,Dry,4.42,Inbred,Rainfed,503.0,28.8,73.0,6.63,0.22,0,12,0,3.9
+F00583,Negros Occidental,Wet,0.37,Traditional,Irrigated,2149.0,26.5,48.0,5.69,0.36,3,42,0,2.51
+F00584,Antique,Dry,3.7,Traditional,Rainfed,940.0,27.8,90.0,5.64,0.22,0,7,0,2.21
+F00585,Iloilo,Wet,1.18,Hybrid,Irrigated,2027.0,26.6,132.0,6.35,0.14,0,44,0,5.75
+F00586,Antique,Wet,1.86,Inbred,Rainfed,1315.0,28.4,95.0,6.2,0.35,1,16,1,3.39
+F00587,Iloilo,Dry,2.11,Hybrid,Irrigated,702.0,28.5,76.0,5.51,0.17,0,7,1,4.88
+F00588,Negros Occidental,Wet,2.15,Inbred,Irrigated,1730.0,26.0,89.0,6.79,0.44,3,34,1,2.77
+F00589,Guimaras,Wet,0.53,Traditional,Irrigated,1392.0,27.1,,7.02,0.1,2,14,0,3.67
+F00590,Aklan,Dry,2.32,Hybrid,Irrigated,217.0,31.0,126.0,6.83,0.7,0,4,1,3.65
+F00591,Negros Occidental,Dry,1.24,Inbred,Irrigated,268.0,29.6,58.0,5.72,0.39,1,25,1,3.17
+F00592,Aklan,Dry,1.84,Traditional,Irrigated,674.0,28.8,97.0,5.27,0.31,0,37,1,3.57
+F00593,Negros Occidental,Wet,2.58,Hybrid,Rainfed,1354.0,27.9,87.0,5.16,0.31,0,31,1,4.26
+F00594,Capiz,Dry,3.68,Inbred,Rainfed,501.0,30.4,53.0,5.44,0.04,0,22,1,2.15
+F00595,Aklan,Dry,2.56,Inbred,Rainfed,144.0,27.5,99.0,6.02,0.05,0,5,1,3.58
+F00596,Iloilo,Wet,1.85,Traditional,Irrigated,1400.0,27.3,85.0,4.84,0.09,2,29,1,2.81
+F00597,Negros Occidental,Wet,1.6,Inbred,Rainfed,1586.0,27.9,117.0,4.7,0.09,0,19,0,2.81
+F00598,Antique,Dry,1.22,Inbred,Rainfed,751.0,29.6,145.0,6.19,0.27,0,42,1,3.66
+F00599,Negros Occidental,Wet,0.87,Inbred,Irrigated,829.0,27.4,85.0,6.93,0.34,2,18,1,4.11
+F00600,Antique,Wet,1.91,Hybrid,Irrigated,1305.0,29.4,94.0,7.09,0.17,4,32,1,3.73
+F00601,Negros Occidental,Dry,1.75,Traditional,Rainfed,452.0,28.5,110.0,7.11,0.18,0,24,1,2.56
+F00602,Iloilo,Dry,1.29,Traditional,Irrigated,763.0,27.5,89.0,5.8,0.26,0,10,0,3.81
+F00603,Aklan,Dry,0.71,Inbred,Irrigated,601.0,29.0,98.0,6.08,0.05,1,38,0,4.64
+F00604,Aklan,Wet,0.2,Traditional,Rainfed,1942.0,27.5,122.0,5.74,0.07,1,5,0,3.03
+F00605,Capiz,Dry,1.19,Traditional,Rainfed,678.0,29.0,90.0,4.96,0.42,0,39,1,1.55
+F00606,Capiz,Dry,0.79,Hybrid,Irrigated,571.0,29.7,122.0,5.76,0.47,0,22,0,4.57
+F00607,Aklan,Wet,1.7,Inbred,Rainfed,1862.0,27.7,99.0,5.34,0.05,0,23,1,3.41
+F00608,Capiz,Dry,1.29,Inbred,Irrigated,603.0,28.0,65.0,6.01,0.21,1,30,0,4.2
+F00609,Aklan,Dry,0.23,Inbred,Irrigated,159.0,27.9,112.0,6.11,0.34,0,27,0,4.47
+F00610,Negros Occidental,Wet,1.2,Inbred,Irrigated,1743.0,28.3,86.0,6.2,0.41,1,9,1,3.99
+F00611,Capiz,Wet,1.26,Inbred,Irrigated,1439.0,27.3,27.0,5.84,0.22,1,18,1,4.0
+F00612,Antique,Wet,1.35,Hybrid,Rainfed,1653.0,27.0,105.0,6.02,0.28,1,20,0,4.29
+F00613,Negros Occidental,Wet,0.53,Hybrid,Irrigated,734.0,27.1,77.0,,0.51,1,19,1,4.37
+F00614,Negros Occidental,Wet,1.51,Hybrid,Irrigated,1369.0,26.6,117.0,5.26,0.12,0,30,1,5.27
+F00615,Negros Occidental,Wet,1.86,Inbred,Rainfed,1729.0,28.4,109.0,6.16,0.05,1,16,1,3.95
+F00616,Capiz,Dry,1.96,Inbred,Rainfed,352.0,28.9,98.0,6.07,0.31,0,17,1,3.29
+F00617,Iloilo,Wet,4.25,Hybrid,Rainfed,1872.0,27.5,56.0,4.97,0.25,0,36,0,3.94
+F00618,Negros Occidental,Dry,0.68,Hybrid,Rainfed,603.0,29.9,67.0,6.16,0.17,0,35,0,3.42
+F00619,Iloilo,Wet,0.42,Inbred,Rainfed,1423.0,25.2,89.0,6.25,0.41,0,5,1,3.07
+F00620,Negros Occidental,Wet,1.98,Traditional,Rainfed,1207.0,27.8,44.0,5.19,0.18,3,41,0,1.66
+F00621,Iloilo,Dry,2.69,Inbred,Rainfed,429.0,29.8,81.0,6.11,0.3,1,41,0,1.88
+F00622,Guimaras,Wet,1.82,Inbred,Irrigated,1561.0,27.4,101.0,5.93,0.38,1,44,0,3.71
+F00623,Iloilo,Wet,1.18,Inbred,Irrigated,1603.0,27.3,154.0,5.54,0.26,0,19,0,4.88
+F00624,Capiz,Dry,0.71,Inbred,Irrigated,255.0,30.7,97.0,4.5,0.26,1,32,0,1.26
+F00625,Aklan,Wet,2.11,Hybrid,Rainfed,1590.0,27.4,110.0,6.23,0.22,4,18,1,2.98
+F00626,Antique,Wet,0.99,Traditional,Irrigated,1766.0,27.5,108.0,5.43,0.26,2,17,0,2.56
+F00627,Capiz,Wet,3.4,Inbred,Rainfed,1649.0,26.8,96.0,6.42,0.22,0,35,1,3.78
+F00628,Antique,Wet,1.81,Inbred,Irrigated,1661.0,27.5,83.0,6.19,0.11,0,44,0,5.22
+F00629,Negros Occidental,Dry,2.97,Inbred,Irrigated,559.0,29.1,121.0,6.3,0.05,0,12,0,3.9
+F00630,Antique,Dry,1.34,Hybrid,Rainfed,580.0,27.7,134.0,7.36,0.13,1,26,1,3.06
+F00631,Negros Occidental,Dry,0.91,Hybrid,Irrigated,872.0,28.3,77.0,6.2,0.52,0,2,0,4.09
+F00632,Iloilo,Wet,0.94,Inbred,Irrigated,1575.0,27.8,115.0,5.92,0.05,1,11,0,4.66
+F00633,Negros Occidental,Wet,4.05,Traditional,Rainfed,1759.0,26.1,50.0,6.35,0.58,2,41,0,1.64
+F00634,Iloilo,Wet,1.25,Inbred,Irrigated,1223.0,27.5,67.0,5.86,0.4,0,8,1,3.85
+F00635,Capiz,Dry,0.87,Traditional,Irrigated,754.0,29.2,89.0,6.0,0.03,1,15,0,3.65
+F00636,Antique,Wet,1.0,Inbred,Irrigated,1209.0,27.7,121.0,5.03,0.42,2,36,0,3.84
+F00637,Aklan,Wet,1.3,Inbred,Irrigated,1840.0,27.4,101.0,5.2,0.3,1,32,0,3.83
+F00638,Iloilo,Wet,0.85,Hybrid,Irrigated,1615.0,26.4,119.0,5.94,0.31,1,25,0,4.75
+F00639,Iloilo,Wet,2.28,Hybrid,Irrigated,1645.0,28.2,90.0,6.85,0.14,3,6,0,4.02
+F00640,Antique,Dry,1.12,Inbred,Irrigated,642.0,27.9,100.0,6.12,0.27,0,42,1,4.79
+F00641,Negros Occidental,Dry,1.24,Inbred,Irrigated,496.0,28.0,82.0,6.05,0.23,0,26,0,4.51
+F00642,Negros Occidental,Wet,1.05,Inbred,Irrigated,1911.0,26.7,99.0,6.58,0.34,0,2,1,3.54
+F00643,Capiz,Dry,1.47,Inbred,Irrigated,569.0,27.4,,7.41,0.15,0,36,0,3.81
+F00644,Capiz,Wet,1.39,Traditional,Irrigated,797.0,28.5,131.0,6.03,0.24,2,19,0,2.48
+F00645,Antique,Dry,0.31,Hybrid,Irrigated,80.0,29.6,58.0,6.01,0.08,0,27,0,4.39
+F00646,Negros Occidental,Wet,0.51,Inbred,Rainfed,1171.0,27.0,81.0,6.13,0.06,0,18,1,3.42
+F00647,Aklan,Dry,1.71,Hybrid,Irrigated,557.0,26.5,97.0,6.13,0.42,0,14,0,4.93
+F00648,Iloilo,Wet,1.8,Inbred,Rainfed,1298.0,27.9,110.0,5.92,0.29,1,5,0,2.92
+F00649,Iloilo,Dry,0.2,Hybrid,Irrigated,658.0,29.9,71.0,5.94,0.23,0,8,0,4.23
+F00650,Aklan,Wet,0.94,Traditional,Irrigated,1844.0,27.8,111.0,6.54,0.24,0,33,0,3.58
+F00651,Iloilo,Dry,2.41,Inbred,Irrigated,948.0,28.8,66.0,6.01,0.21,0,44,0,4.31
+F00652,Iloilo,Wet,0.2,Inbred,Rainfed,1176.0,28.0,63.0,6.48,0.15,1,19,0,3.28
+F00653,Negros Occidental,Dry,1.98,Inbred,Rainfed,334.0,27.6,,6.67,0.25,0,2,0,2.19
+F00654,Iloilo,Dry,1.82,Inbred,Irrigated,398.0,29.2,92.0,5.88,0.17,1,33,0,4.0
+F00655,Guimaras,Wet,1.45,Hybrid,Rainfed,1415.0,27.7,132.0,6.19,0.33,1,31,1,5.5
+F00656,Iloilo,Dry,2.18,Inbred,Irrigated,394.0,28.0,80.0,5.16,0.06,0,4,0,4.47
+F00657,Capiz,Dry,0.66,Hybrid,Rainfed,595.0,28.6,100.0,6.69,0.35,0,4,0,3.48
+F00658,Iloilo,Wet,0.58,Hybrid,Irrigated,1481.0,27.2,93.0,5.53,0.21,3,5,1,4.34
+F00659,Iloilo,Wet,0.46,Traditional,Rainfed,1462.0,29.6,58.0,5.74,0.1,1,39,0,2.58
+F00660,Negros Occidental,Wet,1.72,Hybrid,Rainfed,1540.0,27.7,119.0,4.5,0.4,1,32,0,2.38
+F00661,Iloilo,Wet,0.45,Inbred,Irrigated,1774.0,27.7,92.0,6.11,0.41,0,16,0,4.66
+F00662,Capiz,Dry,1.25,Inbred,Rainfed,385.0,28.7,84.0,5.99,0.27,0,26,1,4.03
+F00663,Antique,Dry,1.24,Hybrid,Rainfed,186.0,28.9,157.0,,0.25,0,28,1,4.23
+F00664,Capiz,Wet,1.39,Traditional,Irrigated,1176.0,26.2,125.0,5.45,0.28,0,42,0,3.46
+F00665,Negros Occidental,Dry,0.2,Inbred,Irrigated,827.0,28.6,78.0,5.57,0.52,0,42,0,3.55
+F00666,Capiz,Wet,1.64,Inbred,Irrigated,686.0,28.4,113.0,5.54,0.1,0,7,0,4.65
+F00667,Negros Occidental,Wet,1.98,Inbred,Rainfed,1499.0,28.2,168.0,,0.35,0,34,1,3.82
+F00668,Guimaras,Wet,1.77,Inbred,Rainfed,1450.0,26.3,80.0,6.64,0.25,3,28,0,2.27
+F00669,Negros Occidental,Wet,2.44,Hybrid,Irrigated,1453.0,27.0,34.0,6.02,0.44,3,17,1,3.38
+F00670,Iloilo,Dry,3.14,Inbred,Irrigated,859.0,30.5,140.0,6.97,0.05,1,44,0,4.22
+F00671,Negros Occidental,Wet,5.37,Inbred,Irrigated,1860.0,27.8,57.0,5.63,0.16,1,13,0,3.26
+F00672,Antique,Dry,4.3,Inbred,Rainfed,580.0,31.1,83.0,4.93,0.01,0,21,0,1.94
+F00673,Iloilo,Dry,0.2,Hybrid,Irrigated,379.0,29.8,47.0,5.94,0.06,0,44,0,5.31
+F00674,Capiz,Wet,0.67,Traditional,Irrigated,1583.0,26.3,61.0,5.95,0.08,1,10,0,2.84
+F00675,Negros Occidental,Dry,1.48,Inbred,Irrigated,670.0,28.7,90.0,5.45,0.04,0,15,0,4.1
+F00676,Antique,Wet,2.63,Inbred,Irrigated,1308.0,27.4,86.0,4.98,0.33,1,39,1,3.39
+F00677,Capiz,Wet,3.65,Inbred,Rainfed,1189.0,27.6,68.0,4.6,0.67,0,18,1,0.8
+F00678,Negros Occidental,Wet,3.1,Inbred,Irrigated,1002.0,26.7,61.0,6.34,0.26,2,13,1,3.59
+F00679,Iloilo,Wet,4.77,Inbred,Irrigated,1227.0,26.9,94.0,6.41,0.12,0,36,0,4.38
+F00680,Negros Occidental,Wet,0.65,Inbred,Rainfed,1541.0,28.3,103.0,5.85,0.18,1,25,1,3.51
+F00681,Iloilo,Wet,0.99,Hybrid,Irrigated,1480.0,27.9,63.0,6.82,0.04,0,14,0,5.04
+F00682,Iloilo,Dry,1.44,Inbred,Rainfed,454.0,28.3,51.0,5.32,0.24,1,37,0,1.5
+F00683,Aklan,Wet,1.4,Inbred,Rainfed,1405.0,28.2,80.0,6.21,0.14,0,26,0,3.8
+F00684,Capiz,Wet,2.05,Inbred,Rainfed,972.0,26.9,124.0,6.18,0.1,2,38,1,3.9
+F00685,Aklan,Dry,1.21,Hybrid,Rainfed,311.0,27.7,46.0,5.66,0.17,0,43,0,3.77
+F00686,Iloilo,Dry,0.28,Traditional,Rainfed,529.0,29.8,68.0,6.81,0.3,1,2,0,0.84
+F00687,Aklan,Dry,2.7,Hybrid,Irrigated,602.0,29.7,96.0,6.41,0.08,0,29,0,5.3
+F00688,Capiz,Wet,1.55,Inbred,Rainfed,799.0,27.5,99.0,6.91,0.36,1,27,0,3.1
+F00689,Negros Occidental,Wet,0.24,Inbred,Irrigated,1949.0,28.2,65.0,5.13,0.47,1,11,0,2.75
+F00690,Iloilo,Wet,2.75,Traditional,Irrigated,1596.0,29.1,92.0,5.88,0.34,2,23,0,2.37
+F00691,Aklan,Dry,1.15,Inbred,Rainfed,581.0,28.1,52.0,,0.31,0,24,1,2.9
+F00692,Capiz,Dry,0.6,Inbred,Irrigated,578.0,29.8,118.0,5.97,0.33,0,16,1,4.95
+F00693,Negros Occidental,Dry,1.85,Inbred,Rainfed,434.0,28.4,67.0,6.38,0.13,2,41,1,3.43
+F00694,Negros Occidental,Dry,1.46,Hybrid,Rainfed,371.0,29.8,148.0,6.37,0.17,1,31,0,3.08
+F00695,Iloilo,Dry,1.91,Inbred,Rainfed,667.0,28.7,124.0,6.14,0.58,0,3,1,2.58
+F00696,Iloilo,Wet,1.96,Inbred,Rainfed,1886.0,27.9,88.0,5.79,0.18,0,22,0,3.79
+F00697,Aklan,Dry,2.56,Inbred,Rainfed,406.0,29.2,76.0,6.3,0.57,0,4,0,2.33
+F00698,Negros Occidental,Wet,0.98,Hybrid,Irrigated,1461.0,26.9,92.0,6.75,0.16,3,13,0,4.32
+F00699,Negros Occidental,Dry,4.31,Hybrid,Rainfed,311.0,28.1,100.0,5.19,0.06,0,17,0,3.13
+F00700,Antique,Dry,2.96,Inbred,Irrigated,611.0,31.2,90.0,6.73,0.42,0,32,0,2.92
+F00701,Iloilo,Dry,1.03,Hybrid,Irrigated,409.0,29.2,88.0,6.1,0.07,1,13,0,4.44
+F00702,Aklan,Wet,1.76,Inbred,Rainfed,1069.0,26.1,138.0,6.06,0.27,1,3,1,4.21
+F00703,Negros Occidental,Dry,3.27,Traditional,Irrigated,446.0,28.8,183.0,5.24,0.14,0,39,0,4.6
+F00704,Aklan,Wet,1.28,Traditional,Irrigated,1742.0,27.8,108.0,6.37,0.5,0,6,1,3.49
+F00705,Capiz,Dry,2.22,Inbred,Irrigated,669.0,29.6,94.0,5.45,0.52,0,34,1,2.51
+F00706,Iloilo,Wet,1.16,Inbred,Rainfed,1582.0,27.4,83.0,5.88,0.08,1,14,0,3.75
+F00707,Iloilo,Wet,1.34,Inbred,Rainfed,1800.0,27.8,100.0,6.11,0.2,1,43,1,3.09
+F00708,Negros Occidental,Wet,2.46,Hybrid,Irrigated,2213.0,26.4,36.0,5.33,0.16,0,38,0,4.98
+F00709,Negros Occidental,Dry,3.99,Inbred,Rainfed,408.0,27.9,108.0,5.71,0.06,2,23,0,2.76
+F00710,Aklan,Dry,1.64,Hybrid,Irrigated,605.0,29.5,17.0,5.22,0.07,0,40,0,4.39
+F00711,Iloilo,Wet,2.13,Hybrid,Irrigated,1432.0,26.9,113.0,5.75,0.23,2,40,0,4.62
+F00712,Iloilo,Dry,0.97,Inbred,Irrigated,673.0,26.8,60.0,6.68,0.24,2,37,0,3.31
+F00713,Iloilo,Dry,1.84,Inbred,Irrigated,416.0,27.5,146.0,5.5,0.08,0,6,1,4.08
+F00714,Guimaras,Wet,1.79,Hybrid,Rainfed,1478.0,28.0,122.0,6.44,0.37,3,23,0,4.2
+F00715,Antique,Dry,0.63,Inbred,Rainfed,492.0,27.8,133.0,6.41,0.35,0,8,0,3.29
+F00716,Guimaras,Dry,2.22,Inbred,Irrigated,561.0,29.6,146.0,6.26,0.27,0,35,1,4.33
+F00717,Aklan,Dry,1.36,Inbred,Irrigated,256.0,30.0,74.0,,0.2,0,3,0,4.05
+F00718,Aklan,Wet,0.95,Inbred,Irrigated,1502.0,28.1,70.0,5.98,0.31,0,41,1,5.3
+F00719,Aklan,Wet,0.98,Traditional,Rainfed,1965.0,26.8,92.0,4.51,0.27,5,32,0,0.8
+F00720,Negros Occidental,Wet,0.59,Inbred,Irrigated,1625.0,27.4,63.0,5.89,0.18,1,26,1,3.72
+F00721,Iloilo,Wet,1.06,Inbred,Rainfed,1506.0,28.9,51.0,6.55,0.16,0,30,0,3.27
+F00722,Capiz,Wet,1.96,Hybrid,Rainfed,1670.0,27.9,98.0,6.49,0.32,1,12,0,2.9
+F00723,Antique,Dry,1.0,Inbred,Irrigated,295.0,29.7,102.0,6.36,0.51,0,1,0,2.91
+F00724,Iloilo,Dry,0.54,Inbred,Rainfed,405.0,28.4,132.0,6.6,0.26,0,4,0,2.67
+F00725,Negros Occidental,Wet,3.94,Hybrid,Irrigated,1771.0,26.2,107.0,5.77,0.1,1,20,0,5.03
+F00726,Iloilo,Wet,0.38,Inbred,Irrigated,1735.0,28.0,140.0,5.69,0.26,1,20,1,4.43
+F00727,Aklan,Dry,0.2,Inbred,Irrigated,564.0,29.2,103.0,7.24,0.42,0,1,0,3.99
+F00728,Aklan,Wet,1.18,Hybrid,Rainfed,1500.0,27.9,53.0,6.08,0.45,1,39,1,3.64
+F00729,Antique,Wet,0.69,Traditional,Irrigated,1707.0,26.8,129.0,6.88,0.22,3,16,0,2.2
+F00730,Capiz,Wet,1.9,Inbred,Irrigated,1484.0,27.8,94.0,7.09,0.11,3,18,1,3.13
+F00731,Negros Occidental,Dry,1.93,Inbred,Irrigated,709.0,28.2,83.0,5.15,0.48,1,9,0,2.31
+F00732,Capiz,Dry,1.81,Inbred,Rainfed,488.0,29.3,91.0,4.78,0.09,0,19,1,1.88
+F00733,Iloilo,Wet,0.57,Inbred,Irrigated,1090.0,29.2,69.0,6.48,0.41,2,17,0,3.49
+F00734,Aklan,Dry,0.35,Inbred,Irrigated,410.0,27.1,18.0,5.45,0.32,0,18,0,3.9
+F00735,Antique,Dry,0.56,Inbred,Irrigated,172.0,28.9,101.0,6.4,0.27,0,28,0,3.86
+F00736,Negros Occidental,Wet,0.2,Inbred,Irrigated,2244.0,26.2,57.0,6.67,0.16,2,43,0,4.08
+F00737,Capiz,Wet,1.23,Traditional,Rainfed,1435.0,26.1,78.0,5.88,0.48,0,5,1,2.34
+F00738,Iloilo,Wet,0.37,Hybrid,Irrigated,1704.0,26.8,85.0,5.84,0.18,0,43,0,6.19
+F00739,Capiz,Dry,1.95,Inbred,Irrigated,572.0,30.7,97.0,6.86,0.03,0,17,0,4.11
+F00740,Capiz,Wet,1.13,Inbred,Irrigated,1684.0,26.6,114.0,6.34,0.1,1,43,0,4.83
+F00741,Iloilo,Wet,0.54,Hybrid,Rainfed,1370.0,27.3,98.0,6.38,0.13,2,20,1,4.24
+F00742,Antique,Dry,0.57,Inbred,Irrigated,456.0,28.2,65.0,6.55,0.22,0,5,1,4.53
+F00743,Capiz,Wet,0.29,Inbred,Irrigated,1550.0,28.0,35.0,6.15,0.24,2,19,1,3.38
+F00744,Iloilo,Dry,1.74,Inbred,Irrigated,368.0,28.8,139.0,6.28,0.14,1,13,0,4.84
+F00745,Antique,Dry,2.03,Inbred,Irrigated,260.0,27.8,91.0,4.5,0.25,0,40,1,3.04
+F00746,Guimaras,Wet,2.7,Inbred,Rainfed,1302.0,27.8,42.0,6.48,0.32,1,43,1,3.74
+F00747,Aklan,Wet,0.94,Traditional,Irrigated,1168.0,26.5,109.0,6.4,0.28,2,40,0,3.25
+F00748,Capiz,Dry,2.85,Hybrid,Irrigated,212.0,29.2,101.0,5.14,0.09,0,18,0,4.39
+F00749,Iloilo,Wet,0.2,Traditional,Rainfed,1571.0,29.4,,5.14,0.1,1,2,1,2.17
+F00750,Aklan,Dry,0.2,Hybrid,Irrigated,467.0,28.4,53.0,6.92,0.07,0,18,0,4.73
+F00751,Antique,Wet,2.06,Hybrid,Irrigated,1741.0,27.9,81.0,6.31,0.2,2,6,0,4.74
+F00752,Negros Occidental,Wet,0.36,Traditional,Rainfed,1136.0,26.8,81.0,7.04,0.23,1,4,1,2.47
+F00753,Aklan,Dry,2.01,Inbred,Rainfed,544.0,29.1,62.0,5.26,0.2,0,15,0,2.54
+F00754,Capiz,Wet,5.51,Traditional,Irrigated,1233.0,27.9,60.0,6.18,0.4,6,36,0,1.13
+F00755,Iloilo,Wet,2.85,Inbred,Irrigated,1133.0,26.1,90.0,5.63,0.24,0,4,1,4.74
+F00756,Iloilo,Wet,1.56,Hybrid,Rainfed,1680.0,28.4,55.0,5.66,0.18,1,6,0,3.06
+F00757,Iloilo,Dry,1.6,Inbred,Irrigated,476.0,29.3,102.0,5.75,0.55,1,34,1,3.98
+F00758,Guimaras,Dry,1.63,Hybrid,Rainfed,658.0,29.5,79.0,5.63,0.2,1,15,1,4.3
+F00759,Iloilo,Dry,2.07,Inbred,Rainfed,919.0,30.9,79.0,6.31,0.13,1,2,0,2.91
+F00760,Negros Occidental,Wet,0.2,Hybrid,Irrigated,1175.0,27.6,121.0,6.02,0.28,2,34,1,5.02
+F00761,Iloilo,Wet,0.59,Hybrid,Rainfed,1322.0,27.7,101.0,5.35,0.32,0,2,1,3.99
+F00762,Capiz,Dry,2.0,Inbred,Irrigated,481.0,29.7,87.0,5.57,0.09,0,5,0,4.42
+F00763,Capiz,Dry,3.81,Inbred,Rainfed,492.0,28.7,95.0,6.62,0.26,0,12,0,2.95
+F00764,Iloilo,Dry,0.95,Traditional,Rainfed,395.0,29.2,44.0,5.68,0.18,0,11,1,2.61
+F00765,Aklan,Wet,5.64,Traditional,Rainfed,1003.0,27.1,112.0,6.45,0.2,1,20,0,2.5
+F00766,Negros Occidental,Dry,1.35,Hybrid,Irrigated,751.0,27.6,85.0,6.13,0.37,1,5,0,4.54
+F00767,Iloilo,Dry,0.77,Inbred,Rainfed,549.0,29.1,89.0,6.03,0.08,0,28,1,3.53
+F00768,Antique,Wet,1.5,Inbred,Irrigated,1667.0,27.6,130.0,6.23,0.45,0,20,1,4.83
+F00769,Negros Occidental,Wet,1.03,Inbred,Irrigated,904.0,28.2,102.0,5.94,0.02,1,20,1,4.48
+F00770,Iloilo,Wet,0.97,Inbred,Rainfed,1283.0,28.0,150.0,5.67,0.31,1,26,0,3.71
+F00771,Iloilo,Wet,2.3,Inbred,Irrigated,1018.0,27.5,89.0,6.62,0.19,2,11,1,4.3
+F00772,Iloilo,Wet,2.91,Traditional,Rainfed,1799.0,27.6,71.0,5.83,0.64,0,38,1,1.24
+F00773,Antique,Dry,3.18,Traditional,Rainfed,729.0,27.4,120.0,5.81,0.07,0,18,1,3.07
+F00774,Capiz,Dry,1.77,Hybrid,Rainfed,629.0,28.9,83.0,4.92,0.19,0,39,0,3.12
+F00775,Negros Occidental,Dry,0.38,Inbred,Rainfed,552.0,27.0,111.0,6.3,0.21,0,19,0,3.12
+F00776,Antique,Dry,1.17,Inbred,Irrigated,551.0,28.9,62.0,5.88,0.1,0,11,0,3.58
+F00777,Guimaras,Wet,3.33,Traditional,Irrigated,1275.0,26.9,126.0,6.74,0.29,2,30,1,3.81
+F00778,Guimaras,Dry,0.96,Traditional,Irrigated,433.0,29.1,61.0,5.9,0.18,0,20,0,3.01
+F00779,Iloilo,Dry,0.57,Hybrid,Irrigated,181.0,28.5,111.0,,0.08,1,23,0,3.32
+F00780,Guimaras,Wet,1.9,Inbred,Irrigated,864.0,27.1,,6.24,0.17,2,11,0,3.52
+F00781,Aklan,Dry,0.73,Hybrid,Rainfed,675.0,28.0,44.0,5.77,0.08,0,22,1,4.17
+F00782,Iloilo,Dry,1.52,Inbred,Irrigated,789.0,29.1,86.0,6.78,0.12,0,37,0,3.77
+F00783,Iloilo,Dry,0.58,Hybrid,Irrigated,345.0,29.7,77.0,5.32,0.14,0,2,0,4.58
+F00784,Capiz,Dry,2.6,Inbred,Irrigated,247.0,29.6,98.0,6.42,0.32,0,27,0,4.56
+F00785,Antique,Dry,1.39,Inbred,Irrigated,400.0,29.0,129.0,6.72,0.19,0,16,0,4.41
+F00786,Antique,Wet,0.92,Inbred,Irrigated,1492.0,26.0,47.0,5.36,0.27,1,41,0,3.26
+F00787,Negros Occidental,Dry,1.68,Traditional,Rainfed,520.0,29.8,43.0,5.37,0.32,1,21,0,0.8
+F00788,Antique,Wet,1.82,Inbred,Irrigated,1912.0,26.5,48.0,4.91,0.43,3,32,1,1.83
+F00789,Negros Occidental,Wet,1.42,Hybrid,Rainfed,1395.0,27.8,78.0,6.9,0.18,0,36,1,5.15
+F00790,Antique,Wet,2.45,Traditional,Irrigated,1153.0,27.3,44.0,5.87,0.31,2,23,0,2.89
+F00791,Guimaras,Dry,0.78,Traditional,Rainfed,451.0,28.6,71.0,5.76,0.01,0,15,1,2.3
+F00792,Capiz,Wet,0.42,Inbred,Irrigated,1877.0,29.3,108.0,6.21,0.23,0,22,1,4.14
+F00793,Antique,Dry,1.98,Inbred,Rainfed,547.0,29.1,83.0,5.37,0.52,0,29,0,1.82
+F00794,Iloilo,Wet,0.84,Hybrid,Irrigated,1084.0,28.0,15.0,5.31,0.09,3,33,0,3.18
+F00795,Iloilo,Dry,1.64,Inbred,Rainfed,767.0,30.4,100.0,6.03,0.47,0,33,0,2.42
+F00796,Iloilo,Dry,1.72,Hybrid,Irrigated,553.0,28.4,102.0,6.23,0.26,1,20,1,5.06
+F00797,Iloilo,Wet,0.43,Hybrid,Rainfed,1569.0,27.8,119.0,6.15,0.3,0,16,1,4.43
+F00798,Iloilo,Dry,1.79,Traditional,Rainfed,334.0,28.7,,6.69,0.36,0,3,1,1.12
+F00799,Antique,Wet,1.58,Hybrid,Irrigated,979.0,28.9,72.0,7.06,0.4,1,37,0,4.25
+F00800,Capiz,Wet,1.03,Inbred,Irrigated,1110.0,27.7,61.0,6.34,0.23,0,3,0,4.26
+F00801,Iloilo,Wet,2.14,Hybrid,Irrigated,1862.0,26.5,115.0,5.56,0.12,0,1,1,5.37
+F00802,Iloilo,Dry,0.22,Hybrid,Irrigated,461.0,29.0,106.0,6.52,0.34,1,42,0,4.51
+F00803,Aklan,Wet,2.19,Inbred,Irrigated,1680.0,27.4,89.0,7.08,0.1,1,44,0,3.42
+F00804,Aklan,Wet,0.68,Hybrid,Irrigated,1518.0,28.1,87.0,5.53,0.39,0,10,0,4.95
+F00805,Negros Occidental,Wet,0.2,Traditional,Rainfed,1699.0,28.1,65.0,6.0,0.16,1,36,0,2.39
+F00806,Capiz,Dry,0.76,Inbred,Irrigated,504.0,29.6,110.0,5.5,0.13,0,19,0,3.94
+F00807,Iloilo,Dry,1.84,Hybrid,Irrigated,381.0,29.0,50.0,6.17,0.13,1,8,0,4.45
+F00808,Capiz,Wet,2.58,Inbred,Irrigated,1232.0,26.4,105.0,5.44,0.17,1,7,1,4.28
+F00809,Antique,Dry,5.67,Inbred,Irrigated,423.0,27.7,83.0,5.87,0.22,0,34,1,5.12
+F00810,Iloilo,Wet,4.31,Inbred,Rainfed,921.0,27.0,92.0,5.91,0.1,1,6,1,3.5
+F00811,Aklan,Wet,5.35,Inbred,Irrigated,1465.0,27.9,136.0,7.26,0.12,2,36,0,4.21
+F00812,Aklan,Wet,0.66,Hybrid,Rainfed,1290.0,27.9,79.0,5.85,0.32,2,39,1,4.49
+F00813,Negros Occidental,Wet,1.08,Inbred,Rainfed,1913.0,26.2,132.0,6.36,0.02,4,36,1,2.79
+F00814,Iloilo,Wet,0.61,Inbred,Irrigated,1658.0,27.8,19.0,6.11,0.14,2,4,1,3.62
+F00815,Antique,Dry,3.08,Inbred,Rainfed,414.0,30.9,122.0,5.38,0.19,0,25,1,2.79
+F00816,Iloilo,Wet,2.92,Inbred,Rainfed,950.0,27.1,107.0,7.23,0.34,1,8,0,2.67
+F00817,Capiz,Wet,1.23,Hybrid,Irrigated,1598.0,27.7,27.0,6.18,0.43,1,24,0,4.4
+F00818,Antique,Dry,1.64,Inbred,Irrigated,857.0,28.5,108.0,6.07,0.23,0,43,1,5.37
+F00819,Iloilo,Wet,1.22,Inbred,Rainfed,1682.0,29.2,113.0,5.28,0.08,1,43,1,2.92
+F00820,Capiz,Wet,1.66,Inbred,Rainfed,2105.0,27.6,92.0,5.63,0.07,0,28,0,2.35
+F00821,Iloilo,Wet,2.87,Traditional,Irrigated,1510.0,27.3,97.0,5.81,0.19,0,23,1,3.59
+F00822,Capiz,Wet,1.32,Inbred,Rainfed,1409.0,27.4,68.0,6.7,0.12,1,38,1,3.65
+F00823,Aklan,Wet,0.9,Hybrid,Irrigated,1593.0,27.4,102.0,6.06,0.01,4,23,1,4.36
+F00824,Guimaras,Dry,0.44,Hybrid,Irrigated,543.0,28.6,96.0,6.18,0.14,0,32,0,5.61
+F00825,Iloilo,Wet,3.56,Inbred,Irrigated,1208.0,25.5,84.0,5.58,0.18,4,37,0,3.07
+F00826,Antique,Wet,0.99,Inbred,Rainfed,2022.0,26.2,62.0,6.92,0.1,1,34,0,2.54
+F00827,Iloilo,Wet,1.03,Traditional,Irrigated,1159.0,26.9,50.0,6.21,0.24,0,33,1,3.73
+F00828,Negros Occidental,Dry,2.54,Inbred,Rainfed,624.0,28.7,77.0,7.36,0.17,0,2,1,2.9
+F00829,Antique,Wet,0.88,Traditional,Irrigated,1791.0,27.4,97.0,5.82,0.21,1,41,0,3.97
+F00830,Antique,Wet,1.18,Inbred,Rainfed,1505.0,27.5,116.0,5.93,0.2,1,30,1,3.77
+F00831,Negros Occidental,Wet,2.07,Inbred,Rainfed,1155.0,27.1,138.0,5.33,0.22,2,32,1,3.54
+F00832,Guimaras,Wet,0.36,Inbred,Rainfed,1254.0,27.4,108.0,7.31,0.1,2,17,0,2.21
+F00833,Iloilo,Dry,1.78,Hybrid,Rainfed,545.0,28.1,122.0,6.22,0.54,0,5,0,3.97
+F00834,Iloilo,Dry,0.88,Hybrid,Irrigated,295.0,28.8,123.0,5.51,0.24,0,44,1,6.27
+F00835,Capiz,Dry,1.66,Hybrid,Irrigated,517.0,29.9,,6.14,0.16,0,1,1,4.85
+F00836,Iloilo,Wet,0.94,Hybrid,Irrigated,1663.0,27.8,80.0,5.46,0.36,3,38,0,3.67
+F00837,Capiz,Wet,0.46,Hybrid,Irrigated,1624.0,26.9,91.0,5.96,0.34,1,19,0,5.15
+F00838,Aklan,Dry,0.38,Inbred,Rainfed,229.0,29.7,67.0,6.66,0.4,0,35,1,2.92
+F00839,Antique,Dry,0.94,Inbred,Rainfed,205.0,29.5,67.0,6.16,0.5,1,4,0,1.44
+F00840,Capiz,Dry,0.2,Inbred,Irrigated,585.0,28.3,113.0,6.38,0.35,0,22,1,4.28
+F00841,Antique,Wet,1.16,Traditional,Rainfed,1643.0,26.9,43.0,5.78,0.49,3,19,0,0.8
+F00842,Iloilo,Dry,0.68,Hybrid,Irrigated,329.0,30.1,95.0,,0.35,0,21,1,4.59
+F00843,Negros Occidental,Dry,1.23,Inbred,Irrigated,939.0,29.1,61.0,4.96,0.26,0,26,1,4.09
+F00844,Negros Occidental,Wet,1.15,Traditional,Irrigated,1379.0,27.6,74.0,5.86,0.18,0,31,1,4.13
+F00845,Iloilo,Dry,0.35,Inbred,Rainfed,259.0,28.0,146.0,6.59,0.43,0,35,0,3.33
+F00846,Aklan,Dry,2.61,Inbred,Irrigated,745.0,28.5,52.0,5.26,0.33,0,40,0,2.89
+F00847,Negros Occidental,Wet,1.4,Inbred,Rainfed,2037.0,28.4,136.0,6.89,0.21,1,26,0,2.69
+F00848,Negros Occidental,Wet,1.6,Inbred,Irrigated,1216.0,28.0,61.0,7.36,0.16,2,6,1,3.31
+F00849,Negros Occidental,Wet,0.79,Hybrid,Rainfed,763.0,26.6,100.0,5.19,0.16,1,39,0,3.72
+F00850,Iloilo,Wet,0.62,Hybrid,Irrigated,1411.0,26.7,80.0,5.55,0.14,4,22,1,3.58
+F00851,Iloilo,Dry,2.38,Inbred,Rainfed,735.0,29.3,91.0,6.42,0.19,0,41,0,3.49
+F00852,Capiz,Dry,0.41,Inbred,Irrigated,589.0,29.8,117.0,5.71,0.23,0,23,0,4.04
+F00853,Negros Occidental,Dry,2.37,Traditional,Rainfed,382.0,28.1,123.0,5.21,0.15,1,37,0,2.49
+F00854,Aklan,Dry,0.2,Hybrid,Irrigated,502.0,28.0,41.0,,0.12,0,20,0,4.88
+F00855,Negros Occidental,Dry,2.07,Inbred,Irrigated,346.0,28.2,65.0,5.2,0.51,0,35,0,3.63
+F00856,Aklan,Wet,4.57,Inbred,Irrigated,1508.0,28.1,110.0,5.91,0.07,0,21,1,4.61
+F00857,Capiz,Wet,1.13,Hybrid,Rainfed,1833.0,26.6,129.0,6.62,0.11,2,18,1,5.21
+F00858,Iloilo,Wet,1.24,Inbred,Rainfed,1078.0,27.4,95.0,6.61,0.22,2,11,0,2.77
+F00859,Antique,Dry,0.71,Inbred,Irrigated,487.0,28.6,63.0,6.28,0.17,0,14,0,4.24
+F00860,Negros Occidental,Dry,1.34,Inbred,Rainfed,748.0,26.5,81.0,6.19,0.71,0,8,1,3.37
+F00861,Antique,Wet,1.02,Inbred,Irrigated,1992.0,26.3,130.0,5.05,0.18,1,28,0,3.93
+F00862,Antique,Wet,2.15,Inbred,Rainfed,1890.0,27.4,102.0,,0.11,3,43,1,2.98
+F00863,Negros Occidental,Wet,0.45,Inbred,Irrigated,1453.0,27.2,92.0,5.52,0.14,1,10,1,4.57
+F00864,Capiz,Wet,3.88,Hybrid,Irrigated,1391.0,27.4,115.0,5.24,0.39,1,11,0,3.78
+F00865,Iloilo,Dry,0.39,Inbred,Irrigated,512.0,28.7,121.0,5.84,0.12,0,18,0,5.03
+F00866,Antique,Wet,1.68,Hybrid,Rainfed,1588.0,28.0,91.0,5.44,0.01,1,38,0,3.71
+F00867,Antique,Wet,2.69,Hybrid,Irrigated,1680.0,27.2,98.0,5.71,0.06,0,3,0,5.35
+F00868,Antique,Wet,0.2,Hybrid,Irrigated,1696.0,28.6,57.0,5.99,0.1,0,10,0,6.04
+F00869,Iloilo,Dry,5.54,Inbred,Rainfed,478.0,27.9,53.0,6.27,0.07,0,13,0,2.8
+F00870,Capiz,Dry,0.35,Inbred,Rainfed,662.0,28.9,88.0,5.83,0.14,0,30,0,3.29
+F00871,Iloilo,Dry,1.75,Inbred,Irrigated,507.0,28.0,100.0,5.15,0.32,0,15,0,3.65
+F00872,Aklan,Wet,1.77,Traditional,Rainfed,1483.0,27.3,161.0,6.49,0.12,3,38,1,3.31
+F00873,Capiz,Wet,0.55,Hybrid,Rainfed,1362.0,26.6,48.0,6.09,0.21,1,43,1,3.68
+F00874,Iloilo,Dry,0.28,Inbred,Irrigated,304.0,28.0,55.0,6.16,0.33,2,38,0,3.45
+F00875,Iloilo,Dry,1.59,Hybrid,Irrigated,523.0,30.7,44.0,6.69,0.24,0,23,0,4.85
+F00876,Antique,Wet,1.25,Hybrid,Rainfed,1679.0,27.2,30.0,6.26,0.13,0,39,0,4.5
+F00877,Antique,Dry,3.03,Hybrid,Rainfed,647.0,28.5,133.0,5.49,0.55,0,15,0,3.19
+F00878,Iloilo,Dry,1.37,Traditional,Irrigated,729.0,27.7,152.0,6.36,0.15,0,22,0,4.09
+F00879,Negros Occidental,Dry,1.14,Inbred,Irrigated,502.0,27.0,86.0,4.64,0.43,0,14,1,3.18
+F00880,Antique,Wet,1.2,Inbred,Irrigated,830.0,27.7,73.0,6.08,0.19,0,28,0,5.16
+F00881,Iloilo,Dry,4.33,Traditional,Irrigated,712.0,29.3,68.0,6.15,0.1,0,41,1,3.17
+F00882,Antique,Dry,1.62,Inbred,Rainfed,376.0,27.7,53.0,5.26,0.08,0,36,0,3.0
+F00883,Iloilo,Wet,1.43,Inbred,Irrigated,1260.0,26.6,80.0,6.5,0.4,1,34,1,3.87
+F00884,Iloilo,Wet,1.68,Hybrid,Irrigated,1485.0,25.9,120.0,5.64,0.07,5,33,1,3.03
+F00885,Antique,Wet,1.27,Inbred,Rainfed,1844.0,27.5,79.0,6.27,0.23,2,7,0,2.99
+F00886,Capiz,Dry,3.46,Inbred,Irrigated,606.0,28.0,89.0,6.2,0.34,0,4,0,4.59
+F00887,Antique,Wet,1.98,Inbred,Rainfed,1852.0,27.6,120.0,5.99,0.02,0,25,1,5.11
+F00888,Antique,Wet,3.53,Hybrid,Irrigated,1612.0,28.0,,5.51,0.22,1,4,0,4.46
+F00889,Negros Occidental,Wet,1.78,Hybrid,Irrigated,1762.0,28.0,108.0,6.95,0.21,2,41,0,4.24
+F00890,Iloilo,Dry,1.54,Inbred,Rainfed,801.0,29.3,28.0,4.5,0.13,0,7,0,0.8
+F00891,Antique,Wet,2.38,Traditional,Rainfed,1325.0,27.9,74.0,5.0,0.17,2,21,0,2.43
+F00892,Iloilo,Wet,1.26,Inbred,Rainfed,1059.0,27.6,37.0,5.76,0.06,0,24,1,4.73
+F00893,Antique,Dry,1.42,Inbred,Rainfed,578.0,29.4,102.0,5.55,0.12,0,22,1,4.2
+F00894,Antique,Wet,1.93,Inbred,Irrigated,1652.0,27.1,54.0,6.02,0.35,0,16,0,3.37
+F00895,Aklan,Wet,1.55,Traditional,Rainfed,1848.0,27.3,93.0,5.28,0.14,1,31,1,2.25
+F00896,Iloilo,Dry,2.49,Inbred,Irrigated,688.0,30.6,58.0,6.62,0.31,0,3,0,2.87
+F00897,Negros Occidental,Wet,1.09,Inbred,Irrigated,1372.0,26.8,108.0,6.52,0.12,0,28,1,4.96
+F00898,Negros Occidental,Wet,2.27,Inbred,Irrigated,1522.0,26.4,74.0,5.81,0.23,2,41,0,4.14
+F00899,Aklan,Dry,2.6,Hybrid,Irrigated,334.0,27.9,133.0,5.14,0.23,1,3,0,3.71
+F00900,Negros Occidental,Wet,0.53,Inbred,Rainfed,1696.0,28.7,158.0,6.1,0.45,2,2,1,2.36
+F00901,Aklan,Wet,2.57,Inbred,Rainfed,1531.0,28.6,,6.38,0.28,1,16,1,3.36
+F00902,Iloilo,Wet,1.49,Inbred,Rainfed,1653.0,28.2,58.0,6.04,0.59,2,7,0,1.61
+F00903,Iloilo,Dry,1.46,Hybrid,Irrigated,359.0,28.8,118.0,5.01,0.19,0,18,1,4.45
+F00904,Antique,Wet,1.78,Hybrid,Rainfed,953.0,26.4,87.0,5.66,0.34,0,12,0,3.8
+F00905,Negros Occidental,Dry,1.03,Hybrid,Rainfed,371.0,27.9,86.0,5.25,0.21,0,3,0,3.37
+F00906,Capiz,Wet,3.61,Hybrid,Irrigated,1314.0,28.1,109.0,6.34,0.26,1,42,0,4.43
+F00907,Negros Occidental,Wet,1.67,Hybrid,Rainfed,1113.0,26.6,119.0,6.17,0.29,0,3,1,4.97
+F00908,Negros Occidental,Dry,1.66,Inbred,Rainfed,856.0,29.2,83.0,6.03,0.16,0,41,0,3.09
+F00909,Negros Occidental,Wet,3.82,Inbred,Irrigated,1308.0,27.1,60.0,4.93,0.04,0,3,0,3.8
+F00910,Iloilo,Dry,1.73,Inbred,Rainfed,587.0,29.5,102.0,5.55,0.32,0,16,0,2.42
+F00911,Iloilo,Dry,0.58,Hybrid,Irrigated,519.0,27.0,85.0,7.35,0.24,0,21,1,4.62
+F00912,Iloilo,Dry,1.04,Hybrid,Rainfed,404.0,28.0,68.0,6.08,0.16,1,32,0,3.56
+F00913,Aklan,Dry,1.24,Inbred,Rainfed,793.0,29.5,98.0,,0.19,0,13,1,1.61
+F00914,Iloilo,Dry,1.08,Inbred,Rainfed,690.0,29.9,21.0,6.77,0.27,0,41,0,2.37
+F00915,Iloilo,Wet,1.47,Inbred,Irrigated,1526.0,27.3,35.0,,0.13,1,23,0,3.44
+F00916,Negros Occidental,Wet,1.08,Inbred,Irrigated,1339.0,29.3,59.0,6.7,0.2,0,34,0,3.99
+F00917,Negros Occidental,Wet,0.58,Hybrid,Irrigated,1391.0,27.0,107.0,5.89,0.04,2,28,0,5.07
+F00918,Antique,Dry,0.93,Hybrid,Rainfed,574.0,28.3,88.0,6.29,0.17,0,38,0,3.75
+F00919,Guimaras,Dry,0.39,Inbred,Irrigated,711.0,28.6,74.0,5.88,0.12,2,33,0,4.14
+F00920,Iloilo,Wet,0.6,Inbred,Irrigated,1314.0,27.9,125.0,6.69,0.12,1,41,0,4.64
+F00921,Negros Occidental,Dry,3.0,Inbred,Irrigated,574.0,28.4,61.0,6.1,0.33,0,29,1,3.99
+F00922,Iloilo,Dry,0.97,Hybrid,Irrigated,345.0,27.9,120.0,5.06,0.3,0,44,1,4.84
+F00923,Iloilo,Dry,1.87,Inbred,Irrigated,420.0,28.5,70.0,5.64,0.25,0,22,1,4.57
+F00924,Aklan,Wet,2.92,Hybrid,Irrigated,1787.0,28.1,89.0,6.4,0.09,1,17,1,6.13
+F00925,Antique,Dry,2.56,Inbred,Irrigated,660.0,29.6,30.0,6.07,0.37,0,35,1,3.54
+F00926,Iloilo,Wet,4.84,Hybrid,Irrigated,1207.0,27.4,47.0,5.97,0.22,2,2,0,4.13
+F00927,Capiz,Wet,1.73,Inbred,Irrigated,1434.0,27.5,111.0,6.14,0.37,1,9,1,4.91
+F00928,Negros Occidental,Dry,4.54,Inbred,Rainfed,674.0,29.1,94.0,,0.02,0,28,1,3.49
+F00929,Negros Occidental,Dry,3.0,Inbred,Irrigated,747.0,29.8,78.0,5.9,0.31,0,18,0,3.49
+F00930,Negros Occidental,Wet,3.5,Inbred,Irrigated,1291.0,28.1,77.0,6.13,0.68,0,38,0,3.09
+F00931,Guimaras,Dry,4.66,Inbred,Irrigated,380.0,29.3,88.0,7.4,0.04,0,2,0,3.33
+F00932,Antique,Dry,0.66,Hybrid,Irrigated,623.0,30.1,157.0,5.66,0.3,0,23,0,5.74
+F00933,Negros Occidental,Wet,3.41,Hybrid,Rainfed,1080.0,27.7,97.0,6.33,0.23,3,10,1,4.13
+F00934,Aklan,Dry,0.53,Hybrid,Rainfed,361.0,28.6,130.0,6.13,0.1,0,40,0,4.32
+F00935,Iloilo,Wet,4.94,Inbred,Rainfed,1277.0,28.0,113.0,6.2,0.06,2,36,1,3.75
+F00936,Antique,Wet,0.83,Inbred,Irrigated,1519.0,26.5,98.0,6.71,0.33,0,3,0,4.77
+F00937,Negros Occidental,Wet,1.7,Inbred,Rainfed,2022.0,26.7,137.0,6.13,0.35,3,18,1,2.43
+F00938,Negros Occidental,Wet,0.45,Hybrid,Rainfed,1081.0,27.0,55.0,4.97,0.36,2,10,1,2.56
+F00939,Antique,Wet,0.91,Hybrid,Irrigated,1748.0,29.1,100.0,6.69,0.17,3,2,0,3.65
+F00940,Iloilo,Wet,3.28,Hybrid,Irrigated,1590.0,26.4,61.0,5.51,0.18,1,10,0,4.05
+F00941,Iloilo,Dry,0.38,Inbred,Irrigated,727.0,29.2,49.0,5.55,0.25,0,16,0,3.49
+F00942,Iloilo,Wet,2.75,Hybrid,Irrigated,1598.0,26.2,77.0,6.8,0.08,0,3,1,4.01
+F00943,Negros Occidental,Dry,1.79,Inbred,Irrigated,560.0,26.7,40.0,5.54,0.33,0,36,1,4.59
+F00944,Guimaras,Wet,3.01,Traditional,Rainfed,1380.0,28.5,76.0,5.91,0.02,1,12,1,3.24
+F00945,Iloilo,Wet,3.72,Inbred,Irrigated,1742.0,27.4,108.0,6.32,0.47,0,20,1,4.53
+F00946,Antique,Wet,1.09,Inbred,Irrigated,1653.0,28.0,96.0,5.69,0.05,0,15,1,4.64
+F00947,Aklan,Wet,0.45,Inbred,Rainfed,1559.0,26.6,100.0,5.81,0.21,1,31,0,3.19
+F00948,Antique,Wet,0.68,Inbred,Rainfed,1665.0,26.3,66.0,6.13,0.47,1,19,1,2.72
+F00949,Negros Occidental,Wet,0.98,Hybrid,Rainfed,1601.0,27.4,75.0,6.03,0.12,0,2,0,4.76
+F00950,Iloilo,Dry,1.89,Inbred,Irrigated,249.0,27.5,102.0,5.83,0.33,0,23,1,3.67
+F00951,Capiz,Dry,0.57,Inbred,Irrigated,500.0,29.3,127.0,6.84,0.1,0,28,1,4.29
+F00952,Capiz,Wet,1.94,Inbred,Irrigated,915.0,27.6,134.0,5.36,0.13,1,18,0,4.1
+F00953,Negros Occidental,Dry,1.03,Traditional,Rainfed,480.0,30.3,73.0,4.63,0.27,0,41,0,0.8
+F00954,Negros Occidental,Wet,0.73,Traditional,Irrigated,1296.0,28.1,55.0,6.82,0.4,3,12,1,1.51
+F00955,Iloilo,Wet,1.56,Inbred,Irrigated,1203.0,27.5,64.0,6.18,0.16,3,9,0,3.1
+F00956,Iloilo,Dry,0.48,Inbred,Irrigated,459.0,28.4,,5.53,0.27,0,24,0,3.85
+F00957,Guimaras,Wet,0.33,Inbred,Rainfed,1860.0,26.9,81.0,6.95,0.45,0,8,0,2.11
+F00958,Iloilo,Wet,0.7,Inbred,Irrigated,1583.0,27.1,107.0,5.24,0.16,0,9,0,3.57
+F00959,Aklan,Wet,1.64,Hybrid,Rainfed,1579.0,26.8,83.0,6.77,0.44,1,11,1,3.39
+F00960,Negros Occidental,Dry,4.07,Inbred,Irrigated,441.0,28.8,100.0,5.79,0.12,0,16,0,3.59
+F00961,Iloilo,Wet,0.28,Hybrid,Irrigated,1310.0,27.6,56.0,6.6,0.32,2,36,0,3.96
+F00962,Iloilo,Dry,6.1,Inbred,Rainfed,482.0,27.7,71.0,5.58,0.21,0,11,1,2.77
+F00963,Capiz,Dry,2.15,Inbred,Irrigated,633.0,28.2,144.0,5.46,0.41,0,24,1,4.7
+F00964,Iloilo,Wet,0.52,Inbred,Rainfed,1561.0,28.0,52.0,5.69,0.13,4,28,1,2.56
+F00965,Guimaras,Dry,3.22,Hybrid,Rainfed,268.0,28.8,,5.6,0.33,0,30,0,4.28
+F00966,Iloilo,Dry,2.05,Inbred,Irrigated,503.0,29.2,102.0,4.96,0.29,0,39,0,3.53
+F00967,Negros Occidental,Dry,1.65,Hybrid,Irrigated,677.0,28.7,109.0,5.6,0.56,0,8,1,4.61
+F00968,Iloilo,Dry,3.4,Hybrid,Irrigated,789.0,27.5,141.0,6.65,0.4,1,19,0,4.56
+F00969,Negros Occidental,Wet,0.2,Hybrid,Irrigated,915.0,27.5,11.0,6.89,0.19,2,1,1,4.26
+F00970,Iloilo,Dry,1.45,Traditional,Rainfed,764.0,29.5,52.0,,0.26,0,9,1,1.31
+F00971,Iloilo,Wet,1.09,Inbred,Irrigated,1319.0,28.0,,5.59,0.16,1,36,1,4.53
+F00972,Aklan,Dry,0.98,Inbred,Irrigated,599.0,27.2,63.0,6.98,0.12,0,4,0,4.37
+F00973,Iloilo,Dry,3.05,Inbred,Irrigated,800.0,27.2,99.0,5.52,0.29,1,33,0,3.36
+F00974,Iloilo,Dry,1.56,Hybrid,Rainfed,453.0,28.6,56.0,6.51,0.13,0,15,0,2.92
+F00975,Antique,Wet,1.5,Inbred,Rainfed,1769.0,28.3,103.0,6.82,0.1,0,41,0,3.13
+F00976,Negros Occidental,Dry,0.55,Traditional,Irrigated,648.0,26.9,92.0,5.06,0.1,0,2,0,2.99
+F00977,Capiz,Dry,1.16,Inbred,Irrigated,287.0,28.4,78.0,5.93,0.4,0,12,0,3.36
+F00978,Aklan,Dry,0.95,Inbred,Rainfed,421.0,27.2,106.0,6.44,0.33,0,34,1,3.33
+F00979,Iloilo,Wet,3.92,Hybrid,Irrigated,1775.0,26.6,104.0,6.11,0.14,0,34,0,5.82
+F00980,Iloilo,Dry,0.91,Inbred,Irrigated,481.0,28.2,99.0,5.64,0.16,0,33,1,3.82
+F00981,Negros Occidental,Dry,0.99,Hybrid,Irrigated,628.0,28.8,143.0,6.41,0.29,1,43,1,5.43
+F00982,Iloilo,Wet,0.2,Traditional,Irrigated,1324.0,26.4,110.0,5.9,0.16,1,30,1,3.53
+F00983,Negros Occidental,Wet,2.19,Hybrid,Rainfed,1400.0,27.9,125.0,5.61,0.43,2,7,1,4.27
+F00984,Negros Occidental,Wet,2.99,Hybrid,Rainfed,1839.0,26.1,120.0,5.6,0.12,1,36,0,3.48
+F00985,Negros Occidental,Dry,1.89,Hybrid,Irrigated,482.0,28.6,176.0,4.55,0.54,1,18,1,3.81
+F00986,Capiz,Wet,0.82,Inbred,Rainfed,1569.0,28.6,63.0,5.68,0.25,1,44,1,3.1
+F00987,Iloilo,Dry,2.16,Inbred,Irrigated,601.0,28.6,71.0,6.55,0.25,0,32,0,3.85
+F00988,Iloilo,Wet,0.64,Inbred,Irrigated,1236.0,28.3,84.0,5.7,0.5,2,32,1,3.11
+F00989,Iloilo,Wet,3.62,Hybrid,Rainfed,1966.0,26.8,79.0,5.96,0.09,3,44,0,2.93
+F00990,Antique,Wet,0.52,Inbred,Irrigated,1220.0,27.8,70.0,7.22,0.28,0,40,1,3.7
+F00991,Antique,Dry,2.27,Traditional,Irrigated,319.0,27.7,108.0,5.54,0.22,0,27,0,3.34
+F00992,Negros Occidental,Wet,0.48,Inbred,Irrigated,1464.0,28.4,68.0,6.37,0.21,1,17,0,3.35
+F00993,Iloilo,Wet,2.68,Inbred,Irrigated,1482.0,28.0,61.0,5.6,0.35,3,26,0,2.86
+F00994,Antique,Dry,0.75,Hybrid,Irrigated,681.0,28.8,134.0,6.09,0.15,0,15,0,4.98
+F00995,Capiz,Dry,0.95,Hybrid,Irrigated,246.0,29.4,75.0,6.96,0.01,0,30,0,4.74
+F00996,Aklan,Dry,1.28,Inbred,Rainfed,273.0,30.7,97.0,5.15,0.34,0,29,0,1.49
+F00997,Antique,Wet,2.63,Inbred,Irrigated,853.0,28.0,113.0,6.64,0.25,3,35,0,3.27
+F00998,Iloilo,Dry,0.64,Inbred,Irrigated,778.0,29.5,111.0,6.92,0.55,0,41,0,3.83
+F00999,Negros Occidental,Dry,1.47,Inbred,Irrigated,216.0,30.4,83.0,5.67,0.61,0,43,0,3.45
+F01000,Aklan,Dry,2.19,Inbred,Rainfed,557.0,28.9,28.0,6.39,0.31,1,12,0,2.24
+F01001,Iloilo,Dry,2.22,Inbred,Irrigated,505.0,29.4,71.0,5.63,0.19,1,3,0,4.15
+F01002,Negros Occidental,Wet,0.94,Hybrid,Irrigated,1298.0,28.1,123.0,6.93,0.52,1,12,0,3.91
+F01003,Negros Occidental,Dry,1.09,Traditional,Rainfed,464.0,30.2,77.0,5.73,0.37,0,2,0,1.64
+F01004,Capiz,Wet,1.87,Traditional,Irrigated,1732.0,27.6,90.0,6.45,0.16,0,12,0,4.58
+F01005,Iloilo,Dry,2.09,Inbred,Irrigated,501.0,30.3,74.0,5.71,0.83,0,27,0,2.73
+F01006,Iloilo,Wet,0.93,Hybrid,Rainfed,1406.0,26.6,105.0,5.49,0.08,0,20,0,3.96
+F01007,Aklan,Dry,1.6,Inbred,Rainfed,804.0,29.8,44.0,6.27,0.31,0,20,1,3.06
+F01008,Aklan,Wet,1.36,Inbred,Rainfed,1522.0,26.1,110.0,5.54,0.55,1,1,0,1.5
+F01009,Iloilo,Dry,1.34,Inbred,Irrigated,380.0,30.8,19.0,6.02,0.22,1,27,0,2.86
+F01010,Negros Occidental,Wet,1.2,Hybrid,Irrigated,1605.0,27.6,137.0,5.01,0.41,1,26,1,4.21
+F01011,Aklan,Dry,0.42,Hybrid,Rainfed,451.0,28.0,148.0,6.98,0.33,1,19,1,3.61
+F01012,Capiz,Dry,2.36,Inbred,Irrigated,482.0,29.0,44.0,5.01,0.23,0,3,0,2.53
+F01013,Iloilo,Dry,0.86,Inbred,Irrigated,700.0,27.3,83.0,5.3,0.2,0,25,1,3.83
+F01014,Aklan,Wet,0.2,Inbred,Rainfed,1510.0,27.1,115.0,6.24,0.16,2,37,1,3.24
+F01015,Negros Occidental,Wet,0.63,Hybrid,Irrigated,2395.0,28.7,60.0,5.72,0.35,3,23,1,3.74
+F01016,Iloilo,Dry,1.87,Inbred,Irrigated,408.0,28.9,72.0,6.61,0.77,1,11,0,3.4
+F01017,Iloilo,Wet,0.45,Traditional,Irrigated,1082.0,27.3,98.0,5.75,0.24,0,16,1,4.3
+F01018,Aklan,Wet,0.59,Traditional,Irrigated,1172.0,27.1,85.0,6.81,0.13,1,9,1,3.63
+F01019,Iloilo,Dry,3.35,Inbred,Irrigated,537.0,29.3,110.0,5.24,0.29,0,28,0,3.03
+F01020,Antique,Wet,3.89,Inbred,Irrigated,1580.0,27.2,78.0,5.9,0.28,1,9,0,3.42
+F01021,Iloilo,Dry,1.05,Traditional,Rainfed,625.0,27.1,84.0,6.96,0.17,0,12,0,2.45
+F01022,Iloilo,Dry,1.64,Inbred,Rainfed,675.0,27.9,87.0,5.71,0.29,0,14,0,3.22
+F01023,Iloilo,Wet,0.42,Traditional,Irrigated,1660.0,27.3,142.0,6.29,0.27,1,41,0,3.87
+F01024,Antique,Wet,0.21,Inbred,Irrigated,1758.0,27.0,121.0,6.16,0.07,1,41,1,4.67
+F01025,Capiz,Wet,2.15,Inbred,Rainfed,1753.0,25.4,88.0,6.17,0.13,2,39,0,2.79
+F01026,Guimaras,Dry,2.02,Inbred,Irrigated,502.0,28.6,167.0,5.35,0.47,0,1,1,3.6
+F01027,Antique,Wet,2.25,Inbred,Irrigated,1713.0,26.3,58.0,6.27,0.2,1,42,0,4.82
+F01028,Negros Occidental,Dry,1.58,Hybrid,Rainfed,765.0,28.5,63.0,6.1,0.57,0,35,1,4.09
+F01029,Aklan,Dry,0.28,Inbred,Irrigated,184.0,27.8,113.0,6.8,0.26,1,9,1,3.83
+F01030,Negros Occidental,Wet,1.01,Traditional,Irrigated,1218.0,25.6,60.0,6.95,0.05,0,30,1,3.61
+F01031,Negros Occidental,Dry,0.48,Inbred,Rainfed,401.0,29.6,54.0,5.49,0.16,0,22,0,2.17
+F01032,Negros Occidental,Dry,0.2,Traditional,Irrigated,619.0,29.1,110.0,5.72,0.26,0,19,0,2.51
+F01033,Negros Occidental,Dry,1.42,Hybrid,Irrigated,398.0,28.3,128.0,4.81,0.11,0,41,0,4.73
+F01034,Iloilo,Dry,1.49,Hybrid,Irrigated,640.0,29.1,92.0,5.85,0.21,0,20,1,5.04
+F01035,Iloilo,Wet,0.59,Inbred,Rainfed,1385.0,27.8,171.0,5.63,0.4,0,20,0,2.84
+F01036,Iloilo,Dry,3.61,Inbred,Irrigated,500.0,29.1,97.0,5.24,0.27,0,8,0,4.03
+F01037,Antique,Wet,1.05,Inbred,Irrigated,1598.0,27.7,81.0,5.6,0.29,0,7,1,4.64
+F01038,Negros Occidental,Dry,7.91,Inbred,Irrigated,532.0,28.4,85.0,6.32,0.2,0,38,1,5.23
+F01039,Negros Occidental,Dry,3.03,Traditional,Irrigated,197.0,30.1,93.0,6.9,0.04,0,39,0,2.86
+F01040,Aklan,Wet,1.28,Inbred,Rainfed,1348.0,26.8,117.0,6.07,0.2,1,35,1,3.79
+F01041,Negros Occidental,Wet,1.1,Hybrid,Irrigated,1554.0,28.6,118.0,5.46,0.42,2,8,1,4.13
+F01042,Antique,Wet,1.25,Inbred,Irrigated,1944.0,27.3,,,0.26,2,18,1,3.38
+F01043,Iloilo,Dry,0.25,Inbred,Rainfed,644.0,27.9,96.0,5.4,0.5,0,1,0,1.6
+F01044,Iloilo,Dry,1.04,Inbred,Irrigated,611.0,28.0,87.0,6.0,0.04,0,12,0,4.4
+F01045,Iloilo,Dry,0.27,Hybrid,Rainfed,249.0,28.5,35.0,5.71,0.09,0,26,0,3.65
+F01046,Antique,Dry,1.06,Traditional,Irrigated,558.0,30.1,109.0,5.27,0.25,0,29,1,3.34
+F01047,Iloilo,Wet,1.86,Hybrid,Rainfed,1273.0,26.5,42.0,6.69,0.09,1,29,0,4.11
+F01048,Iloilo,Dry,0.8,Inbred,Irrigated,287.0,30.6,124.0,4.98,0.35,2,18,0,2.64
+F01049,Negros Occidental,Dry,1.5,Traditional,Irrigated,548.0,29.4,100.0,6.14,0.36,0,5,0,3.25
+F01050,Negros Occidental,Dry,0.5,Traditional,Irrigated,364.0,29.5,121.0,6.22,0.09,0,25,1,3.91
+F01051,Aklan,Wet,0.97,Inbred,Rainfed,1120.0,28.3,84.0,6.08,0.37,1,7,1,2.34
+F01052,Iloilo,Dry,0.51,Hybrid,Irrigated,589.0,28.4,90.0,6.14,0.12,0,34,1,6.17
+F01053,Negros Occidental,Dry,0.41,Inbred,Irrigated,80.0,28.4,92.0,6.17,0.11,0,20,0,4.43
+F01054,Negros Occidental,Wet,2.52,Inbred,Irrigated,1586.0,27.5,68.0,5.61,0.01,0,11,1,4.48
+F01055,Negros Occidental,Dry,2.02,Traditional,Rainfed,321.0,28.3,84.0,6.87,0.18,0,15,1,3.07
+F01056,Iloilo,Dry,2.08,Inbred,Irrigated,950.0,29.8,74.0,6.41,0.01,1,39,1,5.53
+F01057,Aklan,Dry,2.14,Inbred,Irrigated,570.0,28.7,122.0,5.97,0.34,0,40,1,4.96
+F01058,Iloilo,Wet,0.44,Inbred,Rainfed,1183.0,27.5,130.0,6.31,0.36,0,11,1,4.03
+F01059,Antique,Wet,1.69,Hybrid,Rainfed,1817.0,27.2,86.0,5.09,0.07,0,43,1,3.92
+F01060,Iloilo,Wet,3.79,Traditional,Irrigated,1219.0,27.7,57.0,5.66,0.28,0,36,0,3.17
+F01061,Iloilo,Dry,2.06,Hybrid,Irrigated,156.0,29.5,133.0,5.93,0.03,0,44,1,5.71
+F01062,Capiz,Wet,0.6,Traditional,Rainfed,1443.0,28.1,81.0,6.81,0.51,0,21,1,2.7
+F01063,Capiz,Wet,1.29,Inbred,Irrigated,1243.0,27.6,82.0,5.93,0.05,1,5,1,5.04
+F01064,Iloilo,Wet,0.33,Hybrid,Rainfed,1534.0,27.6,76.0,6.05,0.12,0,39,0,4.0
+F01065,Iloilo,Wet,2.29,Traditional,Irrigated,1359.0,28.5,92.0,5.82,0.18,2,34,0,3.58
+F01066,Iloilo,Dry,1.29,Inbred,Irrigated,413.0,30.6,109.0,6.76,0.19,1,16,0,3.33
+F01067,Negros Occidental,Wet,0.2,Hybrid,Irrigated,1015.0,27.6,78.0,5.96,0.2,3,25,1,4.07
+F01068,Iloilo,Dry,0.35,Inbred,Irrigated,318.0,28.8,127.0,6.57,0.42,1,9,0,3.19
+F01069,Negros Occidental,Dry,1.31,Traditional,Irrigated,376.0,28.2,7.0,6.08,0.39,0,19,0,3.06
+F01070,Iloilo,Wet,0.71,Traditional,Rainfed,1253.0,27.9,130.0,5.89,0.4,0,27,1,3.13
+F01071,Iloilo,Wet,3.32,Inbred,Irrigated,1688.0,27.1,79.0,5.34,0.4,2,40,1,3.61
+F01072,Antique,Dry,1.03,Hybrid,Irrigated,554.0,28.9,82.0,5.52,0.26,0,39,1,4.98
+F01073,Negros Occidental,Wet,0.2,Traditional,Irrigated,1543.0,26.4,91.0,6.03,0.2,1,28,1,3.43
+F01074,Antique,Wet,2.52,Hybrid,Rainfed,1671.0,27.7,88.0,6.22,0.62,1,32,0,3.69
+F01075,Guimaras,Dry,1.67,Inbred,Rainfed,612.0,28.0,91.0,5.44,0.34,0,42,1,3.41
+F01076,Antique,Wet,0.74,Inbred,Rainfed,1613.0,28.8,86.0,7.8,0.33,0,36,0,1.31
+F01077,Guimaras,Dry,0.91,Inbred,Irrigated,699.0,30.3,91.0,5.36,0.27,0,22,0,3.44
+F01078,Antique,Wet,0.65,Hybrid,Rainfed,1717.0,28.1,123.0,5.57,0.59,1,7,0,3.2
+F01079,Aklan,Wet,0.93,Inbred,Rainfed,2135.0,27.3,74.0,5.79,0.18,1,16,1,2.82
+F01080,Antique,Wet,2.05,Traditional,Irrigated,1176.0,27.2,72.0,6.02,0.14,1,33,0,2.41
+F01081,Capiz,Dry,1.42,Hybrid,Irrigated,470.0,27.8,112.0,5.71,0.34,0,32,0,5.57
+F01082,Guimaras,Dry,0.49,Inbred,Irrigated,498.0,30.0,111.0,6.4,0.42,0,7,1,4.31
+F01083,Capiz,Dry,3.43,Hybrid,Irrigated,301.0,28.3,157.0,6.01,0.36,0,11,1,5.5
+F01084,Capiz,Wet,2.55,Inbred,Irrigated,1160.0,27.8,75.0,5.76,0.49,1,19,0,4.09
+F01085,Antique,Wet,2.26,Hybrid,Irrigated,1357.0,26.8,96.0,7.02,0.19,1,33,1,5.37
+F01086,Aklan,Wet,1.16,Inbred,Irrigated,2204.0,27.6,147.0,6.49,0.2,0,11,1,5.06
+F01087,Capiz,Wet,0.61,Traditional,Rainfed,1334.0,28.5,141.0,6.55,0.31,0,5,1,4.2
+F01088,Aklan,Dry,0.58,Inbred,Irrigated,637.0,28.6,77.0,6.4,0.19,0,26,0,4.3
+F01089,Negros Occidental,Dry,2.79,Inbred,Rainfed,607.0,27.7,53.0,4.86,0.23,0,1,0,2.38
+F01090,Aklan,Dry,2.1,Inbred,Rainfed,857.0,28.2,92.0,5.93,0.14,0,44,0,4.26
+F01091,Aklan,Dry,2.26,Hybrid,Irrigated,308.0,28.3,103.0,,0.62,0,31,0,4.79
+F01092,Iloilo,Dry,0.2,Inbred,Rainfed,854.0,29.5,81.0,6.86,0.25,0,36,0,2.77
+F01093,Capiz,Dry,1.11,Hybrid,Irrigated,530.0,29.1,21.0,6.57,0.36,0,11,0,4.65
+F01094,Aklan,Dry,0.96,Inbred,Rainfed,754.0,29.6,125.0,7.77,0.27,0,17,1,1.99
+F01095,Negros Occidental,Dry,0.31,Inbred,Rainfed,627.0,29.6,99.0,5.75,0.26,0,14,1,3.24
+F01096,Antique,Dry,1.29,Hybrid,Rainfed,232.0,27.8,47.0,5.42,0.19,0,33,1,3.71
+F01097,Capiz,Dry,0.66,Inbred,Irrigated,663.0,27.2,79.0,6.18,0.18,0,14,0,4.7
+F01098,Negros Occidental,Wet,1.38,Inbred,Rainfed,1791.0,26.7,90.0,4.5,0.42,3,13,1,0.8
+F01099,Guimaras,Dry,2.09,Hybrid,Irrigated,482.0,27.3,67.0,5.64,0.46,0,2,1,4.65
+F01100,Aklan,Wet,1.99,Traditional,Irrigated,1187.0,27.6,115.0,5.25,0.38,1,8,0,2.37
+F01101,Antique,Dry,0.49,Hybrid,Irrigated,488.0,30.4,106.0,6.51,0.41,0,41,1,5.21
+F01102,Capiz,Wet,1.23,Inbred,Irrigated,1132.0,28.1,86.0,,0.09,1,35,1,4.44
+F01103,Iloilo,Wet,1.87,Traditional,Rainfed,1678.0,28.7,110.0,6.54,0.13,2,42,1,2.64
+F01104,Iloilo,Wet,1.36,Hybrid,Irrigated,1594.0,26.4,162.0,5.6,0.02,2,25,1,4.95
+F01105,Negros Occidental,Wet,0.58,Inbred,Rainfed,1707.0,27.2,85.0,,0.16,2,17,0,2.46
+F01106,Iloilo,Wet,1.61,Hybrid,Irrigated,728.0,28.5,,6.95,0.64,1,14,0,3.56
+F01107,Antique,Dry,1.3,Inbred,Irrigated,390.0,28.5,138.0,6.54,0.14,1,27,1,4.57
+F01108,Negros Occidental,Wet,2.5,Hybrid,Rainfed,1635.0,27.8,105.0,6.08,0.2,0,28,1,5.56
+F01109,Capiz,Wet,1.48,Inbred,Irrigated,1592.0,29.0,46.0,6.92,0.12,1,17,1,4.36
+F01110,Aklan,Dry,2.08,Inbred,Rainfed,361.0,28.7,79.0,6.4,0.21,1,25,1,2.88
+F01111,Capiz,Wet,0.23,Hybrid,Rainfed,1216.0,27.9,,5.25,0.13,0,37,0,4.83
+F01112,Negros Occidental,Wet,0.98,Inbred,Rainfed,1421.0,26.9,73.0,6.1,0.06,1,13,0,3.11
+F01113,Guimaras,Wet,2.75,Inbred,Irrigated,1572.0,27.2,69.0,6.15,0.28,0,16,0,4.64
+F01114,Negros Occidental,Dry,1.99,Traditional,Irrigated,392.0,30.1,99.0,6.23,0.52,0,13,0,2.9
+F01115,Capiz,Dry,0.99,Inbred,Irrigated,567.0,29.9,29.0,6.27,0.17,0,3,1,4.31
+F01116,Iloilo,Wet,1.02,Traditional,Irrigated,1247.0,27.0,92.0,6.21,0.08,0,40,0,4.04
+F01117,Negros Occidental,Dry,1.01,Hybrid,Rainfed,676.0,29.2,90.0,5.26,0.28,0,3,1,4.26
+F01118,Negros Occidental,Wet,1.83,Traditional,Rainfed,1864.0,27.3,100.0,6.19,0.37,0,25,0,2.29
+F01119,Iloilo,Wet,2.32,Traditional,Irrigated,1497.0,28.3,112.0,5.97,0.05,0,42,1,3.82
+F01120,Negros Occidental,Wet,1.89,Hybrid,Rainfed,1372.0,28.3,69.0,4.98,0.24,1,25,0,3.07
+F01121,Guimaras,Wet,0.37,Inbred,Irrigated,1818.0,25.7,104.0,6.46,0.12,0,30,1,4.99
+F01122,Negros Occidental,Wet,0.62,Inbred,Rainfed,1212.0,28.6,77.0,6.32,0.26,1,43,0,3.21
+F01123,Iloilo,Wet,1.3,Inbred,Irrigated,1834.0,27.3,97.0,6.07,0.18,0,15,0,4.57
+F01124,Capiz,Wet,2.14,Hybrid,Rainfed,1653.0,26.3,123.0,6.37,0.18,0,35,0,4.36
+F01125,Iloilo,Dry,1.97,Hybrid,Irrigated,689.0,27.2,71.0,5.81,0.46,0,6,0,3.76
+F01126,Negros Occidental,Dry,0.28,Inbred,Rainfed,770.0,28.1,89.0,5.28,0.19,0,21,1,3.54
+F01127,Negros Occidental,Dry,0.45,Hybrid,Irrigated,151.0,29.1,117.0,5.95,0.24,0,30,0,4.74
+F01128,Negros Occidental,Wet,1.67,Hybrid,Irrigated,1862.0,27.4,81.0,5.18,0.48,2,35,1,4.19
+F01129,Antique,Wet,1.63,Inbred,Irrigated,962.0,28.5,124.0,4.5,0.34,0,32,0,2.42
+F01130,Iloilo,Dry,1.45,Inbred,Rainfed,456.0,29.1,35.0,5.83,0.2,0,9,0,2.15
+F01131,Aklan,Wet,1.53,Hybrid,Rainfed,1773.0,27.4,59.0,5.73,0.13,0,44,1,4.52
+F01132,Antique,Wet,1.59,Hybrid,Irrigated,1524.0,27.8,68.0,6.02,0.12,1,40,1,5.35
+F01133,Antique,Dry,1.66,Inbred,Irrigated,416.0,28.8,92.0,4.98,0.22,0,7,0,3.41
+F01134,Iloilo,Dry,3.42,Hybrid,Irrigated,296.0,29.8,98.0,6.14,0.2,1,15,1,5.04
+F01135,Capiz,Wet,0.9,Inbred,Irrigated,1552.0,27.2,86.0,7.53,0.12,0,18,0,4.5
+F01136,Antique,Dry,0.37,Inbred,Rainfed,521.0,29.6,54.0,5.36,0.39,0,42,1,1.83
+F01137,Aklan,Dry,0.61,Hybrid,Rainfed,896.0,28.5,110.0,5.32,0.14,0,12,1,4.12
+F01138,Aklan,Dry,1.63,Inbred,Rainfed,442.0,30.2,110.0,,0.42,0,2,0,2.41
+F01139,Antique,Wet,1.68,Inbred,Irrigated,1637.0,27.2,81.0,5.35,0.13,0,18,0,4.39
+F01140,Iloilo,Wet,2.51,Inbred,Irrigated,1192.0,27.3,,6.6,0.34,1,10,1,4.14
+F01141,Negros Occidental,Wet,1.29,Inbred,Irrigated,854.0,27.5,140.0,5.37,0.06,3,8,0,3.55
+F01142,Iloilo,Wet,2.59,Inbred,Irrigated,1271.0,26.4,59.0,4.5,0.2,0,41,1,2.72
+F01143,Capiz,Wet,3.07,Inbred,Irrigated,1556.0,26.6,92.0,6.78,0.22,1,20,0,3.81
+F01144,Negros Occidental,Wet,0.2,Hybrid,Irrigated,1651.0,26.9,107.0,6.83,0.15,1,37,0,5.38
+F01145,Negros Occidental,Wet,2.12,Traditional,Irrigated,1560.0,26.4,,6.18,0.47,2,19,0,2.67
+F01146,Antique,Dry,0.21,Inbred,Rainfed,546.0,30.0,79.0,5.93,0.24,0,27,0,2.5
+F01147,Iloilo,Dry,2.33,Inbred,Rainfed,123.0,27.7,131.0,6.63,0.44,0,31,0,3.31
+F01148,Aklan,Wet,2.33,Inbred,Irrigated,1430.0,27.3,96.0,6.46,0.28,0,24,1,5.54
+F01149,Aklan,Wet,0.72,Traditional,Irrigated,1334.0,29.0,112.0,4.8,0.46,3,27,1,1.35
+F01150,Capiz,Dry,1.89,Hybrid,Irrigated,80.0,29.1,89.0,,0.33,0,20,0,4.82
+F01151,Antique,Dry,1.1,Inbred,Irrigated,365.0,30.4,150.0,6.86,0.24,1,35,1,3.37
+F01152,Iloilo,Wet,0.51,Inbred,Rainfed,1545.0,26.9,112.0,6.45,0.26,1,27,0,3.39
+F01153,Capiz,Dry,2.5,Inbred,Rainfed,674.0,29.0,56.0,6.88,0.21,1,7,0,2.36
+F01154,Negros Occidental,Dry,2.89,Hybrid,Irrigated,441.0,28.2,51.0,7.51,0.22,0,35,1,4.22
+F01155,Capiz,Wet,1.55,Inbred,Rainfed,1345.0,27.1,138.0,6.1,0.28,0,20,0,4.06
+F01156,Capiz,Dry,1.85,Inbred,Irrigated,261.0,28.7,77.0,5.46,0.06,0,18,1,4.1
+F01157,Antique,Wet,0.77,Traditional,Irrigated,1013.0,26.9,97.0,5.64,0.16,1,31,0,3.39
+F01158,Aklan,Dry,0.83,Inbred,Irrigated,462.0,27.6,62.0,5.49,0.42,0,25,1,4.28
+F01159,Iloilo,Dry,1.44,Hybrid,Irrigated,442.0,27.5,93.0,5.58,0.52,0,1,0,3.87
+F01160,Iloilo,Wet,2.72,Hybrid,Irrigated,1301.0,27.1,48.0,,0.17,1,26,0,4.38
+F01161,Negros Occidental,Wet,1.98,Inbred,Rainfed,1961.0,26.9,140.0,5.86,0.23,1,32,0,2.8
+F01162,Iloilo,Wet,3.15,Hybrid,Irrigated,1716.0,27.8,129.0,7.42,0.2,1,27,1,4.26
+F01163,Antique,Dry,0.58,Hybrid,Irrigated,152.0,29.9,87.0,4.96,0.2,0,1,0,3.95
+F01164,Antique,Dry,2.48,Hybrid,Rainfed,634.0,28.7,84.0,6.47,0.18,0,44,1,4.66
+F01165,Iloilo,Wet,2.1,Inbred,Irrigated,982.0,27.8,63.0,5.88,0.15,0,37,1,4.69
+F01166,Iloilo,Dry,2.46,Hybrid,Rainfed,311.0,28.2,90.0,6.75,0.21,1,5,0,3.32
+F01167,Antique,Wet,0.98,Inbred,Irrigated,1760.0,26.5,43.0,6.25,0.27,0,1,1,3.6
+F01168,Guimaras,Wet,0.33,Inbred,Rainfed,1032.0,27.7,99.0,5.41,0.25,2,27,1,3.27
+F01169,Antique,Wet,0.33,Inbred,Irrigated,2200.0,27.1,84.0,5.71,0.27,0,33,1,5.0
+F01170,Iloilo,Dry,3.18,Inbred,Irrigated,442.0,28.7,117.0,6.86,0.34,0,18,1,3.75
+F01171,Aklan,Dry,2.21,Traditional,Rainfed,856.0,29.9,125.0,6.6,0.35,0,27,0,1.94
+F01172,Capiz,Wet,4.63,Hybrid,Irrigated,965.0,27.8,80.0,6.11,0.14,0,40,0,4.92
+F01173,Aklan,Wet,0.78,Hybrid,Irrigated,1598.0,26.6,109.0,6.86,0.11,0,27,0,5.58
+F01174,Capiz,Wet,2.69,Inbred,Irrigated,1293.0,26.3,84.0,6.22,0.17,0,17,0,4.51
+F01175,Capiz,Wet,2.45,Inbred,Irrigated,1201.0,27.6,68.0,5.9,0.16,3,9,0,3.22
+F01176,Iloilo,Wet,1.57,Inbred,Irrigated,1408.0,25.9,76.0,6.56,0.44,4,36,0,1.89
+F01177,Aklan,Wet,2.92,Inbred,Rainfed,1742.0,28.9,138.0,5.51,0.19,0,38,0,3.37
+F01178,Antique,Dry,1.39,Inbred,Rainfed,586.0,28.8,102.0,5.65,0.37,0,3,0,2.13
+F01179,Negros Occidental,Dry,1.53,Hybrid,Rainfed,573.0,26.9,138.0,5.46,0.29,0,16,1,4.14
+F01180,Negros Occidental,Wet,1.01,Inbred,Irrigated,1431.0,26.9,109.0,6.71,0.58,1,25,1,3.48
+F01181,Negros Occidental,Dry,3.51,Inbred,Irrigated,455.0,28.7,41.0,6.03,0.22,0,8,1,3.44
+F01182,Iloilo,Dry,1.69,Inbred,Rainfed,157.0,28.6,25.0,6.75,0.08,1,35,1,1.47
+F01183,Capiz,Dry,1.77,Inbred,Rainfed,444.0,29.0,135.0,6.04,0.19,0,37,0,3.16
+F01184,Aklan,Wet,1.46,Inbred,Rainfed,1520.0,27.5,69.0,5.82,0.5,2,40,0,2.27
+F01185,Iloilo,Wet,0.48,Traditional,Irrigated,1599.0,28.4,107.0,5.88,0.23,2,22,1,2.37
+F01186,Capiz,Wet,2.49,Inbred,Irrigated,1622.0,26.4,54.0,6.45,0.14,1,21,1,4.37
+F01187,Negros Occidental,Wet,2.87,Hybrid,Irrigated,1485.0,28.9,111.0,5.46,0.62,2,42,1,4.04
+F01188,Aklan,Dry,0.34,Inbred,Irrigated,637.0,29.3,61.0,6.7,0.14,0,21,0,3.78
+F01189,Aklan,Wet,0.67,Hybrid,Rainfed,1429.0,27.4,129.0,5.75,0.24,2,23,0,4.17
+F01190,Negros Occidental,Wet,2.54,Inbred,Irrigated,1215.0,28.1,94.0,6.53,0.14,2,33,0,4.01
+F01191,Negros Occidental,Wet,1.45,Hybrid,Irrigated,2045.0,27.3,79.0,5.68,0.35,0,30,0,4.9
+F01192,Iloilo,Dry,1.71,Hybrid,Irrigated,624.0,28.3,100.0,5.97,0.03,0,6,1,6.37
+F01193,Negros Occidental,Dry,1.68,Inbred,Irrigated,484.0,27.7,77.0,5.41,0.07,0,14,0,3.98
+F01194,Guimaras,Dry,2.33,Hybrid,Irrigated,455.0,28.1,60.0,5.49,0.28,1,39,0,4.75
+F01195,Iloilo,Wet,0.91,Hybrid,Irrigated,1365.0,27.8,122.0,6.77,0.32,2,20,1,5.15
+F01196,Negros Occidental,Wet,0.72,Inbred,Irrigated,1245.0,27.2,40.0,6.07,0.06,2,13,0,3.33
+F01197,Antique,Wet,0.37,Hybrid,Rainfed,1681.0,27.1,101.0,6.1,0.54,0,25,0,4.35
+F01198,Iloilo,Dry,0.46,Inbred,Irrigated,231.0,28.6,87.0,5.33,0.33,0,7,1,4.12
+F01199,Capiz,Wet,3.83,Inbred,Irrigated,959.0,28.2,90.0,6.43,0.21,1,3,1,4.26
+F01200,Guimaras,Wet,0.87,Inbred,Irrigated,1329.0,26.8,46.0,6.52,0.4,0,44,0,4.54
+F01201,Negros Occidental,Dry,0.83,Inbred,Irrigated,747.0,28.9,67.0,6.1,0.16,0,21,0,3.75
+F01202,Aklan,Dry,1.67,Inbred,Rainfed,230.0,29.2,41.0,6.01,0.26,0,29,0,1.63
+F01203,Aklan,Dry,1.15,Inbred,Irrigated,480.0,29.2,15.0,6.93,0.39,0,40,0,3.47
+F01204,Negros Occidental,Dry,1.86,Hybrid,Rainfed,598.0,28.9,59.0,7.21,0.3,0,26,0,2.88
+F01205,Aklan,Dry,2.67,Inbred,Irrigated,199.0,30.1,103.0,5.7,0.27,0,27,1,3.97
+F01206,Negros Occidental,Dry,3.42,Traditional,Rainfed,536.0,29.2,131.0,7.31,0.23,0,9,1,2.63
+F01207,Negros Occidental,Wet,3.85,Inbred,Irrigated,1320.0,26.5,101.0,5.92,0.54,0,3,1,4.46
+F01208,Negros Occidental,Dry,3.21,Inbred,Irrigated,390.0,28.7,55.0,6.18,0.05,1,26,1,4.36
+F01209,Iloilo,Wet,0.75,Inbred,Irrigated,1903.0,28.0,75.0,6.65,0.05,2,6,1,3.52
+F01210,Negros Occidental,Dry,1.24,Hybrid,Irrigated,806.0,28.4,39.0,6.69,0.08,0,15,1,5.4
+F01211,Capiz,Wet,1.6,Hybrid,Rainfed,1720.0,26.9,88.0,5.93,0.05,0,5,0,4.21
+F01212,Iloilo,Wet,1.35,Traditional,Irrigated,1391.0,26.7,72.0,4.84,0.05,1,21,1,2.42
+F01213,Iloilo,Dry,1.87,Inbred,Irrigated,398.0,27.8,98.0,,0.07,0,21,1,4.87
+F01214,Aklan,Wet,1.34,Traditional,Irrigated,1790.0,27.9,55.0,5.52,0.12,0,15,0,3.17
+F01215,Iloilo,Dry,0.93,Hybrid,Irrigated,753.0,27.6,91.0,7.8,0.2,0,14,1,3.79
+F01216,Iloilo,Wet,0.59,Inbred,Rainfed,1594.0,26.0,63.0,5.73,0.27,2,9,0,1.28
+F01217,Antique,Wet,2.36,Inbred,Irrigated,2077.0,29.6,82.0,6.47,0.18,4,33,1,2.52
+F01218,Antique,Wet,1.73,Hybrid,Rainfed,1441.0,27.1,68.0,6.54,0.19,1,24,1,4.74
+F01219,Aklan,Dry,0.56,Inbred,Irrigated,788.0,28.6,103.0,6.04,0.08,0,33,0,4.69
+F01220,Negros Occidental,Dry,1.45,Inbred,Irrigated,853.0,29.4,99.0,5.52,0.5,0,10,0,2.67
+F01221,Iloilo,Wet,0.33,Hybrid,Irrigated,1306.0,26.9,65.0,6.66,0.24,2,19,0,4.35
+F01222,Iloilo,Dry,2.13,Inbred,Irrigated,455.0,30.2,48.0,5.82,0.57,1,10,1,2.09
+F01223,Iloilo,Dry,1.53,Hybrid,Rainfed,315.0,29.7,123.0,4.67,0.24,0,35,1,2.83
+F01224,Negros Occidental,Wet,1.11,Inbred,Rainfed,883.0,27.7,157.0,5.93,0.07,1,31,0,3.71
+F01225,Iloilo,Wet,0.2,Hybrid,Irrigated,1515.0,28.5,57.0,5.72,0.17,1,3,0,4.78
+F01226,Iloilo,Wet,1.76,Hybrid,Irrigated,1721.0,27.9,127.0,6.13,0.38,1,20,1,5.4
+F01227,Iloilo,Dry,2.67,Inbred,Rainfed,338.0,29.5,90.0,6.24,0.28,0,13,1,2.79
+F01228,Aklan,Wet,2.6,Inbred,Irrigated,1714.0,26.8,78.0,5.82,0.23,0,9,0,4.27
+F01229,Aklan,Dry,0.62,Inbred,Rainfed,1107.0,28.8,82.0,7.15,0.36,1,25,0,3.02
+F01230,Guimaras,Dry,1.64,Inbred,Rainfed,387.0,28.8,65.0,4.72,0.09,0,10,1,1.9
+F01231,Aklan,Dry,1.44,Inbred,Irrigated,486.0,29.2,112.0,7.29,0.3,0,25,1,3.45
+F01232,Iloilo,Dry,0.7,Inbred,Rainfed,671.0,27.4,105.0,5.74,0.23,1,25,1,3.8
+F01233,Negros Occidental,Dry,0.87,Hybrid,Irrigated,639.0,27.3,112.0,5.58,0.38,0,1,0,4.52
+F01234,Aklan,Wet,4.31,Inbred,Irrigated,1554.0,26.7,124.0,5.76,0.4,0,31,1,5.1
+F01235,Capiz,Wet,2.43,Hybrid,Rainfed,1527.0,26.8,103.0,6.95,0.22,0,6,0,3.76
+F01236,Negros Occidental,Dry,2.52,Traditional,Rainfed,638.0,29.0,97.0,5.68,0.26,2,43,1,2.34
+F01237,Antique,Dry,0.76,Inbred,Irrigated,453.0,27.7,,6.24,0.42,0,28,1,4.27
+F01238,Capiz,Dry,1.22,Inbred,Irrigated,721.0,27.6,130.0,6.21,0.22,1,24,0,4.03
+F01239,Capiz,Wet,0.29,Inbred,Irrigated,1740.0,28.2,99.0,5.45,0.38,2,26,0,3.11
+F01240,Iloilo,Dry,0.32,Inbred,Irrigated,478.0,28.9,87.0,5.53,0.19,0,5,0,4.11
+F01241,Negros Occidental,Dry,3.88,Inbred,Irrigated,752.0,30.1,77.0,5.67,0.54,0,16,1,3.58
+F01242,Negros Occidental,Wet,2.52,Traditional,Irrigated,1354.0,29.7,84.0,6.44,0.21,0,26,0,3.54
+F01243,Iloilo,Wet,0.53,Inbred,Irrigated,1806.0,28.3,120.0,5.45,0.23,2,23,0,3.25
+F01244,Negros Occidental,Wet,3.94,Hybrid,Irrigated,1519.0,27.2,72.0,6.37,0.09,1,25,0,4.39
+F01245,Iloilo,Wet,2.07,Inbred,Irrigated,1162.0,26.5,69.0,5.75,0.01,4,37,1,3.33
+F01246,Negros Occidental,Wet,0.46,Traditional,Irrigated,1089.0,27.0,115.0,6.8,0.27,2,17,0,2.58
+F01247,Antique,Dry,1.03,Hybrid,Rainfed,434.0,28.1,107.0,4.89,0.22,0,6,1,4.2
+F01248,Capiz,Wet,0.98,Inbred,Rainfed,1760.0,26.6,56.0,6.02,0.36,1,30,1,3.36
+F01249,Negros Occidental,Wet,1.36,Inbred,Irrigated,1958.0,27.3,,5.5,0.11,0,24,0,4.29
+F01250,Negros Occidental,Wet,1.79,Hybrid,Rainfed,1810.0,29.5,145.0,5.98,0.23,0,35,0,3.74
+F01251,Capiz,Wet,1.34,Inbred,Irrigated,1338.0,28.6,45.0,7.04,0.02,2,22,0,3.01
+F01252,Iloilo,Wet,0.74,Inbred,Irrigated,1464.0,28.0,51.0,5.75,0.21,0,36,1,4.47
+F01253,Negros Occidental,Dry,0.99,Hybrid,Rainfed,431.0,27.9,100.0,6.55,0.14,0,6,0,4.27
+F01254,Iloilo,Wet,2.75,Inbred,Irrigated,1518.0,27.7,86.0,5.57,0.25,0,44,1,5.06
+F01255,Iloilo,Wet,1.2,Hybrid,Irrigated,1511.0,27.6,85.0,6.53,0.21,1,41,0,5.72
+F01256,Antique,Dry,0.5,Inbred,Rainfed,715.0,28.3,104.0,5.16,0.26,1,41,0,3.16
+F01257,Aklan,Wet,2.6,Traditional,Irrigated,1128.0,26.3,107.0,6.2,0.26,0,20,1,3.78
+F01258,Aklan,Dry,0.63,Inbred,Irrigated,531.0,27.8,74.0,6.91,0.45,1,16,1,3.85
+F01259,Capiz,Wet,3.8,Hybrid,Irrigated,876.0,28.6,93.0,6.54,0.16,1,39,0,4.68
+F01260,Iloilo,Wet,2.04,Hybrid,Irrigated,1275.0,27.0,44.0,4.83,0.12,2,24,0,4.17
+F01261,Iloilo,Dry,0.91,Inbred,Rainfed,643.0,29.5,101.0,6.45,0.32,0,37,1,2.55
+F01262,Negros Occidental,Dry,0.91,Inbred,Irrigated,707.0,29.4,76.0,6.79,0.2,0,29,1,3.83
+F01263,Capiz,Dry,2.25,Hybrid,Rainfed,567.0,27.6,66.0,5.6,0.2,1,32,0,2.83
+F01264,Iloilo,Wet,1.33,Inbred,Irrigated,1402.0,27.7,79.0,5.83,0.35,0,38,0,4.29
+F01265,Iloilo,Dry,3.33,Hybrid,Irrigated,477.0,28.6,97.0,5.87,0.29,1,20,0,5.08
+F01266,Antique,Wet,0.34,Inbred,Rainfed,1053.0,27.6,137.0,6.51,0.28,2,13,0,3.26
+F01267,Iloilo,Dry,3.5,Inbred,Irrigated,575.0,29.8,15.0,6.25,0.25,0,28,1,3.56
+F01268,Capiz,Wet,1.67,Inbred,Irrigated,1447.0,27.8,109.0,6.32,0.35,2,18,1,3.92
+F01269,Guimaras,Wet,1.78,Hybrid,Irrigated,1499.0,26.5,117.0,6.53,0.45,0,4,0,5.01
+F01270,Antique,Wet,0.86,Inbred,Irrigated,1397.0,27.6,160.0,6.06,0.31,0,11,0,4.65
+F01271,Iloilo,Wet,3.77,Traditional,Rainfed,1233.0,25.3,102.0,6.03,0.13,0,33,0,2.87
+F01272,Aklan,Dry,5.66,Traditional,Irrigated,763.0,28.2,100.0,5.7,0.08,0,37,1,4.07
+F01273,Negros Occidental,Dry,0.76,Inbred,Irrigated,496.0,29.5,59.0,6.68,0.05,2,33,1,3.54
+F01274,Iloilo,Dry,0.79,Traditional,Rainfed,146.0,26.7,115.0,6.44,0.32,1,2,1,2.33
+F01275,Antique,Wet,2.69,Hybrid,Rainfed,1839.0,27.5,57.0,6.49,0.15,2,5,0,2.49
+F01276,Iloilo,Wet,1.54,Hybrid,Irrigated,1762.0,27.0,60.0,4.91,0.16,0,10,1,4.43
+F01277,Negros Occidental,Dry,1.42,Inbred,Irrigated,586.0,30.7,60.0,5.56,0.32,0,21,1,3.07
+F01278,Iloilo,Wet,1.64,Inbred,Irrigated,1386.0,27.2,62.0,7.63,0.02,0,33,0,3.1
+F01279,Iloilo,Wet,2.22,Hybrid,Irrigated,1298.0,29.1,94.0,6.7,0.33,1,19,0,4.63
+F01280,Negros Occidental,Dry,0.2,Hybrid,Irrigated,450.0,28.9,105.0,5.91,0.09,0,24,1,5.79
+F01281,Aklan,Dry,2.46,Inbred,Irrigated,636.0,29.5,58.0,5.26,0.22,1,12,1,3.27
+F01282,Negros Occidental,Dry,1.06,Hybrid,Irrigated,698.0,27.7,142.0,5.81,0.32,0,31,0,5.35
+F01283,Aklan,Wet,0.72,Hybrid,Rainfed,1334.0,29.2,97.0,6.05,0.09,0,32,0,4.02
+F01284,Antique,Dry,1.24,Inbred,Rainfed,602.0,29.4,75.0,6.37,0.65,0,32,1,2.23
+F01285,Capiz,Dry,1.32,Inbred,Irrigated,516.0,29.2,97.0,6.37,0.0,0,43,0,4.26
+F01286,Negros Occidental,Wet,4.81,Traditional,Irrigated,1554.0,28.6,76.0,6.41,0.16,1,43,1,3.02
+F01287,Negros Occidental,Dry,1.55,Hybrid,Rainfed,408.0,30.8,147.0,6.74,0.47,0,10,0,2.76
+F01288,Antique,Wet,1.5,Inbred,Irrigated,1060.0,27.8,111.0,5.77,0.46,2,33,1,3.85
+F01289,Iloilo,Wet,0.29,Hybrid,Irrigated,2097.0,28.4,,5.65,0.44,0,38,1,5.45
+F01290,Aklan,Dry,0.99,Inbred,Irrigated,300.0,29.0,93.0,6.29,0.05,0,16,0,4.97
+F01291,Antique,Dry,1.16,Traditional,Irrigated,315.0,26.9,76.0,5.74,0.55,1,17,1,2.98
+F01292,Antique,Wet,1.33,Inbred,Rainfed,1981.0,27.4,69.0,6.66,0.08,0,23,0,3.72
+F01293,Iloilo,Wet,1.91,Hybrid,Irrigated,1643.0,28.1,91.0,6.08,0.11,0,16,1,5.34
+F01294,Capiz,Dry,1.84,Hybrid,Irrigated,638.0,28.7,78.0,5.13,0.39,0,34,1,4.4
+F01295,Iloilo,Wet,0.2,Traditional,Irrigated,1225.0,27.3,85.0,5.55,0.13,1,4,0,3.4
+F01296,Antique,Dry,0.65,Hybrid,Irrigated,309.0,29.9,64.0,5.8,0.22,0,27,1,4.79
+F01297,Iloilo,Dry,1.0,Hybrid,Irrigated,911.0,30.1,128.0,6.02,0.54,0,31,1,4.42
+F01298,Aklan,Wet,1.67,Hybrid,Irrigated,1779.0,27.5,102.0,5.5,0.19,1,7,0,5.01
+F01299,Capiz,Dry,0.78,Hybrid,Irrigated,583.0,29.2,54.0,5.19,0.55,0,1,0,3.85
+F01300,Iloilo,Dry,3.44,Inbred,Irrigated,487.0,27.8,54.0,5.95,0.22,0,12,1,5.34
+F01301,Capiz,Dry,0.33,Inbred,Rainfed,581.0,29.6,63.0,5.22,0.18,0,3,1,1.68
+F01302,Negros Occidental,Wet,2.16,Inbred,Irrigated,1433.0,26.8,47.0,5.34,0.08,0,15,0,4.11
+F01303,Iloilo,Dry,1.14,Hybrid,Irrigated,608.0,29.0,116.0,5.94,0.31,0,25,0,5.83
+F01304,Antique,Dry,1.27,Inbred,Irrigated,439.0,28.8,109.0,5.59,0.05,0,2,0,5.15
+F01305,Aklan,Wet,0.77,Inbred,Rainfed,1310.0,28.5,85.0,6.12,0.56,0,1,0,2.58
+F01306,Iloilo,Dry,0.95,Traditional,Irrigated,628.0,28.7,64.0,7.19,0.56,0,23,0,2.13
+F01307,Iloilo,Dry,0.96,Inbred,Irrigated,489.0,30.3,34.0,5.29,0.3,0,19,0,2.16
+F01308,Iloilo,Dry,4.4,Inbred,Rainfed,355.0,29.7,134.0,6.11,0.33,0,44,0,2.25
+F01309,Iloilo,Wet,0.51,Inbred,Irrigated,1754.0,27.3,90.0,6.36,0.47,3,12,0,2.76
+F01310,Iloilo,Dry,0.9,Inbred,Irrigated,668.0,29.6,51.0,6.44,0.15,0,20,0,3.75
+F01311,Guimaras,Dry,5.9,Inbred,Rainfed,478.0,29.4,109.0,6.44,0.06,0,44,0,2.76
+F01312,Aklan,Wet,0.31,Inbred,Rainfed,1836.0,28.2,87.0,6.91,0.09,1,15,1,2.96
+F01313,Aklan,Wet,2.09,Inbred,Rainfed,991.0,27.3,79.0,,0.32,2,23,1,2.81
+F01314,Antique,Dry,2.14,Hybrid,Irrigated,663.0,29.4,115.0,4.77,0.19,0,1,1,4.62
+F01315,Aklan,Dry,1.24,Inbred,Rainfed,293.0,27.2,107.0,6.47,0.42,0,9,1,3.2
+F01316,Iloilo,Dry,0.69,Traditional,Rainfed,672.0,28.9,127.0,5.55,0.42,0,22,1,1.71
+F01317,Iloilo,Dry,3.31,Inbred,Rainfed,427.0,27.4,81.0,5.03,0.21,0,41,1,2.79
+F01318,Iloilo,Wet,0.2,Hybrid,Irrigated,1722.0,27.5,39.0,5.78,0.3,2,7,0,4.02
+F01319,Capiz,Dry,3.43,Hybrid,Irrigated,208.0,28.1,89.0,5.18,0.26,0,1,0,4.63
+F01320,Aklan,Wet,0.54,Inbred,Rainfed,1617.0,26.5,174.0,5.39,0.29,3,7,0,1.61
+F01321,Aklan,Dry,2.01,Inbred,Rainfed,526.0,28.5,82.0,6.67,0.11,0,24,0,2.83
+F01322,Negros Occidental,Dry,1.26,Hybrid,Irrigated,564.0,30.2,74.0,6.42,0.37,0,11,0,3.95
+F01323,Aklan,Wet,0.48,Traditional,Irrigated,1677.0,27.2,86.0,5.95,0.61,1,3,1,2.21
+F01324,Iloilo,Dry,2.68,Inbred,Irrigated,314.0,28.3,121.0,5.84,0.05,0,3,1,4.42
+F01325,Iloilo,Dry,1.02,Hybrid,Irrigated,580.0,28.8,135.0,5.32,0.15,1,21,0,4.2
+F01326,Aklan,Wet,0.37,Hybrid,Irrigated,1760.0,26.7,44.0,6.85,0.17,1,14,1,4.66
+F01327,Negros Occidental,Dry,1.86,Inbred,Irrigated,510.0,29.3,107.0,5.84,0.18,0,16,0,4.48
+F01328,Iloilo,Dry,0.41,Traditional,Irrigated,357.0,29.0,109.0,5.9,0.25,1,11,0,3.23
+F01329,Iloilo,Dry,1.25,Inbred,Irrigated,551.0,27.3,112.0,7.36,0.14,0,2,0,4.18
+F01330,Capiz,Wet,4.14,Traditional,Irrigated,1440.0,26.8,113.0,5.82,0.19,1,1,0,3.81
+F01331,Negros Occidental,Dry,2.85,Inbred,Rainfed,470.0,29.0,58.0,5.63,0.15,0,14,0,3.02
+F01332,Antique,Dry,1.05,Inbred,Rainfed,547.0,27.3,52.0,6.6,0.31,0,28,0,3.11
+F01333,Iloilo,Dry,4.37,Hybrid,Rainfed,231.0,28.9,85.0,7.03,0.15,0,42,0,3.86
+F01334,Iloilo,Dry,3.39,Inbred,Irrigated,846.0,29.2,90.0,6.58,0.11,0,32,0,4.45
+F01335,Capiz,Dry,2.22,Inbred,Rainfed,953.0,29.7,122.0,6.23,0.04,1,4,0,3.02
+F01336,Negros Occidental,Wet,0.72,Inbred,Rainfed,1789.0,27.5,50.0,5.8,0.2,0,20,0,2.99
+F01337,Guimaras,Dry,2.96,Inbred,Irrigated,475.0,29.4,86.0,5.9,0.35,0,25,1,4.1
+F01338,Capiz,Dry,3.43,Hybrid,Rainfed,167.0,29.7,127.0,5.97,0.26,0,9,1,3.1
+F01339,Iloilo,Wet,2.2,Hybrid,Irrigated,1400.0,27.3,54.0,5.75,0.14,3,2,1,4.2
+F01340,Negros Occidental,Wet,1.47,Hybrid,Irrigated,1729.0,26.9,63.0,5.64,0.09,0,8,0,5.23
+F01341,Aklan,Wet,0.63,Inbred,Irrigated,1730.0,26.8,118.0,6.26,0.24,0,17,0,4.39
+F01342,Iloilo,Wet,0.3,Hybrid,Irrigated,1300.0,27.7,72.0,6.76,0.27,0,35,1,5.32
+F01343,Iloilo,Dry,1.56,Hybrid,Rainfed,623.0,27.5,48.0,5.74,0.35,0,42,0,3.92
+F01344,Iloilo,Dry,0.96,Inbred,Rainfed,615.0,29.4,67.0,6.66,0.09,0,29,1,4.01
+F01345,Antique,Wet,1.92,Inbred,Rainfed,1613.0,28.3,90.0,6.91,0.14,0,5,1,2.71
+F01346,Antique,Dry,2.1,Hybrid,Rainfed,609.0,28.2,132.0,,0.26,0,12,0,4.82
+F01347,Guimaras,Dry,0.91,Inbred,Irrigated,88.0,29.2,35.0,4.93,0.21,0,11,0,3.13
+F01348,Negros Occidental,Wet,0.32,Inbred,Rainfed,1699.0,28.0,115.0,6.25,0.41,1,29,0,2.92
+F01349,Iloilo,Wet,2.5,Hybrid,Rainfed,967.0,27.7,88.0,6.08,0.32,0,4,1,5.03
+F01350,Negros Occidental,Dry,0.52,Hybrid,Rainfed,421.0,27.6,138.0,6.11,0.1,1,4,0,4.45
+F01351,Aklan,Dry,1.09,Traditional,Irrigated,433.0,27.7,54.0,5.42,0.28,0,4,0,3.05
+F01352,Iloilo,Dry,3.79,Hybrid,Irrigated,528.0,28.7,53.0,6.09,0.31,0,43,1,5.83
+F01353,Aklan,Wet,1.94,Hybrid,Rainfed,1350.0,28.0,117.0,6.11,0.39,2,16,0,3.33
+F01354,Negros Occidental,Dry,2.1,Hybrid,Irrigated,490.0,29.6,128.0,7.08,0.3,1,1,1,4.21
+F01355,Antique,Wet,1.19,Inbred,Rainfed,1416.0,26.2,58.0,5.45,0.21,1,3,1,3.39
+F01356,Negros Occidental,Dry,0.59,Inbred,Rainfed,530.0,28.3,76.0,5.93,0.11,2,41,0,2.98
+F01357,Capiz,Wet,0.93,Inbred,Rainfed,1683.0,27.8,54.0,4.95,0.2,1,21,0,1.07
+F01358,Negros Occidental,Wet,1.48,Hybrid,Irrigated,1224.0,28.0,62.0,5.52,0.14,0,39,1,5.44
+F01359,Capiz,Wet,1.34,Inbred,Irrigated,1099.0,25.8,135.0,5.81,0.03,0,1,1,4.04
+F01360,Antique,Wet,0.89,Inbred,Rainfed,1762.0,28.6,151.0,6.13,0.08,0,22,0,4.11
+F01361,Iloilo,Wet,1.26,Hybrid,Rainfed,1719.0,26.6,104.0,5.74,0.17,2,12,0,3.99
+F01362,Aklan,Dry,4.77,Hybrid,Rainfed,434.0,28.6,78.0,5.01,0.09,1,8,0,3.06
+F01363,Antique,Wet,2.81,Inbred,Rainfed,1672.0,27.4,101.0,6.33,0.2,2,16,0,2.35
+F01364,Antique,Dry,1.47,Hybrid,Irrigated,521.0,29.0,122.0,5.3,0.37,0,41,1,5.12
+F01365,Capiz,Wet,1.53,Inbred,Rainfed,1385.0,25.8,61.0,5.66,0.23,3,1,0,1.57
+F01366,Negros Occidental,Dry,1.78,Inbred,Irrigated,504.0,27.5,99.0,5.62,0.02,0,12,1,5.87
+F01367,Negros Occidental,Dry,2.67,Hybrid,Irrigated,179.0,29.0,70.0,7.05,0.03,0,23,1,5.18
+F01368,Antique,Dry,4.27,Traditional,Rainfed,583.0,28.7,104.0,5.29,0.23,0,23,0,1.47
+F01369,Iloilo,Dry,2.71,Inbred,Irrigated,491.0,28.0,147.0,4.56,0.16,0,32,0,3.03
+F01370,Capiz,Dry,1.27,Hybrid,Rainfed,556.0,28.8,87.0,4.95,0.21,0,39,1,4.61
+F01371,Negros Occidental,Dry,0.37,Hybrid,Irrigated,668.0,28.9,63.0,5.56,0.51,0,5,0,4.76
+F01372,Negros Occidental,Dry,1.04,Hybrid,Irrigated,601.0,29.0,148.0,6.0,0.16,0,7,0,5.83
+F01373,Iloilo,Wet,0.44,Hybrid,Irrigated,1753.0,27.4,46.0,6.25,0.23,2,35,0,4.49
+F01374,Iloilo,Wet,1.26,Inbred,Irrigated,2126.0,27.6,89.0,5.27,0.46,2,32,0,2.27
+F01375,Guimaras,Wet,1.23,Inbred,Irrigated,1872.0,27.0,108.0,6.94,0.17,3,41,0,3.08
+F01376,Negros Occidental,Wet,1.84,Inbred,Irrigated,1450.0,27.5,108.0,6.43,0.2,0,44,1,5.15
+F01377,Antique,Wet,2.05,Traditional,Rainfed,1404.0,28.5,64.0,6.67,0.08,1,29,0,2.39
+F01378,Iloilo,Dry,1.63,Inbred,Rainfed,532.0,29.9,109.0,5.99,0.3,1,2,0,2.22
+F01379,Iloilo,Dry,2.43,Inbred,Irrigated,570.0,29.8,67.0,5.07,0.26,0,20,0,3.0
+F01380,Iloilo,Wet,1.54,Inbred,Irrigated,1240.0,27.8,48.0,4.75,0.08,1,42,1,3.65
+F01381,Capiz,Wet,4.46,Inbred,Rainfed,2186.0,27.9,37.0,5.47,0.51,3,7,1,0.8
+F01382,Iloilo,Wet,0.38,Traditional,Rainfed,1535.0,26.9,106.0,6.17,0.11,1,33,0,2.54
+F01383,Negros Occidental,Wet,2.26,Inbred,Irrigated,1400.0,27.6,128.0,5.53,0.43,0,28,1,4.29
+F01384,Iloilo,Dry,0.69,Hybrid,Irrigated,279.0,27.5,97.0,5.9,0.37,0,17,1,5.58
+F01385,Antique,Wet,0.2,Hybrid,Irrigated,1661.0,27.4,135.0,6.84,0.38,2,17,0,4.31
+F01386,Iloilo,Dry,1.91,Inbred,Irrigated,367.0,29.5,85.0,6.19,0.36,1,14,1,4.15
+F01387,Antique,Wet,0.79,Inbred,Irrigated,1188.0,27.2,62.0,5.99,0.16,2,1,1,3.12
+F01388,Aklan,Wet,5.43,Inbred,Rainfed,1507.0,27.0,42.0,5.98,0.16,2,11,0,2.48
+F01389,Capiz,Wet,1.36,Inbred,Rainfed,1175.0,28.1,,6.47,0.09,1,36,0,4.12
+F01390,Capiz,Dry,1.58,Inbred,Irrigated,587.0,29.5,140.0,6.44,0.2,0,10,0,4.52
+F01391,Negros Occidental,Wet,1.1,Inbred,Irrigated,1812.0,26.9,70.0,5.78,0.22,0,30,1,4.98
+F01392,Antique,Wet,0.47,Hybrid,Irrigated,940.0,26.8,73.0,5.18,0.39,0,27,1,3.97
+F01393,Iloilo,Wet,1.01,Inbred,Irrigated,1980.0,26.5,158.0,6.59,0.28,1,44,0,4.36
+F01394,Capiz,Wet,0.5,Traditional,Rainfed,1082.0,28.6,93.0,5.38,0.24,1,4,1,2.58
+F01395,Negros Occidental,Wet,1.43,Hybrid,Irrigated,1706.0,26.6,43.0,5.84,0.57,2,42,1,4.01
+F01396,Negros Occidental,Dry,0.57,Inbred,Rainfed,418.0,27.9,90.0,6.81,0.3,0,34,0,2.84
+F01397,Negros Occidental,Dry,2.28,Inbred,Rainfed,531.0,28.7,159.0,,0.16,1,20,1,3.86
+F01398,Capiz,Dry,1.26,Hybrid,Rainfed,230.0,29.9,94.0,5.56,0.59,0,37,0,2.95
+F01399,Iloilo,Wet,1.44,Inbred,Rainfed,1381.0,28.5,130.0,7.14,0.16,1,43,0,2.9
+F01400,Antique,Wet,1.47,Inbred,Rainfed,1426.0,28.4,89.0,5.69,0.08,2,27,0,3.66
+F01401,Capiz,Wet,0.56,Inbred,Irrigated,1959.0,27.2,58.0,7.18,0.16,0,14,0,3.93
+F01402,Capiz,Wet,0.98,Inbred,Irrigated,1839.0,27.5,64.0,6.21,0.4,0,30,0,3.72
+F01403,Negros Occidental,Dry,2.92,Inbred,Rainfed,417.0,28.8,100.0,6.08,0.15,0,14,1,3.12
+F01404,Iloilo,Dry,2.39,Traditional,Irrigated,590.0,27.8,45.0,,0.37,1,21,0,2.59
+F01405,Negros Occidental,Dry,3.08,Inbred,Irrigated,510.0,28.4,93.0,6.91,0.21,0,29,0,3.77
+F01406,Capiz,Wet,0.27,Inbred,Rainfed,1890.0,27.3,108.0,6.1,0.07,0,26,1,5.15
+F01407,Guimaras,Dry,0.27,Inbred,Irrigated,457.0,28.3,78.0,6.05,0.18,0,37,0,4.47
+F01408,Negros Occidental,Dry,0.45,Hybrid,Irrigated,316.0,29.4,88.0,6.74,0.17,1,39,0,4.21
+F01409,Aklan,Wet,1.31,Inbred,Rainfed,1289.0,28.0,104.0,6.3,0.42,1,15,1,3.44
+F01410,Aklan,Dry,1.81,Inbred,Rainfed,522.0,28.3,71.0,5.96,0.5,0,37,1,3.3
+F01411,Capiz,Wet,0.4,Hybrid,Rainfed,1273.0,26.8,,7.8,0.31,4,44,1,0.94
+F01412,Iloilo,Dry,0.76,Inbred,Irrigated,550.0,28.8,44.0,5.44,0.46,0,26,0,2.36
+F01413,Iloilo,Wet,2.08,Hybrid,Irrigated,1337.0,28.5,61.0,5.65,0.31,0,27,0,4.77
+F01414,Negros Occidental,Dry,4.32,Hybrid,Irrigated,353.0,28.8,110.0,5.78,0.34,0,23,1,4.67
+F01415,Negros Occidental,Dry,0.36,Hybrid,Irrigated,198.0,29.0,125.0,5.05,0.42,0,14,0,4.42
+F01416,Iloilo,Dry,1.05,Hybrid,Rainfed,820.0,27.9,77.0,6.84,0.15,0,23,0,4.39
+F01417,Iloilo,Wet,1.45,Hybrid,Irrigated,1893.0,27.8,104.0,7.04,0.51,0,38,0,5.16
+F01418,Guimaras,Dry,0.92,Traditional,Irrigated,559.0,27.4,90.0,5.99,0.23,0,18,1,3.62
+F01419,Negros Occidental,Dry,1.45,Inbred,Irrigated,972.0,28.6,113.0,5.42,0.07,1,4,1,4.19
+F01420,Antique,Wet,0.78,Inbred,Rainfed,1114.0,27.0,106.0,6.14,0.33,1,27,1,4.02
+F01421,Iloilo,Dry,2.21,Inbred,Irrigated,149.0,28.3,71.0,6.01,0.09,0,34,1,4.73
+F01422,Capiz,Dry,4.76,Inbred,Rainfed,647.0,29.5,97.0,5.79,0.35,1,24,1,2.15
+F01423,Capiz,Wet,0.26,Inbred,Rainfed,1670.0,27.7,69.0,5.79,0.14,0,24,0,3.69
+F01424,Antique,Dry,0.64,Inbred,Rainfed,669.0,29.7,63.0,6.06,0.12,0,25,0,2.15
+F01425,Negros Occidental,Dry,0.47,Inbred,Irrigated,685.0,29.2,27.0,5.48,0.18,0,44,1,4.42
+F01426,Iloilo,Wet,1.85,Inbred,Irrigated,1856.0,28.2,79.0,5.43,0.13,0,13,0,3.74
+F01427,Iloilo,Dry,3.29,Hybrid,Irrigated,370.0,28.1,63.0,5.45,0.77,0,35,1,3.68
+F01428,Antique,Dry,0.92,Inbred,Rainfed,465.0,28.4,103.0,6.12,0.24,1,16,1,3.09
+F01429,Antique,Wet,5.14,Inbred,Irrigated,1585.0,27.2,68.0,5.99,0.2,1,32,1,4.42
+F01430,Iloilo,Wet,4.02,Inbred,Rainfed,1610.0,28.5,130.0,5.11,0.33,1,14,1,2.82
+F01431,Iloilo,Wet,3.23,Hybrid,Rainfed,1485.0,27.5,96.0,7.21,0.24,1,38,1,4.4
+F01432,Aklan,Dry,1.21,Hybrid,Rainfed,644.0,29.8,45.0,5.09,0.17,0,3,0,2.78
+F01433,Iloilo,Wet,2.79,Traditional,Rainfed,1648.0,27.6,69.0,5.72,0.05,2,7,0,1.81
+F01434,Iloilo,Dry,3.22,Inbred,Irrigated,488.0,29.4,45.0,6.79,0.09,0,43,0,4.03
+F01435,Aklan,Wet,6.11,Traditional,Rainfed,1919.0,27.3,123.0,,0.48,3,44,0,1.69
+F01436,Negros Occidental,Wet,0.99,Traditional,Rainfed,1399.0,27.7,122.0,5.36,0.16,1,27,1,3.42
+F01437,Iloilo,Dry,2.33,Traditional,Rainfed,615.0,28.8,60.0,5.77,0.41,1,40,1,1.91
+F01438,Negros Occidental,Wet,0.2,Inbred,Irrigated,1225.0,28.9,50.0,5.82,0.12,0,20,0,4.16
+F01439,Capiz,Dry,0.87,Hybrid,Irrigated,630.0,27.8,106.0,6.72,0.5,0,36,0,5.42
+F01440,Negros Occidental,Wet,0.89,Inbred,Irrigated,1414.0,28.2,90.0,5.68,0.29,0,5,1,3.88
+F01441,Capiz,Dry,2.1,Inbred,Irrigated,80.0,29.0,111.0,5.78,0.57,0,10,1,4.06
+F01442,Iloilo,Wet,1.7,Hybrid,Rainfed,1211.0,27.1,89.0,5.6,0.5,1,35,0,3.16
+F01443,Negros Occidental,Wet,4.58,Inbred,Irrigated,1659.0,27.4,121.0,5.14,0.22,1,34,1,3.88
+F01444,Capiz,Wet,1.1,Inbred,Irrigated,1645.0,26.4,62.0,7.04,0.3,0,42,0,3.78
+F01445,Negros Occidental,Dry,1.64,Traditional,Irrigated,406.0,28.8,73.0,,0.11,0,27,0,3.06
+F01446,Guimaras,Wet,0.89,Traditional,Irrigated,1396.0,26.9,52.0,6.11,0.25,1,12,1,3.21
+F01447,Antique,Dry,3.29,Inbred,Rainfed,496.0,28.7,70.0,6.2,0.25,0,19,1,3.53
+F01448,Iloilo,Dry,2.31,Inbred,Irrigated,430.0,28.6,91.0,6.18,0.28,1,28,0,4.07
+F01449,Capiz,Dry,2.6,Inbred,Rainfed,500.0,29.1,95.0,5.88,0.25,0,12,1,2.5
+F01450,Capiz,Dry,4.96,Inbred,Irrigated,485.0,29.7,62.0,5.9,0.47,0,6,0,3.12
+F01451,Iloilo,Wet,0.27,Inbred,Rainfed,1393.0,26.7,127.0,5.21,0.18,0,18,0,3.12
+F01452,Negros Occidental,Dry,2.51,Hybrid,Rainfed,468.0,28.7,98.0,6.63,0.16,0,11,0,2.85
+F01453,Aklan,Dry,0.96,Inbred,Irrigated,515.0,28.4,70.0,5.95,0.37,0,26,1,4.62
+F01454,Aklan,Wet,1.76,Inbred,Rainfed,1149.0,27.0,62.0,6.51,0.25,2,3,1,2.9
+F01455,Negros Occidental,Dry,1.32,Hybrid,Irrigated,347.0,28.6,66.0,6.51,0.09,0,23,0,5.6
+F01456,Iloilo,Wet,1.91,Hybrid,Rainfed,2022.0,26.4,90.0,5.41,0.29,1,24,0,2.52
+F01457,Antique,Wet,1.76,Inbred,Irrigated,1850.0,28.2,64.0,5.23,0.24,1,33,0,3.1
+F01458,Iloilo,Dry,2.3,Inbred,Irrigated,293.0,27.7,53.0,5.68,0.26,0,21,0,4.59
+F01459,Aklan,Dry,1.43,Hybrid,Irrigated,328.0,29.1,100.0,5.91,0.24,0,44,0,4.5
+F01460,Antique,Wet,0.48,Hybrid,Irrigated,1174.0,26.9,127.0,5.67,0.34,2,16,0,4.41
+F01461,Antique,Dry,2.24,Traditional,Irrigated,255.0,29.0,50.0,7.05,0.31,0,24,0,2.41
+F01462,Negros Occidental,Dry,1.34,Inbred,Irrigated,650.0,28.9,51.0,6.29,0.35,1,22,0,2.41
+F01463,Guimaras,Dry,0.82,Inbred,Rainfed,444.0,28.2,48.0,6.51,0.19,0,44,0,4.2
+F01464,Negros Occidental,Dry,1.59,Inbred,Irrigated,413.0,28.8,98.0,5.88,0.65,0,31,1,3.57
+F01465,Capiz,Dry,5.19,Inbred,Irrigated,207.0,27.2,89.0,6.56,0.07,0,6,1,4.75
+F01466,Negros Occidental,Wet,0.52,Hybrid,Irrigated,2126.0,26.0,62.0,6.15,0.14,2,21,0,4.18
+F01467,Capiz,Dry,0.94,Inbred,Irrigated,450.0,29.6,44.0,5.46,0.27,0,5,0,3.71
+F01468,Capiz,Wet,1.15,Hybrid,Rainfed,976.0,27.3,81.0,4.78,0.23,2,27,0,3.24
+F01469,Guimaras,Wet,1.94,Inbred,Irrigated,2115.0,26.9,38.0,6.2,0.14,2,22,1,3.55
+F01470,Aklan,Wet,1.27,Inbred,Irrigated,1384.0,26.1,81.0,5.99,0.62,0,19,1,4.75
+F01471,Antique,Wet,2.84,Hybrid,Irrigated,1788.0,27.8,123.0,,0.41,1,3,0,5.02
+F01472,Iloilo,Dry,1.55,Inbred,Irrigated,366.0,28.2,114.0,6.53,0.32,0,14,0,4.43
+F01473,Negros Occidental,Wet,2.11,Hybrid,Rainfed,1084.0,25.9,186.0,5.2,0.17,0,8,0,3.25
+F01474,Negros Occidental,Dry,4.63,Inbred,Rainfed,793.0,28.7,109.0,,0.22,0,42,1,3.44
+F01475,Negros Occidental,Wet,0.58,Inbred,Irrigated,1066.0,28.3,49.0,5.83,0.12,1,18,0,4.48
+F01476,Negros Occidental,Dry,0.84,Inbred,Irrigated,341.0,28.4,112.0,5.56,0.26,0,17,0,4.18
+F01477,Negros Occidental,Wet,1.96,Inbred,Irrigated,1862.0,26.3,177.0,5.77,0.31,2,3,0,3.26
+F01478,Iloilo,Dry,5.54,Hybrid,Irrigated,622.0,29.5,135.0,6.24,0.05,0,22,0,6.11
+F01479,Negros Occidental,Wet,2.83,Inbred,Irrigated,1289.0,27.7,102.0,5.74,0.15,0,40,1,5.28
+F01480,Iloilo,Dry,1.26,Inbred,Irrigated,746.0,30.7,107.0,6.7,0.12,0,36,1,5.47
+F01481,Negros Occidental,Wet,0.35,Traditional,Irrigated,2119.0,26.6,68.0,6.58,0.26,1,24,1,3.53
+F01482,Iloilo,Dry,2.52,Inbred,Irrigated,606.0,29.2,58.0,5.7,0.24,0,13,0,4.01
+F01483,Aklan,Wet,1.27,Hybrid,Irrigated,1522.0,27.5,113.0,7.06,0.15,0,39,0,5.45
+F01484,Iloilo,Wet,4.9,Hybrid,Irrigated,1294.0,28.5,46.0,6.29,0.25,2,28,0,3.13
+F01485,Negros Occidental,Dry,0.65,Hybrid,Rainfed,173.0,28.6,104.0,5.9,0.57,0,10,1,4.39
+F01486,Negros Occidental,Dry,4.09,Inbred,Rainfed,622.0,30.6,119.0,5.87,0.21,0,33,0,2.46
+F01487,Negros Occidental,Dry,1.8,Inbred,Rainfed,540.0,30.1,77.0,5.11,0.15,0,16,1,2.48
+F01488,Iloilo,Dry,1.14,Inbred,Irrigated,420.0,29.2,73.0,5.71,0.47,1,32,1,3.41
+F01489,Iloilo,Dry,3.47,Inbred,Irrigated,539.0,28.2,146.0,5.62,0.27,0,5,1,5.27
+F01490,Aklan,Dry,2.35,Traditional,Rainfed,433.0,28.1,116.0,7.04,0.11,0,30,1,2.98
+F01491,Negros Occidental,Dry,1.12,Inbred,Irrigated,463.0,29.3,116.0,6.09,0.17,0,29,1,5.07
+F01492,Aklan,Wet,2.24,Hybrid,Irrigated,1608.0,27.9,97.0,6.45,0.34,2,24,0,4.15
+F01493,Negros Occidental,Wet,0.81,Inbred,Irrigated,1822.0,29.2,75.0,6.41,0.34,0,1,0,3.99
+F01494,Negros Occidental,Wet,1.26,Inbred,Rainfed,1874.0,28.2,75.0,6.27,0.35,1,15,1,3.86
+F01495,Negros Occidental,Dry,1.04,Hybrid,Rainfed,530.0,30.4,85.0,5.79,0.27,0,30,0,3.92
+F01496,Negros Occidental,Dry,2.31,Inbred,Irrigated,655.0,28.9,86.0,6.17,0.06,0,5,1,4.96
+F01497,Guimaras,Wet,0.72,Hybrid,Rainfed,1491.0,27.8,89.0,6.01,0.29,2,18,0,3.47
+F01498,Negros Occidental,Dry,0.9,Inbred,Rainfed,379.0,28.7,49.0,4.65,0.29,0,16,0,0.9
+F01499,Negros Occidental,Dry,2.13,Inbred,Rainfed,586.0,29.8,63.0,6.72,0.33,0,3,0,2.32
+F01500,Iloilo,Wet,2.73,Inbred,Irrigated,1786.0,28.8,141.0,4.5,0.12,1,14,0,3.18
+F01501,Iloilo,Dry,2.2,Inbred,Rainfed,612.0,29.5,109.0,5.96,0.12,0,4,0,2.49
+F01502,Guimaras,Dry,0.59,Inbred,Rainfed,392.0,28.0,,6.86,0.43,2,42,0,1.97
+F01503,Aklan,Wet,0.65,Hybrid,Irrigated,1406.0,26.9,107.0,5.52,0.24,1,39,0,4.67
+F01504,Iloilo,Dry,1.66,Hybrid,Irrigated,257.0,27.9,112.0,6.54,0.39,0,12,0,5.02
+F01505,Negros Occidental,Wet,0.52,Inbred,Rainfed,909.0,27.5,101.0,5.28,0.21,1,2,0,2.41
+F01506,Antique,Dry,0.85,Hybrid,Rainfed,461.0,28.9,97.0,6.35,0.08,0,43,0,4.49
+F01507,Negros Occidental,Dry,1.61,Hybrid,Rainfed,366.0,29.2,108.0,5.44,0.44,0,29,0,3.1
+F01508,Capiz,Dry,0.83,Inbred,Rainfed,631.0,28.5,114.0,4.93,0.07,0,10,0,2.27
+F01509,Antique,Dry,3.32,Hybrid,Irrigated,423.0,28.9,71.0,5.97,0.06,0,19,1,5.33
+F01510,Iloilo,Wet,1.02,Hybrid,Irrigated,1443.0,27.5,73.0,5.84,0.31,1,20,0,4.46
+F01511,Aklan,Wet,0.44,Hybrid,Rainfed,1430.0,27.1,25.0,,0.12,3,11,0,2.0
+F01512,Iloilo,Dry,1.67,Inbred,Irrigated,388.0,28.6,58.0,6.52,0.41,1,8,1,2.84
+F01513,Antique,Wet,0.93,Inbred,Rainfed,1705.0,25.1,104.0,5.86,0.05,1,32,1,4.02
+F01514,Capiz,Wet,0.77,Inbred,Rainfed,1046.0,27.7,,5.7,0.49,3,15,1,0.89
+F01515,Negros Occidental,Dry,0.85,Hybrid,Irrigated,521.0,28.5,86.0,6.65,0.07,2,19,1,5.74
+F01516,Antique,Wet,1.38,Inbred,Rainfed,1842.0,29.2,43.0,7.21,0.33,1,20,0,1.31
+F01517,Antique,Dry,0.56,Hybrid,Irrigated,819.0,29.6,67.0,5.51,0.07,0,34,1,5.0
+F01518,Iloilo,Dry,1.92,Inbred,Rainfed,431.0,30.7,66.0,4.74,0.57,1,5,0,0.8
+F01519,Aklan,Wet,0.6,Inbred,Irrigated,1304.0,26.7,33.0,,0.11,3,14,0,2.21
+F01520,Aklan,Dry,0.78,Hybrid,Rainfed,567.0,28.9,115.0,6.25,0.42,0,40,1,5.19
+F01521,Negros Occidental,Dry,1.46,Inbred,Irrigated,174.0,28.4,43.0,5.26,0.16,0,17,1,3.56
+F01522,Iloilo,Wet,2.84,Inbred,Irrigated,1338.0,27.8,48.0,5.46,0.06,1,39,0,4.16
+F01523,Negros Occidental,Dry,1.45,Inbred,Rainfed,536.0,29.1,151.0,5.75,0.24,1,15,1,2.44
+F01524,Guimaras,Dry,0.68,Hybrid,Irrigated,688.0,29.1,110.0,5.94,0.31,1,26,0,5.38
+F01525,Iloilo,Wet,1.25,Inbred,Irrigated,1638.0,29.0,93.0,5.02,0.16,1,41,0,3.51
+F01526,Capiz,Dry,0.59,Hybrid,Rainfed,606.0,28.2,98.0,7.0,0.38,2,12,1,2.81
+F01527,Antique,Dry,0.2,Inbred,Irrigated,519.0,29.5,114.0,5.96,0.52,0,33,0,4.32
+F01528,Guimaras,Dry,1.73,Inbred,Irrigated,651.0,29.8,97.0,5.04,0.22,0,1,1,3.1
+F01529,Iloilo,Dry,0.67,Inbred,Rainfed,799.0,30.2,86.0,4.95,0.22,0,27,1,2.37
+F01530,Iloilo,Wet,0.35,Traditional,Irrigated,1291.0,25.5,64.0,6.81,0.07,1,30,0,2.8
+F01531,Negros Occidental,Dry,1.32,Hybrid,Rainfed,722.0,29.1,112.0,5.76,0.13,0,30,1,3.91
+F01532,Negros Occidental,Wet,2.23,Inbred,Irrigated,1712.0,26.8,63.0,4.5,0.04,0,24,0,3.0
+F01533,Iloilo,Wet,2.29,Hybrid,Rainfed,1508.0,28.7,,5.2,0.27,0,27,1,4.79
+F01534,Negros Occidental,Wet,0.6,Inbred,Rainfed,1168.0,28.2,85.0,6.58,0.2,0,37,0,3.44
+F01535,Iloilo,Wet,2.51,Hybrid,Irrigated,1259.0,28.1,63.0,5.77,0.15,1,43,1,5.05
+F01536,Negros Occidental,Dry,3.37,Inbred,Irrigated,662.0,28.5,149.0,6.0,0.21,0,10,0,4.42
+F01537,Negros Occidental,Dry,2.41,Inbred,Irrigated,616.0,27.1,127.0,4.5,0.2,0,17,1,3.21
+F01538,Iloilo,Dry,3.86,Inbred,Rainfed,447.0,28.6,102.0,6.37,0.03,0,35,0,4.14
+F01539,Capiz,Dry,1.16,Inbred,Rainfed,739.0,28.3,64.0,5.71,0.15,0,36,0,3.29
+F01540,Negros Occidental,Dry,0.64,Inbred,Irrigated,406.0,27.8,64.0,5.99,0.28,0,44,1,5.23
+F01541,Negros Occidental,Dry,1.52,Inbred,Irrigated,791.0,29.3,50.0,5.36,0.17,0,3,0,2.81
+F01542,Capiz,Dry,0.7,Inbred,Irrigated,592.0,28.9,113.0,6.31,0.22,0,36,0,4.64
+F01543,Capiz,Dry,1.23,Hybrid,Rainfed,384.0,29.2,87.0,6.21,0.34,2,39,1,3.23
+F01544,Antique,Dry,3.06,Traditional,Irrigated,328.0,29.2,63.0,6.97,0.07,0,26,0,3.53
+F01545,Iloilo,Wet,3.2,Hybrid,Irrigated,1999.0,27.5,108.0,5.83,0.33,3,21,0,4.2
+F01546,Antique,Dry,0.34,Hybrid,Rainfed,609.0,27.6,138.0,5.8,0.4,0,12,0,3.86
+F01547,Negros Occidental,Dry,2.44,Inbred,Irrigated,550.0,27.1,96.0,6.4,0.12,0,41,0,5.71
+F01548,Antique,Dry,0.9,Traditional,Irrigated,596.0,29.3,131.0,5.74,0.33,0,44,0,3.49
+F01549,Negros Occidental,Wet,2.38,Hybrid,Irrigated,1553.0,28.2,52.0,5.61,0.33,0,43,1,5.11
+F01550,Guimaras,Wet,1.55,Hybrid,Rainfed,1422.0,27.7,126.0,5.32,0.19,2,10,1,4.1
+F01551,Iloilo,Wet,0.85,Hybrid,Rainfed,701.0,27.6,99.0,5.38,0.09,0,44,0,3.58
+F01552,Negros Occidental,Dry,2.12,Hybrid,Rainfed,337.0,29.1,124.0,6.4,0.18,0,27,1,4.75
+F01553,Aklan,Dry,0.38,Inbred,Irrigated,443.0,28.8,76.0,5.67,0.19,0,15,0,4.58
+F01554,Iloilo,Wet,3.2,Hybrid,Irrigated,1298.0,27.4,122.0,6.02,0.14,2,36,0,4.6
+F01555,Antique,Dry,0.88,Inbred,Irrigated,548.0,29.8,54.0,5.48,0.69,0,2,1,2.86
+F01556,Aklan,Dry,1.49,Inbred,Irrigated,660.0,28.5,123.0,5.51,0.06,1,21,1,5.09
+F01557,Iloilo,Wet,1.52,Hybrid,Irrigated,1288.0,27.3,112.0,5.51,0.33,1,10,1,5.34
+F01558,Capiz,Dry,1.19,Inbred,Irrigated,80.0,27.7,62.0,5.64,0.03,1,20,1,4.98
+F01559,Negros Occidental,Dry,1.47,Traditional,Rainfed,359.0,29.8,127.0,5.58,0.21,1,17,1,2.49
+F01560,Negros Occidental,Wet,0.26,Inbred,Irrigated,1431.0,27.9,71.0,5.64,0.17,4,1,0,1.82
+F01561,Iloilo,Dry,2.56,Inbred,Irrigated,584.0,28.4,48.0,5.71,0.17,0,13,0,4.06
+F01562,Negros Occidental,Dry,2.62,Traditional,Irrigated,515.0,29.6,42.0,6.22,0.12,0,12,0,3.53
+F01563,Capiz,Wet,4.1,Inbred,Irrigated,1562.0,26.7,52.0,5.98,0.24,0,10,0,3.7
+F01564,Guimaras,Dry,2.69,Hybrid,Rainfed,523.0,29.2,144.0,6.02,0.14,0,15,0,4.79
+F01565,Antique,Wet,1.5,Inbred,Irrigated,1533.0,25.9,153.0,5.38,0.19,1,7,1,4.08
+F01566,Capiz,Wet,1.3,Inbred,Irrigated,1583.0,27.1,77.0,5.56,0.06,1,4,1,3.37
+F01567,Antique,Wet,3.42,Inbred,Irrigated,1729.0,27.3,74.0,5.71,0.38,2,43,0,2.49
+F01568,Guimaras,Wet,1.53,Inbred,Irrigated,1280.0,28.9,,7.1,0.2,3,35,1,3.87
+F01569,Iloilo,Dry,0.75,Hybrid,Irrigated,709.0,30.6,132.0,7.47,0.3,0,36,0,4.08
+F01570,Capiz,Dry,0.61,Inbred,Irrigated,515.0,28.5,80.0,5.14,0.26,0,1,1,4.02
+F01571,Aklan,Dry,2.99,Inbred,Irrigated,464.0,29.4,93.0,5.5,0.17,0,38,1,3.55
+F01572,Iloilo,Dry,3.39,Inbred,Irrigated,756.0,27.5,56.0,5.06,0.66,0,25,0,3.13
+F01573,Antique,Dry,1.34,Traditional,Irrigated,189.0,28.4,87.0,5.85,0.31,0,8,0,3.32
+F01574,Aklan,Wet,0.58,Hybrid,Irrigated,1913.0,28.9,84.0,5.29,0.15,1,42,1,4.71
+F01575,Capiz,Dry,2.54,Hybrid,Rainfed,783.0,27.2,91.0,5.68,0.22,0,11,0,4.12
+F01576,Aklan,Wet,1.32,Inbred,Irrigated,1709.0,26.3,69.0,6.55,0.25,1,44,0,4.55
+F01577,Capiz,Dry,1.2,Inbred,Irrigated,494.0,29.1,109.0,5.5,0.32,1,39,0,3.64
+F01578,Antique,Dry,2.51,Inbred,Irrigated,377.0,28.2,36.0,5.64,0.41,0,14,0,3.07
+F01579,Antique,Dry,1.25,Traditional,Irrigated,307.0,28.3,122.0,6.31,0.12,0,43,1,4.17
+F01580,Iloilo,Dry,1.75,Inbred,Irrigated,549.0,28.9,108.0,7.06,0.15,0,36,0,4.53
+F01581,Iloilo,Dry,0.52,Hybrid,Irrigated,694.0,27.6,49.0,6.13,0.12,0,30,1,6.64
+F01582,Negros Occidental,Dry,0.2,Traditional,Irrigated,1032.0,27.8,104.0,6.66,0.19,1,21,1,3.67
+F01583,Capiz,Wet,2.65,Traditional,Irrigated,1240.0,26.9,93.0,4.65,0.15,2,27,1,2.17
+F01584,Iloilo,Wet,0.94,Inbred,Rainfed,1658.0,27.6,132.0,6.79,0.27,3,25,1,2.95
+F01585,Negros Occidental,Dry,1.62,Hybrid,Irrigated,788.0,28.1,93.0,6.91,0.08,1,21,0,5.56
+F01586,Negros Occidental,Wet,1.68,Traditional,Rainfed,1477.0,28.0,65.0,,0.03,0,23,0,2.94
+F01587,Iloilo,Wet,2.03,Hybrid,Irrigated,2071.0,27.6,53.0,6.16,0.14,2,38,0,5.16
+F01588,Capiz,Dry,1.71,Hybrid,Irrigated,420.0,28.1,95.0,6.69,0.07,0,22,0,5.15
+F01589,Negros Occidental,Wet,5.13,Inbred,Rainfed,1484.0,27.2,70.0,5.63,0.19,1,41,0,2.07
+F01590,Negros Occidental,Wet,0.2,Inbred,Irrigated,1336.0,26.6,96.0,6.29,0.32,0,5,1,4.37
+F01591,Iloilo,Wet,0.62,Inbred,Rainfed,1500.0,28.3,80.0,5.6,0.56,1,27,1,2.4
+F01592,Capiz,Dry,1.18,Traditional,Irrigated,469.0,30.4,112.0,5.75,0.26,0,18,0,3.49
+F01593,Negros Occidental,Wet,1.23,Hybrid,Irrigated,1535.0,27.7,77.0,5.51,0.23,1,43,0,5.46
+F01594,Negros Occidental,Dry,1.14,Inbred,Rainfed,400.0,29.0,147.0,5.52,0.21,1,30,0,3.0
+F01595,Antique,Dry,3.05,Traditional,Irrigated,398.0,28.4,0.0,5.7,0.29,0,21,0,3.3
+F01596,Capiz,Wet,1.7,Inbred,Rainfed,1028.0,26.9,110.0,7.39,0.17,1,19,1,2.26
+F01597,Iloilo,Dry,0.67,Inbred,Irrigated,649.0,29.2,84.0,5.49,0.34,0,21,1,4.08
+F01598,Iloilo,Dry,2.24,Inbred,Rainfed,541.0,27.5,110.0,6.57,0.48,0,9,1,2.96
+F01599,Negros Occidental,Wet,1.0,Inbred,Rainfed,1974.0,27.1,81.0,5.41,0.13,0,37,1,4.37
+F01600,Iloilo,Wet,0.97,Inbred,Rainfed,1534.0,26.9,134.0,5.8,0.16,3,40,1,3.0
+F01601,Capiz,Dry,0.37,Hybrid,Irrigated,581.0,29.7,137.0,6.14,0.1,0,11,0,5.33
+F01602,Negros Occidental,Wet,0.96,Traditional,Rainfed,1710.0,27.5,29.0,6.42,0.46,0,22,0,1.86
+F01603,Iloilo,Wet,0.83,Hybrid,Rainfed,1942.0,27.8,93.0,6.48,0.4,1,9,1,3.34
+F01604,Negros Occidental,Wet,2.49,Inbred,Irrigated,1283.0,27.7,125.0,5.84,0.1,1,1,0,4.87
+F01605,Capiz,Wet,2.18,Inbred,Rainfed,1401.0,25.9,99.0,,0.13,1,18,1,3.45
+F01606,Negros Occidental,Dry,1.11,Traditional,Rainfed,721.0,28.0,113.0,4.69,0.29,0,43,1,1.42
+F01607,Antique,Wet,1.29,Inbred,Irrigated,1308.0,27.0,82.0,5.01,0.17,0,22,1,3.41
+F01608,Negros Occidental,Wet,3.25,Inbred,Irrigated,1491.0,27.3,100.0,5.25,0.29,1,43,0,4.38
+F01609,Antique,Dry,0.8,Inbred,Irrigated,445.0,27.4,89.0,6.21,0.25,0,24,1,3.87
+F01610,Capiz,Dry,3.61,Traditional,Irrigated,626.0,28.4,45.0,6.45,0.15,0,28,1,3.63
+F01611,Iloilo,Dry,2.03,Hybrid,Irrigated,444.0,28.3,106.0,6.99,0.35,0,28,0,4.34
+F01612,Iloilo,Dry,0.74,Hybrid,Irrigated,708.0,30.8,80.0,5.61,0.32,0,3,0,4.38
+F01613,Aklan,Wet,1.57,Hybrid,Rainfed,1038.0,26.6,65.0,6.99,0.58,0,44,1,3.76
+F01614,Aklan,Wet,1.88,Hybrid,Irrigated,1465.0,27.1,122.0,6.83,0.08,0,5,0,5.89
+F01615,Iloilo,Wet,1.43,Hybrid,Irrigated,1064.0,27.6,,4.93,0.3,3,11,0,3.49
+F01616,Capiz,Dry,0.66,Inbred,Irrigated,253.0,29.8,56.0,5.6,0.29,1,20,0,3.59
+F01617,Antique,Wet,5.34,Inbred,Rainfed,1537.0,27.6,72.0,5.07,0.08,1,19,1,3.06
+F01618,Antique,Dry,2.05,Inbred,Rainfed,751.0,28.6,127.0,7.16,0.03,0,44,1,3.33
+F01619,Iloilo,Wet,0.61,Hybrid,Rainfed,1806.0,28.6,128.0,6.03,0.05,1,10,1,4.25
+F01620,Negros Occidental,Dry,2.84,Inbred,Irrigated,666.0,28.1,122.0,5.87,0.28,0,8,0,4.56
+F01621,Capiz,Wet,2.83,Inbred,Irrigated,1824.0,27.1,84.0,6.18,0.45,1,25,0,3.56
+F01622,Iloilo,Wet,0.8,Hybrid,Rainfed,1253.0,28.6,105.0,5.69,0.12,3,44,0,4.45
+F01623,Iloilo,Wet,1.24,Inbred,Irrigated,1746.0,27.4,48.0,6.62,0.06,1,18,1,5.23
+F01624,Antique,Dry,1.91,Inbred,Irrigated,675.0,28.2,69.0,6.09,0.18,0,3,0,4.27
+F01625,Antique,Wet,0.68,Traditional,Irrigated,1907.0,27.4,110.0,6.66,0.2,0,24,1,4.55
+F01626,Iloilo,Dry,1.79,Hybrid,Irrigated,400.0,29.7,101.0,6.29,0.16,0,18,0,4.72
+F01627,Capiz,Wet,0.22,Inbred,Rainfed,1650.0,27.3,66.0,5.9,0.35,4,21,1,1.48
+F01628,Iloilo,Dry,0.36,Hybrid,Rainfed,359.0,28.1,113.0,5.11,0.15,0,15,1,3.33
+F01629,Iloilo,Dry,3.74,Hybrid,Irrigated,373.0,28.7,123.0,5.56,0.19,0,4,1,5.9
+F01630,Aklan,Dry,1.78,Inbred,Rainfed,670.0,29.2,112.0,6.77,0.29,0,29,0,2.74
+F01631,Iloilo,Dry,2.17,Inbred,Irrigated,513.0,30.2,137.0,5.94,0.07,0,8,1,4.52
+F01632,Iloilo,Dry,1.21,Inbred,Irrigated,536.0,29.3,117.0,6.18,0.29,0,44,0,4.32
+F01633,Aklan,Dry,2.78,Inbred,Rainfed,806.0,30.0,122.0,6.06,0.25,0,34,0,3.48
+F01634,Aklan,Wet,1.56,Inbred,Irrigated,1205.0,27.9,39.0,7.47,0.31,0,26,1,2.86
+F01635,Aklan,Dry,0.71,Inbred,Irrigated,637.0,28.7,20.0,5.45,0.51,0,31,0,3.19
+F01636,Iloilo,Dry,1.3,Hybrid,Irrigated,623.0,28.1,31.0,5.73,0.3,0,4,0,5.02
+F01637,Negros Occidental,Dry,1.8,Inbred,Rainfed,518.0,30.8,113.0,7.22,0.0,0,12,0,2.75
+F01638,Iloilo,Dry,2.64,Hybrid,Irrigated,466.0,28.9,,6.37,0.27,1,42,0,4.39
+F01639,Iloilo,Wet,0.32,Inbred,Rainfed,1949.0,26.8,97.0,6.44,0.09,1,18,1,3.38
+F01640,Iloilo,Wet,1.31,Hybrid,Rainfed,1726.0,27.9,110.0,5.32,0.29,0,13,0,3.38
+F01641,Iloilo,Dry,0.2,Inbred,Rainfed,438.0,29.5,133.0,6.9,0.2,0,39,0,3.09
+F01642,Aklan,Wet,1.71,Inbred,Rainfed,1217.0,26.7,68.0,5.98,0.15,0,33,0,2.96
+F01643,Negros Occidental,Dry,1.27,Inbred,Rainfed,337.0,28.9,69.0,5.93,0.03,0,4,1,3.05
+F01644,Iloilo,Dry,1.16,Inbred,Irrigated,516.0,28.2,109.0,5.6,0.28,0,13,1,4.94
+F01645,Antique,Wet,1.39,Inbred,Irrigated,1241.0,26.3,34.0,5.88,0.09,2,2,0,2.86
+F01646,Antique,Dry,1.53,Traditional,Irrigated,500.0,29.1,87.0,6.05,0.05,0,34,0,3.68
+F01647,Iloilo,Dry,3.4,Inbred,Irrigated,177.0,28.3,84.0,6.01,0.36,0,32,1,5.29
+F01648,Negros Occidental,Dry,3.83,Inbred,Rainfed,729.0,28.4,116.0,4.89,0.29,1,24,0,2.31
+F01649,Iloilo,Dry,2.5,Inbred,Irrigated,466.0,29.3,99.0,6.27,0.18,0,33,0,4.99
+F01650,Antique,Dry,1.18,Inbred,Irrigated,430.0,30.2,123.0,5.75,0.32,0,36,0,4.59
+F01651,Iloilo,Wet,2.16,Hybrid,Rainfed,670.0,26.9,143.0,5.28,0.12,0,32,1,4.19
+F01652,Guimaras,Wet,0.2,Hybrid,Rainfed,1523.0,27.1,90.0,6.28,0.22,3,7,0,2.07
+F01653,Negros Occidental,Dry,1.26,Inbred,Rainfed,677.0,28.3,82.0,5.85,0.43,0,4,1,2.52
+F01654,Guimaras,Wet,2.31,Hybrid,Irrigated,1369.0,26.9,66.0,6.16,0.64,0,21,1,5.13
+F01655,Aklan,Dry,2.11,Inbred,Irrigated,399.0,28.2,38.0,6.5,0.51,0,25,0,2.89
+F01656,Negros Occidental,Dry,3.21,Inbred,Rainfed,482.0,29.3,120.0,5.48,0.2,0,39,0,3.07
+F01657,Iloilo,Wet,0.92,Inbred,Rainfed,1683.0,27.4,118.0,4.86,0.2,2,18,0,1.99
+F01658,Negros Occidental,Wet,2.85,Hybrid,Irrigated,1681.0,27.2,85.0,5.98,0.12,1,15,1,5.12
+F01659,Negros Occidental,Dry,1.17,Inbred,Irrigated,673.0,27.2,148.0,6.6,0.47,1,14,1,3.91
+F01660,Iloilo,Dry,1.05,Inbred,Irrigated,622.0,27.8,106.0,6.04,0.32,0,34,1,5.18
+F01661,Aklan,Dry,0.49,Hybrid,Rainfed,128.0,28.5,112.0,5.74,0.21,0,3,0,3.21
+F01662,Capiz,Dry,2.01,Hybrid,Irrigated,576.0,30.9,142.0,5.73,0.31,0,23,0,4.56
+F01663,Guimaras,Dry,0.67,Traditional,Rainfed,556.0,27.7,101.0,6.28,0.17,0,8,1,3.11
+F01664,Capiz,Wet,1.19,Inbred,Rainfed,796.0,27.4,100.0,6.68,0.33,2,23,1,2.23
+F01665,Iloilo,Dry,1.98,Inbred,Irrigated,477.0,29.4,94.0,6.18,0.02,0,16,1,5.85
+F01666,Negros Occidental,Wet,0.65,Hybrid,Rainfed,1269.0,27.1,81.0,6.43,0.19,1,37,1,4.88
+F01667,Capiz,Dry,0.43,Inbred,Rainfed,591.0,28.5,78.0,5.83,0.13,1,33,1,3.58
+F01668,Antique,Wet,1.67,Inbred,Irrigated,1360.0,29.0,33.0,5.81,0.09,1,32,0,3.38
+F01669,Capiz,Wet,2.24,Hybrid,Irrigated,1642.0,27.5,80.0,6.09,0.19,2,5,0,4.04
+F01670,Iloilo,Dry,1.22,Inbred,Rainfed,415.0,30.4,100.0,6.15,0.13,1,28,0,1.97
+F01671,Capiz,Dry,1.0,Inbred,Irrigated,578.0,29.2,121.0,6.2,0.46,0,37,0,3.85
+F01672,Iloilo,Wet,1.33,Inbred,Irrigated,1296.0,27.0,85.0,6.21,0.06,1,38,0,4.94
+F01673,Negros Occidental,Dry,0.35,Hybrid,Rainfed,445.0,28.1,53.0,5.63,0.11,2,15,1,4.14
+F01674,Capiz,Dry,0.37,Inbred,Rainfed,355.0,27.4,53.0,5.79,0.15,0,13,1,3.29
+F01675,Iloilo,Wet,2.6,Hybrid,Rainfed,1249.0,27.2,101.0,5.02,0.01,1,21,1,4.24
+F01676,Capiz,Dry,1.49,Inbred,Irrigated,364.0,30.5,52.0,6.02,0.07,0,25,1,3.61
+F01677,Capiz,Dry,3.53,Inbred,Irrigated,656.0,28.5,104.0,5.32,0.19,0,13,0,3.49
+F01678,Negros Occidental,Wet,1.99,Hybrid,Irrigated,1596.0,28.0,93.0,7.31,0.17,1,28,0,4.72
+F01679,Negros Occidental,Dry,1.45,Inbred,Irrigated,467.0,29.1,,5.93,0.12,0,28,0,3.85
+F01680,Negros Occidental,Dry,1.06,Traditional,Irrigated,564.0,27.7,70.0,5.81,0.09,0,39,0,4.39
+F01681,Iloilo,Wet,0.91,Hybrid,Rainfed,1718.0,27.6,112.0,4.88,0.18,0,37,1,4.58
+F01682,Antique,Wet,0.2,Inbred,Irrigated,1960.0,27.6,108.0,4.63,0.38,1,34,0,2.44
+F01683,Iloilo,Wet,1.55,Inbred,Irrigated,1215.0,27.4,69.0,6.27,0.24,1,33,0,4.2
+F01684,Iloilo,Wet,2.52,Inbred,Rainfed,1560.0,27.0,81.0,5.64,0.05,1,35,1,3.04
+F01685,Aklan,Wet,0.63,Hybrid,Rainfed,1993.0,26.8,118.0,6.35,0.2,4,17,0,3.34
+F01686,Iloilo,Wet,1.63,Inbred,Rainfed,1766.0,27.8,132.0,,0.15,2,15,0,2.46
+F01687,Negros Occidental,Wet,2.73,Inbred,Irrigated,1994.0,29.6,115.0,5.54,0.34,0,10,0,3.41
+F01688,Antique,Wet,0.66,Inbred,Irrigated,1275.0,27.0,100.0,5.75,0.29,0,26,0,4.06
+F01689,Aklan,Dry,1.34,Inbred,Rainfed,611.0,29.2,,6.32,0.36,0,14,0,2.15
+F01690,Iloilo,Wet,1.32,Inbred,Rainfed,1149.0,27.5,64.0,6.23,0.29,0,15,1,4.4
+F01691,Negros Occidental,Wet,9.98,Traditional,Irrigated,1483.0,26.5,93.0,,0.39,0,3,1,2.38
+F01692,Antique,Wet,0.2,Hybrid,Rainfed,1282.0,29.1,64.0,5.06,0.06,2,42,0,4.05
+F01693,Guimaras,Wet,1.38,Inbred,Rainfed,1643.0,28.5,169.0,5.25,0.21,1,43,1,2.87
+F01694,Aklan,Wet,0.25,Hybrid,Irrigated,1227.0,26.9,99.0,7.67,0.32,2,39,0,3.45
+F01695,Guimaras,Dry,2.97,Inbred,Irrigated,593.0,28.7,100.0,5.97,0.14,0,4,1,4.84
+F01696,Aklan,Dry,1.13,Inbred,Irrigated,495.0,27.4,122.0,6.1,0.19,0,21,0,4.58
+F01697,Iloilo,Dry,0.88,Inbred,Irrigated,526.0,29.7,69.0,5.99,0.25,1,36,0,3.93
+F01698,Antique,Wet,4.06,Hybrid,Rainfed,996.0,26.7,55.0,5.1,0.26,1,16,0,3.02
+F01699,Iloilo,Dry,1.56,Traditional,Rainfed,764.0,28.3,95.0,6.64,0.37,1,38,1,2.71
+F01700,Aklan,Dry,1.88,Inbred,Irrigated,572.0,29.0,68.0,4.95,0.12,0,3,0,2.94
+F01701,Capiz,Dry,1.44,Inbred,Irrigated,461.0,27.4,123.0,5.83,0.47,0,40,0,4.57
+F01702,Negros Occidental,Wet,0.68,Inbred,Rainfed,1553.0,26.5,,6.95,0.05,0,18,0,2.74
+F01703,Iloilo,Wet,2.56,Inbred,Irrigated,1369.0,28.2,61.0,5.71,0.1,3,26,1,3.52
+F01704,Capiz,Dry,1.23,Hybrid,Irrigated,519.0,29.0,138.0,6.89,0.44,0,32,1,5.17
+F01705,Antique,Dry,1.35,Hybrid,Irrigated,429.0,29.7,60.0,6.03,0.15,0,21,0,4.06
+F01706,Iloilo,Dry,2.96,Hybrid,Irrigated,655.0,28.7,66.0,5.44,0.47,2,41,0,4.57
+F01707,Iloilo,Wet,0.44,Inbred,Irrigated,1522.0,25.9,74.0,6.31,0.08,2,29,1,3.99
+F01708,Iloilo,Dry,2.35,Hybrid,Irrigated,579.0,29.8,58.0,5.77,0.3,1,26,0,4.56
+F01709,Iloilo,Dry,0.24,Inbred,Irrigated,317.0,28.0,92.0,4.96,0.17,0,32,1,3.54
+F01710,Aklan,Dry,1.25,Traditional,Rainfed,710.0,29.2,161.0,5.95,0.27,1,35,0,1.7
+F01711,Negros Occidental,Dry,0.93,Hybrid,Rainfed,523.0,28.2,125.0,6.85,0.12,0,27,0,3.56
+F01712,Iloilo,Dry,1.23,Hybrid,Irrigated,391.0,28.2,33.0,7.46,0.19,0,13,0,4.05
+F01713,Negros Occidental,Dry,1.92,Inbred,Irrigated,423.0,28.0,107.0,5.22,0.05,0,18,1,4.36
+F01714,Iloilo,Dry,1.03,Inbred,Irrigated,312.0,28.4,88.0,5.12,0.12,0,31,0,3.98
+F01715,Iloilo,Dry,2.31,Inbred,Irrigated,372.0,29.4,135.0,6.16,0.06,0,32,0,4.69
+F01716,Iloilo,Wet,0.92,Inbred,Irrigated,1735.0,29.5,108.0,6.25,0.27,0,25,0,4.2
+F01717,Iloilo,Wet,1.22,Traditional,Rainfed,1785.0,26.9,105.0,6.15,0.19,0,38,0,3.57
+F01718,Aklan,Wet,2.29,Traditional,Rainfed,1539.0,29.4,,5.86,0.14,0,42,1,2.27
+F01719,Negros Occidental,Wet,1.23,Hybrid,Irrigated,1243.0,28.5,99.0,7.17,0.22,1,15,1,5.91
+F01720,Iloilo,Wet,1.74,Traditional,Irrigated,2088.0,27.9,71.0,5.27,0.52,2,29,0,1.56
+F01721,Antique,Dry,2.75,Hybrid,Irrigated,535.0,29.3,14.0,5.15,0.28,0,12,1,3.77
+F01722,Negros Occidental,Dry,3.21,Inbred,Rainfed,274.0,29.5,140.0,6.34,0.19,0,18,1,3.17
+F01723,Negros Occidental,Dry,1.09,Traditional,Rainfed,257.0,28.5,78.0,5.43,0.25,0,22,1,2.65
+F01724,Negros Occidental,Wet,0.2,Inbred,Rainfed,1420.0,27.2,82.0,6.27,0.46,0,43,1,3.94
+F01725,Aklan,Wet,2.84,Hybrid,Irrigated,1801.0,26.5,78.0,5.81,0.52,2,29,0,3.02
+F01726,Aklan,Wet,0.77,Inbred,Rainfed,1516.0,27.2,50.0,,0.31,1,2,0,2.4
+F01727,Iloilo,Wet,4.71,Hybrid,Rainfed,1946.0,27.5,51.0,5.88,0.23,1,6,0,2.45
+F01728,Aklan,Dry,1.32,Hybrid,Rainfed,400.0,28.9,60.0,5.17,0.24,1,24,0,3.43
+F01729,Negros Occidental,Dry,1.93,Hybrid,Irrigated,260.0,28.4,122.0,6.6,0.2,0,12,1,5.38
+F01730,Negros Occidental,Wet,2.52,Inbred,Irrigated,1714.0,25.8,54.0,6.59,0.14,3,11,1,3.31
+F01731,Capiz,Wet,1.74,Inbred,Irrigated,1632.0,27.2,112.0,5.95,0.16,3,38,0,4.35
+F01732,Iloilo,Dry,0.25,Hybrid,Irrigated,721.0,29.9,121.0,6.59,0.05,0,20,0,5.62
+F01733,Iloilo,Wet,0.5,Inbred,Irrigated,1150.0,26.2,59.0,5.49,0.07,1,18,1,4.09
+F01734,Negros Occidental,Dry,2.97,Hybrid,Rainfed,339.0,29.0,90.0,5.95,0.26,0,7,0,3.79
+F01735,Antique,Wet,4.66,Inbred,Rainfed,1310.0,25.5,105.0,6.3,0.52,0,35,1,3.04
+F01736,Iloilo,Dry,1.59,Inbred,Irrigated,439.0,28.3,87.0,5.58,0.23,0,21,1,4.49
+F01737,Iloilo,Wet,0.2,Inbred,Irrigated,1710.0,27.5,114.0,6.38,0.26,2,21,0,3.32
+F01738,Negros Occidental,Wet,0.67,Hybrid,Rainfed,1160.0,26.6,79.0,5.66,0.02,2,4,0,3.96
+F01739,Capiz,Dry,2.67,Hybrid,Rainfed,478.0,28.7,109.0,5.97,0.09,0,20,1,4.75
+F01740,Iloilo,Wet,0.27,Inbred,Rainfed,1668.0,28.9,98.0,6.57,0.31,0,14,0,3.07
+F01741,Guimaras,Dry,1.45,Hybrid,Irrigated,391.0,28.3,99.0,5.96,0.4,0,32,0,5.11
+F01742,Aklan,Dry,0.58,Inbred,Irrigated,495.0,28.8,118.0,5.79,0.19,1,41,1,4.06
+F01743,Antique,Wet,2.01,Inbred,Rainfed,1345.0,27.7,89.0,6.7,0.42,0,20,1,3.64
+F01744,Capiz,Dry,1.57,Hybrid,Irrigated,417.0,29.1,50.0,5.55,0.22,2,30,0,4.02
+F01745,Negros Occidental,Wet,0.86,Inbred,Rainfed,1324.0,27.1,120.0,6.4,0.33,3,34,0,2.14
+F01746,Iloilo,Dry,1.19,Inbred,Rainfed,616.0,28.5,91.0,6.11,0.04,1,9,0,3.0
+F01747,Iloilo,Dry,0.51,Inbred,Rainfed,653.0,28.4,77.0,6.47,0.03,0,17,0,3.1
+F01748,Capiz,Dry,0.88,Inbred,Irrigated,678.0,28.2,69.0,6.06,0.22,0,23,1,4.39
+F01749,Antique,Dry,0.86,Inbred,Rainfed,522.0,28.8,74.0,6.08,0.09,1,23,1,2.71
+F01750,Aklan,Dry,0.77,Traditional,Rainfed,745.0,28.6,91.0,5.22,0.36,0,22,0,1.92
+F01751,Iloilo,Dry,1.24,Hybrid,Irrigated,240.0,27.6,152.0,6.13,0.14,0,38,1,6.32
+F01752,Iloilo,Dry,1.7,Inbred,Irrigated,603.0,27.8,115.0,6.22,0.23,0,5,0,4.77
+F01753,Antique,Wet,0.67,Hybrid,Irrigated,1667.0,27.1,,6.68,0.19,0,34,0,5.4
+F01754,Negros Occidental,Dry,1.02,Hybrid,Irrigated,579.0,28.6,83.0,6.12,0.1,0,14,0,5.51
+F01755,Negros Occidental,Dry,0.63,Inbred,Rainfed,702.0,29.0,86.0,5.53,0.42,0,40,1,3.06
+F01756,Iloilo,Dry,2.5,Inbred,Irrigated,701.0,27.5,119.0,5.31,0.02,1,35,1,4.71
+F01757,Aklan,Dry,1.23,Traditional,Rainfed,435.0,28.4,98.0,5.39,0.16,0,31,1,1.9
+F01758,Aklan,Wet,1.24,Inbred,Irrigated,1489.0,27.6,78.0,5.18,0.12,2,4,0,3.69
+F01759,Iloilo,Dry,1.93,Inbred,Rainfed,462.0,29.0,95.0,6.48,0.24,0,15,0,2.51
+F01760,Capiz,Dry,1.43,Inbred,Irrigated,409.0,28.9,81.0,5.65,0.1,2,25,1,4.29
+F01761,Antique,Wet,1.46,Hybrid,Rainfed,1606.0,28.7,90.0,6.13,0.18,0,28,0,4.12
+F01762,Aklan,Dry,0.66,Inbred,Rainfed,343.0,27.0,95.0,6.62,0.21,0,34,0,3.13
+F01763,Capiz,Dry,0.35,Inbred,Rainfed,227.0,27.7,159.0,5.76,0.55,0,18,0,3.11
+F01764,Iloilo,Dry,1.86,Inbred,Irrigated,344.0,28.1,84.0,6.11,0.09,1,37,0,3.66
+F01765,Capiz,Dry,2.98,Hybrid,Rainfed,797.0,28.8,32.0,6.08,0.48,0,19,1,3.25
+F01766,Antique,Wet,2.34,Inbred,Rainfed,1564.0,27.2,86.0,6.43,0.1,1,41,0,4.08
+F01767,Aklan,Dry,0.89,Traditional,Rainfed,450.0,28.2,86.0,6.57,0.09,0,39,0,3.23
+F01768,Negros Occidental,Wet,2.04,Hybrid,Irrigated,1616.0,27.3,108.0,5.81,0.03,0,4,1,5.6
+F01769,Negros Occidental,Dry,1.76,Inbred,Irrigated,497.0,29.0,75.0,5.71,0.11,0,28,0,4.29
+F01770,Negros Occidental,Wet,4.55,Hybrid,Rainfed,1370.0,26.9,153.0,6.43,0.29,1,36,1,5.13
+F01771,Iloilo,Wet,4.1,Hybrid,Irrigated,1965.0,27.8,45.0,7.28,0.07,1,16,1,5.54
+F01772,Aklan,Dry,1.62,Inbred,Irrigated,554.0,28.4,88.0,6.87,0.19,1,29,1,4.16
+F01773,Aklan,Dry,1.75,Traditional,Rainfed,627.0,28.9,111.0,5.4,0.1,0,5,0,2.19
+F01774,Capiz,Wet,0.63,Inbred,Irrigated,1958.0,27.3,79.0,6.38,0.49,3,3,0,2.27
+F01775,Iloilo,Wet,0.94,Inbred,Rainfed,1464.0,28.7,60.0,5.84,0.58,0,10,0,2.99
+F01776,Aklan,Wet,0.2,Inbred,Rainfed,1992.0,28.1,131.0,5.87,0.15,0,28,0,2.95
+F01777,Negros Occidental,Wet,3.26,Inbred,Irrigated,1531.0,28.1,58.0,5.8,0.1,1,42,0,4.62
+F01778,Aklan,Dry,1.92,Inbred,Irrigated,363.0,29.9,99.0,4.91,0.17,1,23,0,2.64
+F01779,Negros Occidental,Wet,4.52,Hybrid,Irrigated,1589.0,27.0,51.0,5.84,0.13,0,34,0,5.17
+F01780,Capiz,Dry,0.54,Inbred,Irrigated,713.0,28.2,86.0,5.67,0.1,0,31,1,4.86
+F01781,Iloilo,Dry,0.79,Hybrid,Irrigated,117.0,28.6,66.0,6.06,0.04,1,35,1,6.08
+F01782,Capiz,Dry,7.68,Inbred,Rainfed,452.0,30.0,104.0,5.9,0.16,0,12,0,2.31
+F01783,Capiz,Wet,4.3,Inbred,Rainfed,1670.0,27.5,111.0,5.78,0.22,2,15,1,3.01
+F01784,Antique,Wet,0.37,Hybrid,Rainfed,1172.0,27.9,54.0,5.94,0.21,0,14,1,4.84
+F01785,Iloilo,Dry,2.81,Inbred,Irrigated,268.0,27.3,101.0,6.0,0.35,0,25,0,4.68
+F01786,Negros Occidental,Wet,1.08,Inbred,Rainfed,1460.0,28.5,107.0,6.78,0.55,2,22,1,1.43
+F01787,Capiz,Wet,0.7,Inbred,Irrigated,1643.0,27.6,119.0,6.39,0.36,0,22,0,4.75
+F01788,Iloilo,Dry,1.65,Traditional,Rainfed,589.0,30.4,124.0,5.57,0.08,0,31,1,2.85
+F01789,Negros Occidental,Wet,0.28,Inbred,Irrigated,1042.0,26.9,70.0,6.13,0.12,2,44,0,4.42
+F01790,Aklan,Dry,0.71,Hybrid,Irrigated,621.0,27.9,,5.8,0.05,1,3,0,4.82
+F01791,Iloilo,Dry,0.86,Traditional,Rainfed,496.0,27.1,138.0,,0.11,0,11,1,2.47
+F01792,Antique,Wet,2.7,Hybrid,Irrigated,1432.0,28.2,59.0,6.02,0.21,4,5,1,3.04
+F01793,Iloilo,Dry,2.64,Hybrid,Irrigated,556.0,27.9,118.0,5.89,0.18,0,31,0,6.35
+F01794,Iloilo,Dry,1.51,Inbred,Irrigated,416.0,29.6,62.0,6.01,0.5,0,36,0,3.7
+F01795,Negros Occidental,Dry,3.04,Hybrid,Irrigated,625.0,27.8,108.0,6.13,0.31,0,40,0,4.53
+F01796,Iloilo,Dry,0.91,Inbred,Irrigated,553.0,28.5,125.0,5.37,0.26,0,8,0,3.65
+F01797,Aklan,Wet,0.51,Inbred,Rainfed,1251.0,28.4,60.0,6.1,0.22,1,17,0,2.89
+F01798,Iloilo,Wet,3.61,Traditional,Irrigated,1324.0,26.3,111.0,6.83,0.07,1,10,1,3.21
+F01799,Iloilo,Dry,1.56,Inbred,Irrigated,575.0,28.5,126.0,5.71,0.48,0,5,1,3.99
+F01800,Capiz,Dry,1.27,Traditional,Irrigated,451.0,29.4,76.0,6.48,0.31,1,25,1,3.25
+F01801,Capiz,Wet,1.04,Inbred,Irrigated,1782.0,27.0,92.0,5.42,0.17,0,22,0,3.92
+F01802,Negros Occidental,Dry,1.35,Inbred,Rainfed,546.0,27.2,92.0,6.62,0.16,0,38,1,3.37
+F01803,Iloilo,Wet,4.18,Hybrid,Irrigated,1392.0,27.5,78.0,6.12,0.2,0,22,0,6.05
+F01804,Negros Occidental,Dry,1.85,Hybrid,Irrigated,1056.0,28.4,119.0,4.78,0.19,1,4,0,3.73
+F01805,Antique,Wet,2.23,Inbred,Irrigated,1576.0,27.2,90.0,,0.12,0,28,0,3.81
+F01806,Iloilo,Dry,0.83,Inbred,Irrigated,101.0,29.6,162.0,5.96,0.54,0,14,1,4.14
+F01807,Iloilo,Dry,0.34,Inbred,Rainfed,292.0,29.9,71.0,4.85,0.42,1,18,1,0.8
+F01808,Antique,Wet,0.84,Inbred,Irrigated,1473.0,27.5,113.0,5.53,0.31,1,26,0,4.37
+F01809,Iloilo,Dry,0.39,Inbred,Irrigated,676.0,28.5,94.0,5.78,0.6,0,32,1,3.8
+F01810,Antique,Dry,0.54,Inbred,Irrigated,435.0,29.3,61.0,5.75,0.19,0,26,0,4.22
+F01811,Negros Occidental,Dry,1.79,Hybrid,Irrigated,409.0,28.1,125.0,6.42,0.14,0,43,0,6.15
+F01812,Negros Occidental,Wet,0.48,Inbred,Irrigated,1519.0,27.3,51.0,6.1,0.23,1,11,0,3.91
+F01813,Guimaras,Wet,0.36,Inbred,Rainfed,1278.0,27.2,81.0,5.57,0.17,0,44,0,3.82
+F01814,Negros Occidental,Wet,0.61,Hybrid,Irrigated,2014.0,27.9,110.0,5.93,0.2,2,14,0,4.38
+F01815,Capiz,Dry,0.57,Inbred,Irrigated,380.0,28.6,120.0,5.54,0.47,0,5,1,3.76
+F01816,Capiz,Wet,0.89,Hybrid,Rainfed,1983.0,26.3,78.0,5.59,0.12,1,42,0,3.58
+F01817,Iloilo,Wet,0.97,Inbred,Irrigated,1448.0,28.1,110.0,5.39,0.29,1,19,0,3.6
+F01818,Iloilo,Dry,1.54,Inbred,Irrigated,574.0,29.4,127.0,5.37,0.11,0,18,1,4.05
+F01819,Antique,Wet,2.59,Inbred,Rainfed,1461.0,27.0,85.0,,0.23,0,9,1,2.78
+F01820,Guimaras,Wet,0.6,Inbred,Irrigated,2416.0,28.9,58.0,6.59,0.35,0,23,1,4.3
+F01821,Iloilo,Wet,1.64,Hybrid,Irrigated,1551.0,27.5,94.0,5.3,0.29,0,38,0,4.8
+F01822,Iloilo,Dry,0.95,Traditional,Irrigated,780.0,29.0,69.0,5.7,0.24,0,39,0,4.31
+F01823,Aklan,Dry,1.84,Hybrid,Rainfed,613.0,28.4,113.0,5.23,0.28,0,42,0,3.49
+F01824,Capiz,Dry,1.12,Hybrid,Irrigated,345.0,29.0,28.0,6.16,0.39,1,35,0,4.65
+F01825,Capiz,Dry,2.66,Inbred,Irrigated,543.0,27.3,103.0,6.68,0.33,0,3,0,4.48
+F01826,Iloilo,Dry,0.27,Inbred,Rainfed,80.0,29.7,73.0,6.51,0.36,1,19,0,1.71
+F01827,Negros Occidental,Dry,0.81,Inbred,Irrigated,501.0,28.3,43.0,7.09,0.07,0,16,0,3.38
+F01828,Iloilo,Wet,0.38,Hybrid,Rainfed,1808.0,28.8,125.0,5.64,0.06,3,35,1,3.65
+F01829,Capiz,Wet,0.63,Inbred,Irrigated,1725.0,28.6,98.0,6.21,0.1,2,42,1,4.09
+F01830,Aklan,Wet,0.9,Inbred,Irrigated,1551.0,26.7,119.0,,0.27,2,40,0,3.39
+F01831,Antique,Wet,0.54,Traditional,Irrigated,1091.0,26.7,84.0,5.17,0.16,1,9,1,3.29
+F01832,Negros Occidental,Dry,2.02,Inbred,Rainfed,585.0,28.1,62.0,6.39,0.41,0,30,1,2.94
+F01833,Negros Occidental,Dry,1.65,Traditional,Rainfed,271.0,28.0,70.0,5.41,0.28,1,4,1,1.07
+F01834,Negros Occidental,Wet,0.72,Traditional,Irrigated,1458.0,28.4,55.0,6.36,0.36,1,26,0,3.13
+F01835,Iloilo,Dry,1.21,Inbred,Irrigated,624.0,28.0,102.0,5.94,0.31,0,19,1,4.5
+F01836,Iloilo,Dry,0.96,Inbred,Rainfed,283.0,28.9,109.0,5.82,0.14,0,19,1,3.58
+F01837,Antique,Dry,1.43,Inbred,Rainfed,552.0,28.1,120.0,5.84,0.23,0,29,1,4.28
+F01838,Guimaras,Wet,1.75,Inbred,Rainfed,1613.0,27.3,98.0,6.49,0.25,1,19,1,4.42
+F01839,Negros Occidental,Wet,0.65,Inbred,Irrigated,742.0,27.7,88.0,6.56,0.35,0,39,0,4.19
+F01840,Negros Occidental,Dry,0.77,Inbred,Irrigated,493.0,29.9,111.0,6.93,0.27,0,18,1,4.09
+F01841,Iloilo,Dry,1.87,Hybrid,Rainfed,586.0,29.0,63.0,6.49,0.21,0,27,0,3.1
+F01842,Iloilo,Dry,0.34,Inbred,Irrigated,494.0,27.1,109.0,6.44,0.22,1,5,0,4.33
+F01843,Antique,Dry,1.29,Inbred,Rainfed,99.0,28.2,80.0,5.58,0.13,0,35,1,3.24
+F01844,Iloilo,Dry,1.63,Inbred,Rainfed,365.0,28.4,46.0,6.04,0.2,0,29,0,3.05
+F01845,Negros Occidental,Wet,2.56,Inbred,Irrigated,1818.0,27.1,119.0,5.25,0.47,1,11,1,4.56
+F01846,Capiz,Dry,0.68,Hybrid,Irrigated,571.0,30.0,84.0,5.54,0.33,0,44,0,4.84
+F01847,Negros Occidental,Dry,1.54,Inbred,Irrigated,633.0,29.6,94.0,6.35,0.33,0,16,0,3.85
+F01848,Capiz,Dry,0.76,Hybrid,Irrigated,487.0,27.1,90.0,4.5,0.27,0,21,0,2.86
+F01849,Negros Occidental,Wet,1.35,Hybrid,Irrigated,1722.0,28.2,30.0,5.82,0.15,2,4,0,4.23
+F01850,Negros Occidental,Dry,0.31,Inbred,Rainfed,683.0,29.0,92.0,6.33,0.52,0,33,0,2.31
+F01851,Iloilo,Wet,1.48,Inbred,Irrigated,1609.0,26.1,101.0,4.9,0.27,0,32,0,3.25
+F01852,Capiz,Wet,0.58,Inbred,Irrigated,1298.0,26.9,,6.81,0.47,0,41,1,3.87
+F01853,Iloilo,Dry,3.34,Inbred,Irrigated,683.0,27.6,107.0,5.8,0.53,1,23,1,4.23
+F01854,Negros Occidental,Wet,2.86,Inbred,Irrigated,1742.0,27.5,78.0,5.11,0.21,2,38,0,2.85
+F01855,Antique,Dry,0.82,Inbred,Rainfed,344.0,29.2,98.0,6.99,0.15,0,26,0,2.55
+F01856,Antique,Dry,0.46,Hybrid,Irrigated,830.0,27.7,86.0,6.06,0.12,0,2,1,5.94
+F01857,Antique,Dry,1.08,Traditional,Irrigated,417.0,29.2,99.0,5.88,0.35,0,19,0,2.75
+F01858,Antique,Wet,0.2,Hybrid,Rainfed,1409.0,27.0,111.0,5.16,0.17,2,34,1,4.03
+F01859,Iloilo,Wet,1.72,Hybrid,Rainfed,1842.0,28.4,92.0,6.54,0.12,1,28,0,4.01
+F01860,Negros Occidental,Wet,0.47,Inbred,Rainfed,1717.0,27.9,125.0,6.14,0.13,1,8,1,4.14
+F01861,Negros Occidental,Wet,3.93,Traditional,Irrigated,1939.0,26.9,85.0,,0.1,1,4,0,4.02
+F01862,Capiz,Dry,1.68,Inbred,Rainfed,442.0,29.9,141.0,5.73,0.05,0,12,1,3.13
+F01863,Guimaras,Dry,1.41,Hybrid,Irrigated,615.0,29.0,127.0,5.47,0.49,0,37,1,5.32
+F01864,Antique,Wet,2.11,Inbred,Irrigated,1986.0,27.0,121.0,6.12,0.25,2,14,0,4.19
+F01865,Capiz,Wet,4.33,Hybrid,Irrigated,1196.0,27.0,89.0,6.41,0.2,1,35,1,6.01
+F01866,Aklan,Dry,0.46,Inbred,Rainfed,530.0,28.3,91.0,6.74,0.27,1,17,1,2.97
+F01867,Iloilo,Wet,0.39,Inbred,Rainfed,1429.0,27.4,45.0,6.47,0.36,0,19,0,2.61
+F01868,Iloilo,Dry,1.61,Inbred,Irrigated,598.0,27.8,80.0,6.38,0.06,0,29,0,5.36
+F01869,Negros Occidental,Wet,3.19,Hybrid,Irrigated,1428.0,27.5,42.0,5.84,0.1,1,41,0,4.79
+F01870,Iloilo,Wet,0.74,Inbred,Irrigated,1487.0,28.6,58.0,6.71,0.17,2,41,1,4.02
+F01871,Iloilo,Dry,1.97,Traditional,Irrigated,583.0,29.0,90.0,6.59,0.2,0,14,0,2.84
+F01872,Antique,Wet,0.54,Inbred,Irrigated,1261.0,27.1,68.0,6.72,0.24,1,17,1,3.4
+F01873,Aklan,Wet,0.63,Inbred,Rainfed,1013.0,27.6,89.0,7.46,0.21,4,14,1,1.33
+F01874,Capiz,Wet,0.79,Inbred,Rainfed,1337.0,27.8,116.0,4.75,0.02,0,5,0,3.06
+F01875,Capiz,Dry,3.16,Inbred,Irrigated,513.0,28.8,93.0,5.7,0.23,0,30,0,4.01
+F01876,Iloilo,Wet,0.73,Inbred,Rainfed,1190.0,26.7,69.0,6.83,0.07,2,33,0,2.39
+F01877,Negros Occidental,Wet,0.73,Traditional,Irrigated,1547.0,27.4,92.0,5.92,0.35,0,14,0,3.74
+F01878,Negros Occidental,Wet,2.26,Inbred,Rainfed,1775.0,29.2,47.0,5.44,0.27,1,1,0,1.85
+F01879,Aklan,Dry,2.46,Inbred,Rainfed,578.0,28.1,84.0,5.35,0.28,0,14,0,2.56
+F01880,Capiz,Wet,1.48,Inbred,Rainfed,1458.0,28.2,97.0,6.6,0.14,2,13,1,3.7
+F01881,Antique,Dry,0.77,Inbred,Irrigated,359.0,28.8,108.0,7.21,0.31,0,36,1,4.08
+F01882,Capiz,Wet,3.41,Inbred,Rainfed,1630.0,28.8,82.0,6.41,0.21,2,21,0,2.73
+F01883,Iloilo,Wet,0.41,Hybrid,Irrigated,1493.0,25.8,131.0,5.38,0.11,1,27,1,5.92
+F01884,Iloilo,Dry,1.74,Inbred,Rainfed,255.0,27.9,71.0,6.52,0.13,0,5,0,3.78
+F01885,Aklan,Dry,0.43,Inbred,Irrigated,734.0,29.3,96.0,5.92,0.32,0,26,0,4.6
+F01886,Negros Occidental,Dry,1.01,Inbred,Rainfed,385.0,28.1,138.0,6.12,0.19,0,37,1,3.02
+F01887,Antique,Wet,2.2,Inbred,Irrigated,1582.0,27.1,108.0,6.2,0.39,0,22,0,4.04
+F01888,Negros Occidental,Dry,0.77,Inbred,Irrigated,907.0,28.4,105.0,5.52,0.15,0,41,1,4.69
+F01889,Negros Occidental,Dry,3.01,Inbred,Irrigated,440.0,28.2,64.0,6.0,0.25,0,32,1,4.11
+F01890,Iloilo,Dry,2.04,Inbred,Irrigated,446.0,29.0,71.0,4.84,0.3,0,41,1,3.67
+F01891,Negros Occidental,Wet,3.71,Inbred,Rainfed,1267.0,28.2,127.0,5.28,0.06,1,42,0,4.31
+F01892,Iloilo,Dry,1.91,Hybrid,Rainfed,660.0,28.7,52.0,6.08,0.41,0,1,0,3.12
+F01893,Capiz,Wet,1.29,Traditional,Irrigated,1974.0,25.8,24.0,6.97,0.26,0,28,0,2.5
+F01894,Negros Occidental,Dry,0.55,Traditional,Irrigated,454.0,28.1,100.0,6.82,0.24,0,12,0,3.49
+F01895,Antique,Dry,7.0,Inbred,Rainfed,148.0,29.5,141.0,5.84,0.3,0,29,1,2.84
+F01896,Guimaras,Dry,4.05,Hybrid,Irrigated,1010.0,28.4,70.0,6.75,0.13,0,16,0,4.8
+F01897,Antique,Dry,0.2,Hybrid,Irrigated,315.0,30.0,73.0,5.64,0.23,0,25,1,5.01
+F01898,Iloilo,Wet,0.28,Inbred,Irrigated,1490.0,27.4,64.0,7.32,0.13,3,24,1,3.42
+F01899,Antique,Dry,1.59,Inbred,Rainfed,762.0,28.3,,,0.43,0,23,0,2.45
+F01900,Capiz,Dry,0.74,Traditional,Irrigated,283.0,27.9,130.0,5.01,0.09,0,5,0,2.91
+F01901,Capiz,Dry,2.16,Hybrid,Irrigated,326.0,29.3,87.0,6.34,0.31,0,5,0,4.73
+F01902,Negros Occidental,Dry,1.33,Inbred,Irrigated,770.0,28.7,102.0,6.02,0.31,0,37,1,3.76
+F01903,Aklan,Wet,2.24,Traditional,Irrigated,1779.0,26.7,71.0,4.72,0.17,1,7,1,2.56
+F01904,Capiz,Wet,3.57,Inbred,Irrigated,1371.0,28.3,86.0,6.01,0.56,3,13,0,2.74
+F01905,Aklan,Wet,0.78,Inbred,Rainfed,1265.0,27.4,110.0,6.59,0.3,0,44,0,3.64
+F01906,Negros Occidental,Wet,2.7,Inbred,Irrigated,1568.0,27.6,98.0,4.72,0.08,1,41,0,3.36
+F01907,Antique,Dry,2.97,Inbred,Irrigated,310.0,28.0,129.0,6.62,0.12,0,43,0,4.87
+F01908,Capiz,Wet,1.65,Traditional,Irrigated,1906.0,28.2,136.0,7.05,0.16,3,29,0,1.79
+F01909,Iloilo,Wet,0.85,Hybrid,Rainfed,1318.0,27.6,106.0,6.27,0.41,1,36,1,4.54
+F01910,Aklan,Dry,1.37,Traditional,Irrigated,772.0,27.0,69.0,5.89,0.08,0,1,0,4.14
+F01911,Negros Occidental,Dry,2.84,Hybrid,Irrigated,719.0,30.0,124.0,6.49,0.34,0,38,0,4.63
+F01912,Iloilo,Dry,0.79,Inbred,Irrigated,517.0,29.5,124.0,6.36,0.11,0,30,0,4.75
+F01913,Aklan,Dry,1.46,Hybrid,Irrigated,396.0,27.9,67.0,5.48,0.31,0,2,0,4.81
+F01914,Antique,Wet,3.04,Inbred,Irrigated,1410.0,27.0,90.0,6.31,0.19,0,22,0,4.97
+F01915,Iloilo,Dry,0.31,Hybrid,Irrigated,222.0,28.3,113.0,6.16,0.6,0,41,1,5.64
+F01916,Guimaras,Wet,0.2,Hybrid,Rainfed,2003.0,26.7,68.0,5.78,0.28,1,17,1,3.43
+F01917,Negros Occidental,Dry,2.01,Inbred,Irrigated,465.0,28.4,84.0,5.28,0.19,1,31,1,3.81
+F01918,Negros Occidental,Wet,1.65,Hybrid,Irrigated,1493.0,28.2,71.0,5.98,0.12,1,30,0,5.0
+F01919,Iloilo,Dry,2.72,Inbred,Rainfed,551.0,28.5,70.0,6.05,0.19,0,27,0,2.77
+F01920,Capiz,Dry,0.65,Inbred,Irrigated,113.0,28.2,93.0,5.99,0.47,0,12,0,4.18
+F01921,Iloilo,Wet,1.45,Inbred,Irrigated,1814.0,28.0,,6.43,0.49,0,42,1,4.08
+F01922,Negros Occidental,Wet,0.81,Inbred,Irrigated,1478.0,28.2,107.0,6.67,0.44,0,10,1,5.06
+F01923,Iloilo,Wet,2.09,Inbred,Irrigated,1077.0,27.0,96.0,,0.24,2,28,0,4.26
+F01924,Negros Occidental,Dry,1.54,Inbred,Rainfed,520.0,26.9,44.0,6.23,0.19,0,19,1,3.27
+F01925,Negros Occidental,Dry,1.54,Traditional,Rainfed,706.0,28.4,65.0,5.09,0.13,0,8,0,2.3
+F01926,Capiz,Dry,1.35,Traditional,Rainfed,714.0,29.1,116.0,5.3,0.31,0,36,0,1.53
+F01927,Antique,Wet,2.45,Traditional,Rainfed,694.0,27.6,88.0,6.96,0.39,2,3,1,2.43
+F01928,Aklan,Wet,0.35,Inbred,Irrigated,1761.0,26.7,68.0,5.31,0.06,3,36,0,4.54
+F01929,Capiz,Wet,2.77,Inbred,Irrigated,1497.0,26.1,79.0,6.56,0.22,1,26,0,3.86
+F01930,Negros Occidental,Dry,2.07,Hybrid,Irrigated,751.0,29.4,90.0,5.5,0.26,0,38,1,5.79
+F01931,Antique,Wet,1.28,Inbred,Rainfed,2148.0,28.5,95.0,5.92,0.12,1,22,0,2.51
+F01932,Negros Occidental,Dry,0.64,Inbred,Irrigated,520.0,28.3,67.0,5.57,0.17,0,3,0,4.32
+F01933,Guimaras,Dry,1.38,Inbred,Rainfed,363.0,28.8,68.0,5.83,0.17,0,33,1,2.24
+F01934,Iloilo,Dry,1.8,Hybrid,Irrigated,508.0,29.2,138.0,5.31,0.09,0,43,1,5.07
+F01935,Iloilo,Dry,3.26,Inbred,Irrigated,512.0,28.2,54.0,6.58,0.08,0,36,1,4.76
+F01936,Negros Occidental,Dry,1.74,Traditional,Irrigated,505.0,29.5,117.0,5.2,0.57,0,35,1,3.3
+F01937,Negros Occidental,Dry,0.82,Traditional,Rainfed,833.0,29.2,105.0,6.05,0.48,0,23,0,2.35
+F01938,Capiz,Wet,0.32,Inbred,Rainfed,1334.0,28.6,,6.47,0.25,0,1,0,2.32
+F01939,Iloilo,Dry,1.7,Inbred,Rainfed,475.0,29.2,89.0,5.37,0.18,0,11,0,3.5
+F01940,Antique,Wet,1.21,Inbred,Irrigated,1300.0,28.1,89.0,6.57,0.21,0,42,0,3.76
+F01941,Capiz,Wet,1.22,Hybrid,Rainfed,1546.0,27.6,98.0,6.04,0.23,0,20,1,5.51
+F01942,Antique,Dry,0.95,Inbred,Rainfed,373.0,28.4,93.0,5.45,0.26,0,5,1,2.53
+F01943,Negros Occidental,Dry,2.01,Inbred,Irrigated,685.0,28.2,89.0,6.48,0.2,0,27,0,3.95
+F01944,Iloilo,Dry,1.86,Hybrid,Irrigated,525.0,30.4,110.0,5.91,0.3,0,39,1,4.77
+F01945,Guimaras,Wet,2.1,Hybrid,Irrigated,1578.0,27.3,109.0,6.0,0.5,2,19,0,3.95
+F01946,Iloilo,Dry,0.6,Hybrid,Irrigated,600.0,28.4,125.0,6.07,0.13,0,37,0,6.41
+F01947,Antique,Dry,1.7,Inbred,Irrigated,395.0,27.2,106.0,6.07,0.17,1,29,0,3.76
+F01948,Negros Occidental,Dry,0.96,Traditional,Rainfed,582.0,30.4,99.0,5.07,0.26,0,24,0,2.04
+F01949,Iloilo,Dry,0.49,Hybrid,Irrigated,416.0,26.9,20.0,5.54,0.15,2,14,1,4.29
+F01950,Negros Occidental,Wet,1.99,Inbred,Rainfed,1351.0,27.5,129.0,6.41,0.27,0,2,0,4.0
+F01951,Capiz,Dry,1.68,Hybrid,Rainfed,342.0,29.2,38.0,6.77,0.15,0,30,0,2.98
+F01952,Iloilo,Dry,1.34,Hybrid,Irrigated,560.0,27.2,82.0,6.03,0.04,0,15,1,5.23
+F01953,Antique,Dry,1.03,Inbred,Rainfed,471.0,29.7,67.0,5.4,0.14,1,6,1,2.07
+F01954,Antique,Dry,1.65,Inbred,Rainfed,940.0,30.0,84.0,6.25,0.29,0,37,1,2.44
+F01955,Aklan,Dry,1.99,Traditional,Rainfed,397.0,29.6,79.0,7.06,0.25,0,22,1,1.3
+F01956,Negros Occidental,Wet,0.67,Inbred,Irrigated,1798.0,27.5,83.0,6.93,0.13,3,40,0,3.97
+F01957,Guimaras,Dry,1.4,Hybrid,Irrigated,654.0,30.2,116.0,7.06,0.29,0,42,0,4.0
+F01958,Guimaras,Wet,0.75,Hybrid,Irrigated,1183.0,27.9,81.0,5.44,0.19,0,19,0,4.81
+F01959,Negros Occidental,Wet,2.96,Inbred,Irrigated,1191.0,27.1,70.0,6.11,0.48,0,11,1,5.06
+F01960,Iloilo,Wet,1.99,Inbred,Rainfed,1323.0,26.3,74.0,5.84,0.52,0,40,0,2.63
+F01961,Iloilo,Dry,1.34,Inbred,Irrigated,449.0,28.5,57.0,5.54,0.43,1,32,0,3.6
+F01962,Iloilo,Dry,1.31,Inbred,Irrigated,530.0,28.5,,5.74,0.24,0,14,1,4.23
+F01963,Capiz,Wet,2.12,Inbred,Rainfed,1755.0,28.6,83.0,5.57,0.32,0,41,1,3.13
+F01964,Capiz,Dry,0.2,Hybrid,Rainfed,894.0,27.5,48.0,6.21,0.18,0,40,1,4.07
+F01965,Negros Occidental,Dry,1.4,Hybrid,Rainfed,611.0,29.1,110.0,7.03,0.38,0,40,0,3.47
+F01966,Negros Occidental,Wet,1.24,Inbred,Irrigated,1591.0,25.6,105.0,6.58,0.25,2,34,0,3.76
+F01967,Negros Occidental,Wet,1.54,Hybrid,Irrigated,1546.0,27.0,90.0,6.22,0.18,3,9,0,3.85
+F01968,Guimaras,Dry,0.38,Inbred,Irrigated,644.0,29.0,149.0,6.21,0.07,0,31,1,4.79
+F01969,Negros Occidental,Wet,1.39,Inbred,Rainfed,1758.0,28.9,74.0,4.6,0.1,1,3,0,0.8
+F01970,Capiz,Dry,0.46,Inbred,Rainfed,592.0,28.7,100.0,6.68,0.21,0,24,0,2.97
+F01971,Aklan,Dry,2.68,Inbred,Rainfed,711.0,27.6,124.0,5.77,0.67,0,26,1,3.17
+F01972,Negros Occidental,Wet,2.16,Inbred,Rainfed,1415.0,27.8,84.0,6.47,0.08,0,20,1,4.42
+F01973,Capiz,Dry,1.4,Inbred,Irrigated,550.0,28.1,131.0,6.21,0.47,0,43,0,5.14
+F01974,Aklan,Dry,1.29,Inbred,Rainfed,601.0,28.4,,5.39,0.42,0,22,1,1.66
+F01975,Iloilo,Wet,0.72,Inbred,Irrigated,1792.0,27.5,59.0,6.15,0.52,1,31,0,3.31
+F01976,Negros Occidental,Dry,0.22,Inbred,Rainfed,716.0,28.3,34.0,5.2,0.32,0,25,0,1.99
+F01977,Antique,Wet,0.66,Inbred,Irrigated,1408.0,26.7,79.0,6.58,0.36,1,14,1,3.63
+F01978,Capiz,Dry,0.88,Traditional,Irrigated,80.0,28.8,,7.8,0.42,0,5,1,1.75
+F01979,Iloilo,Wet,3.89,Inbred,Irrigated,1432.0,26.9,89.0,6.01,0.22,1,22,0,4.27
+F01980,Iloilo,Dry,1.01,Hybrid,Rainfed,934.0,29.4,106.0,6.8,0.4,0,9,0,3.73
+F01981,Capiz,Dry,2.65,Inbred,Rainfed,535.0,28.6,62.0,5.69,0.2,0,19,0,2.16
+F01982,Aklan,Dry,3.35,Hybrid,Rainfed,691.0,29.1,100.0,6.08,0.3,0,19,1,4.07
+F01983,Negros Occidental,Dry,0.79,Inbred,Irrigated,494.0,30.3,93.0,7.11,0.15,0,23,0,4.12
+F01984,Aklan,Wet,4.12,Inbred,Irrigated,1454.0,28.0,79.0,5.28,0.32,0,43,0,4.38
+F01985,Capiz,Wet,1.4,Inbred,Irrigated,1815.0,27.7,84.0,6.38,0.36,0,4,1,4.58
+F01986,Negros Occidental,Dry,0.98,Hybrid,Irrigated,323.0,28.2,42.0,5.95,0.38,0,15,0,4.99
+F01987,Capiz,Dry,0.62,Inbred,Irrigated,639.0,27.1,71.0,6.63,0.2,0,30,0,4.14
+F01988,Iloilo,Wet,1.97,Traditional,Rainfed,1765.0,29.4,105.0,6.85,0.67,1,3,1,0.8
+F01989,Negros Occidental,Wet,0.58,Traditional,Rainfed,1453.0,28.4,100.0,6.12,0.09,4,22,1,2.22
+F01990,Antique,Wet,1.9,Inbred,Rainfed,1174.0,26.3,82.0,6.13,0.61,3,43,1,1.98
+F01991,Aklan,Dry,1.73,Hybrid,Irrigated,435.0,27.4,97.0,6.27,0.1,0,36,1,5.63
+F01992,Negros Occidental,Dry,2.51,Inbred,Irrigated,294.0,29.7,109.0,6.48,0.2,1,42,0,3.79
+F01993,Antique,Wet,2.07,Inbred,Rainfed,2080.0,26.5,89.0,5.45,0.23,3,42,1,2.43
+F01994,Iloilo,Dry,2.81,Inbred,Irrigated,982.0,28.4,127.0,6.6,0.07,0,9,0,4.79
+F01995,Negros Occidental,Dry,0.76,Hybrid,Rainfed,604.0,29.8,81.0,6.21,0.19,0,5,0,3.31
+F01996,Capiz,Dry,1.19,Inbred,Rainfed,320.0,28.6,85.0,6.0,0.03,0,28,1,3.63
+F01997,Iloilo,Dry,0.57,Hybrid,Irrigated,352.0,29.1,48.0,5.58,0.23,0,32,0,3.95
+F01998,Iloilo,Wet,1.18,Hybrid,Rainfed,1085.0,28.5,84.0,7.24,0.28,0,34,0,3.32
+F01999,Capiz,Dry,1.32,Inbred,Irrigated,389.0,28.0,67.0,6.32,0.31,0,42,1,4.29
+F02000,Negros Occidental,Wet,1.11,Inbred,Irrigated,972.0,28.0,111.0,6.53,0.14,2,14,1,3.94

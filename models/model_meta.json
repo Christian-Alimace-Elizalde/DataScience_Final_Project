@@ -1,0 +1,126 @@
+{
+  "model_name": "XGBoost",
+  "n_train": 1600,
+  "n_test": 400,
+  "test_metrics": {
+    "MAE": 0.3842457148551941,
+    "RMSE": 0.4858764578907459,
+    "R2": 0.792640328648908,
+    "MAPE_%": 11.90318865053648
+  },
+  "baseline_test_metrics": {
+    "MAE": 0.39013625984827655,
+    "RMSE": 0.49077646445130063,
+    "R2": 0.7884368436899233,
+    "MAPE_%": 12.130624606749171
+  },
+  "cv_table": [
+    {
+      "Model": "XGBoost",
+      "CV MAE": 0.37226732953302566,
+      "CV RMSE": 0.46744164878822503,
+      "CV R2": 0.8044906422895544,
+      "R2 std": 0.010848307770872713
+    },
+    {
+      "Model": "SVR (RBF)",
+      "CV MAE": 0.3777294013125602,
+      "CV RMSE": 0.4687123872010922,
+      "CV R2": 0.8033221811889344,
+      "R2 std": 0.013263821868932874
+    },
+    {
+      "Model": "Linear Regression (baseline)",
+      "CV MAE": 0.3791792360203888,
+      "CV RMSE": 0.47158234935949733,
+      "CV R2": 0.800893713596766,
+      "R2 std": 0.011899190805086715
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV MAE": 0.3776456562456543,
+      "CV RMSE": 0.47847124230335353,
+      "CV R2": 0.795203098532696,
+      "R2 std": 0.009041429402996373
+    },
+    {
+      "Model": "Polynomial Ridge (deg 2)",
+      "CV MAE": 0.38445170855146343,
+      "CV RMSE": 0.47986249839509887,
+      "CV R2": 0.7938533233703808,
+      "R2 std": 0.014341703037918766
+    },
+    {
+      "Model": "Random Forest",
+      "CV MAE": 0.4234871336036738,
+      "CV RMSE": 0.5341353134324099,
+      "CV R2": 0.7444717253835298,
+      "R2 std": 0.01485987058506515
+    },
+    {
+      "Model": "Decision Tree",
+      "CV MAE": 0.5160845190955491,
+      "CV RMSE": 0.6555363501777841,
+      "CV R2": 0.6149086788887381,
+      "R2 std": 0.02074114060095259
+    }
+  ],
+  "best_params": {
+    "colsample_bytree": 0.8534286719238086,
+    "learning_rate": 0.08880965698768718,
+    "max_depth": 2,
+    "n_estimators": 360,
+    "reg_lambda": 13.534621231243996,
+    "subsample": 0.8604308102007778
+  },
+  "residual_std": 0.4864680510769299,
+  "train_medians": {
+    "farm_area_ha": 1.35,
+    "rainfall_mm": 810.0,
+    "avg_temp_c": 28.1,
+    "fertilizer_kg_per_ha": 90.0,
+    "soil_ph": 5.99,
+    "pest_damage_index": 0.22,
+    "typhoons_in_season": 0.0,
+    "farmer_experience_yrs": 22.0,
+    "mechanized": 0.0
+  },
+  "cat_levels": {
+    "province": [
+      "Aklan",
+      "Antique",
+      "Capiz",
+      "Guimaras",
+      "Iloilo",
+      "Negros Occidental"
+    ],
+    "season": [
+      "Dry",
+      "Wet"
+    ],
+    "rice_variety": [
+      "Hybrid",
+      "Inbred",
+      "Traditional"
+    ],
+    "irrigation": [
+      "Irrigated",
+      "Rainfed"
+    ]
+  },
+  "feature_importance": {
+    "irrigation": 0.41379506444163283,
+    "rice_variety": 0.39604801921455624,
+    "typhoons_in_season": 0.1894768177782003,
+    "soil_ph": 0.17934790107092913,
+    "pest_damage_index": 0.1252120498915097,
+    "fertilizer_kg_per_ha": 0.06358933697161348,
+    "avg_temp_c": 0.052400693097754775,
+    "mechanized": 0.043664655330968305,
+    "rainfall_mm": 0.016799792878892175,
+    "farmer_experience_yrs": 0.011262215436735563,
+    "season": 0.0,
+    "province": -0.00012828680931195602,
+    "farm_area_ha": -0.0012401895696737275
+  }
+}

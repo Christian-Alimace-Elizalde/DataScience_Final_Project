@@ -46,17 +46,6 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-### Troubleshooting (Windows)
-| Problem | Fix |
-|---|---|
-| `Python was not found; run without arguments to install from the Microsoft Store…` or `python` / `py` is not recognized | Python isn't installed or isn't on PATH. Install it as described above, then go to **Settings → Apps → Advanced app settings → App execution aliases** and turn **off** `python.exe` and `python3.exe`. Close and reopen VS Code. |
-| `.venv\Scripts\activate … could not be loaded` / `Activate.ps1 is not recognized` | The `.venv` folder wasn't created (usually because Python didn't work), or you're in the wrong folder. Run `dir`: you should see `app.py`. Then run `python -m venv .venv` again. |
-| `running scripts is disabled on this system` | Run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, then activate again. |
-| `Cannot find path …\rice_app\rice_app` | You're already inside `rice_app`, so skip `cd rice_app`. |
-| `pip` or `streamlit` is not recognized | Use `python -m pip …` and `python -m streamlit …`, and make sure `(.venv)` is showing. |
-| `venv: error: unrecognized arguments` | Several commands were pasted onto one line. Run them one at a time. |
-| App shows **"The model could not be loaded"** | The model file may be damaged (e.g., by unzipping or OneDrive syncing) or saved with different package versions. Retrain it on your machine with `python train.py` (takes several minutes), then restart the app. |
-| Install is very slow or gives odd file errors | The project is inside OneDrive. Pause OneDrive syncing, or move the project to a folder like `C:\projects\`. |
 
 ### Re-training
 - **Script:** `python train.py` rebuilds `models/rice_yield_model.joblib` and `models/model_meta.json` (fixed random seeds, so the results are reproducible). `python train.py --quick` runs a fast smoke test and writes to `models_quick/` instead.
